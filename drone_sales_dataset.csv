@@ -1,0 +1,2001 @@
+Model_ID,Production_Date,Sales_Region,Units_Sold,Customer_Rating,Maintenance_Frequency,Repair_Cost,Flight_Hours,Battery_Failures,Warranty_Claims,Model_Type,Dealer_Name,Maintenance_Cost,Fault_Type
+DRN-022,2022-04-01,South America,476,2,1,358.19,427.3,2,1,Hexacopter,FlyPro,234.23,GPS
+DRN-045,2024-08-29,Asia,53,1,2,147.03,178.5,5,0,Hybrid,AeroTech,299.3,None
+DRN-005,2021-09-02,Asia,253,5,2,413.5,153.5,2,1,Hexacopter,AeroWorld,117.74,GPS
+DRN-035,2024-01-26,North America,345,3,2,323.55,143.4,2,0,Hybrid,DroneHub,39.56,Battery
+DRN-045,2021-08-06,Europe,409,2,1,367.77,427.4,2,0,Hybrid,DroneHub,296.32,Motor
+DRN-025,2024-04-25,Asia,85,4,6,260.22,316.7,0,0,Hexacopter,SkyMall,171.87,Battery
+DRN-033,2021-01-09,Asia,226,3,3,247.05,86.1,4,1,Fixed-Wing,AeroWorld,251.63,Motor
+DRN-033,2021-07-02,South America,269,3,8,371.73,385.3,1,1,Hexacopter,AeroWorld,228.42,Battery
+DRN-050,2020-03-26,South America,282,3,9,225.26,448.0,4,1,Hexacopter,DroneHub,48.12,GPS
+DRN-001,2022-12-20,South America,196,2,0,259.04,291.2,4,0,Fixed-Wing,AeroTech,136.15,None
+DRN-036,2023-12-27,Europe,186,4,3,475.71,391.6,2,1,Hybrid,AeroTech,274.73,None
+DRN-021,2022-07-07,South America,405,4,3,119.94,294.4,4,0,Hexacopter,AeroWorld,203.16,Software
+DRN-002,2022-07-26,Asia,336,5,7,216.88,254.2,3,1,Hybrid,SkyMall,172.2,None
+DRN-038,2021-10-22,Europe,344,5,1,204.77,244.0,2,1,Fixed-Wing,AeroTech,94.49,Battery
+DRN-021,2024-07-14,North America,447,3,1,317.8,303.3,2,1,Hexacopter,SkyMall,52.15,Battery
+DRN-044,2021-05-05,Africa,208,3,9,275.92,159.8,4,1,Fixed-Wing,FlyPro,118.27,None
+DRN-021,2021-04-02,South America,459,4,9,236.55,382.2,5,1,Fixed-Wing,FlyPro,163.98,None
+DRN-038,2021-05-26,Asia,247,1,8,242.72,142.4,4,1,Quadcopter,AeroTech,245.27,None
+DRN-006,2021-01-21,Asia,160,2,5,149.04,146.7,1,1,Hexacopter,SkyMall,122.46,None
+DRN-033,2020-12-05,South America,324,2,3,282.66,458.8,4,0,Hexacopter,SkyMall,233.74,Software
+DRN-010,2022-04-03,Asia,441,2,3,121.44,47.1,1,0,Fixed-Wing,SkyMall,254.28,Motor
+DRN-018,2020-10-24,Asia,392,2,0,392.65,350.4,1,0,Fixed-Wing,AeroWorld,35.93,Battery
+DRN-001,2022-05-05,South America,9,4,3,352.62,130.1,1,0,Hexacopter,FlyPro,232.01,GPS
+DRN-037,2020-10-20,South America,352,1,10,373.21,276.4,5,0,Fixed-Wing,FlyPro,251.45,Battery
+DRN-025,2024-11-29,North America,221,5,9,437.77,291.5,3,0,Hexacopter,SkyMall,110.59,Motor
+DRN-017,2020-12-23,Africa,398,3,4,411.65,426.7,1,0,Fixed-Wing,AeroWorld,85.34,None
+DRN-004,2020-02-11,Europe,17,3,4,424.88,485.6,3,0,Hexacopter,DroneHub,238.16,GPS
+DRN-001,2024-08-13,North America,358,5,10,170.48,218.4,3,1,Hybrid,DroneHub,180.46,Battery
+DRN-001,2020-03-30,North America,50,3,1,452.42,425.1,5,1,Hexacopter,AeroWorld,193.73,None
+DRN-001,2023-12-15,North America,466,3,0,106.42,149.9,2,1,Hybrid,DroneHub,230.3,GPS
+DRN-029,2020-09-08,Asia,271,3,4,94.95,135.4,5,0,Fixed-Wing,DroneHub,185.0,Camera
+DRN-018,2024-11-14,Europe,463,2,2,239.19,203.3,4,0,Hybrid,SkyMall,284.06,Software
+DRN-018,2023-12-03,Europe,486,3,8,121.89,412.6,3,0,Hexacopter,AeroTech,210.86,None
+DRN-044,2021-04-29,North America,469,2,7,326.77,363.5,4,0,Hexacopter,AeroTech,38.97,Motor
+DRN-048,2022-11-21,South America,371,4,10,79.55,310.9,2,0,Hybrid,AeroTech,231.02,None
+DRN-013,2024-04-18,South America,243,1,1,350.04,316.1,5,0,Fixed-Wing,AeroWorld,68.05,None
+DRN-002,2022-02-28,Africa,124,1,4,282.95,329.4,2,1,Hybrid,DroneHub,165.81,Software
+DRN-016,2020-02-08,Europe,491,4,5,80.4,159.2,0,1,Hybrid,AeroWorld,222.72,Software
+DRN-032,2020-10-03,Africa,12,2,6,275.36,258.1,4,0,Hexacopter,SkyMall,186.46,Motor
+DRN-050,2024-05-11,Asia,340,1,7,414.17,222.7,2,1,Hexacopter,FlyPro,55.13,Camera
+DRN-028,2021-03-13,Europe,373,2,0,234.36,434.3,0,1,Hybrid,AeroWorld,91.45,Camera
+DRN-002,2024-08-14,Africa,403,2,3,484.59,10.4,4,0,Quadcopter,DroneHub,73.37,Battery
+DRN-035,2022-01-13,South America,36,3,0,121.18,484.7,0,0,Fixed-Wing,SkyMall,139.26,Software
+DRN-037,2022-07-11,Europe,500,3,7,331.54,254.7,1,1,Hybrid,SkyMall,127.26,Software
+DRN-001,2021-03-02,Asia,452,1,1,242.58,488.6,0,0,Quadcopter,DroneHub,164.11,GPS
+DRN-031,2023-05-20,North America,267,2,2,183.73,187.3,2,0,Hybrid,AeroTech,280.9,Battery
+DRN-018,2021-10-29,Africa,45,2,8,488.47,436.9,1,1,Hybrid,SkyMall,257.53,GPS
+DRN-021,2023-04-05,Africa,433,5,4,336.36,247.6,5,0,Fixed-Wing,AeroWorld,118.16,Camera
+DRN-001,2023-04-12,Africa,29,1,0,176.56,276.1,5,0,Hexacopter,DroneHub,30.07,Battery
+DRN-027,2023-01-07,South America,486,5,5,214.7,34.1,4,0,Hybrid,AeroTech,254.48,None
+DRN-047,2024-09-02,Asia,17,4,2,77.8,142.1,2,1,Hybrid,DroneHub,114.84,Software
+DRN-023,2021-05-01,South America,260,4,3,446.85,210.7,4,1,Quadcopter,SkyMall,104.94,Motor
+DRN-033,2022-10-07,South America,61,3,5,185.19,291.5,2,0,Hexacopter,DroneHub,231.73,Motor
+DRN-005,2022-06-16,Asia,380,1,3,275.47,67.5,2,1,Hexacopter,FlyPro,257.04,Motor
+DRN-038,2020-01-01,Africa,312,1,2,411.08,76.1,2,0,Hybrid,SkyMall,90.19,GPS
+DRN-016,2020-07-03,Africa,258,4,3,265.45,430.8,3,0,Quadcopter,FlyPro,280.05,GPS
+DRN-050,2021-07-16,North America,376,2,0,366.69,328.6,3,0,Fixed-Wing,FlyPro,134.03,None
+DRN-012,2023-11-08,Asia,457,3,4,174.92,482.7,5,1,Fixed-Wing,AeroWorld,239.09,Camera
+DRN-044,2024-11-12,South America,180,4,7,247.51,465.1,2,0,Hybrid,AeroTech,54.63,Battery
+DRN-049,2022-03-10,North America,6,3,3,61.08,435.3,4,0,Fixed-Wing,AeroWorld,265.19,None
+DRN-033,2022-12-30,Europe,341,4,7,154.14,272.8,3,0,Quadcopter,AeroWorld,85.82,Motor
+DRN-044,2024-05-24,Asia,38,3,0,436.94,358.3,1,1,Quadcopter,AeroTech,251.33,None
+DRN-012,2024-01-22,South America,282,1,2,56.23,399.7,1,1,Fixed-Wing,AeroWorld,161.22,GPS
+DRN-013,2024-09-20,North America,200,5,6,57.54,49.6,4,1,Hybrid,AeroTech,298.87,Motor
+DRN-038,2021-04-03,South America,153,3,1,110.44,366.6,0,0,Hybrid,SkyMall,269.96,Camera
+DRN-011,2021-06-30,Europe,493,4,3,258.95,282.1,5,0,Hybrid,AeroWorld,247.9,GPS
+DRN-031,2023-07-01,Asia,34,3,2,405.47,266.0,1,1,Hybrid,SkyMall,242.71,Camera
+DRN-044,2024-08-11,Europe,74,2,8,315.38,226.1,3,0,Hybrid,AeroWorld,56.29,Battery
+DRN-012,2021-01-14,Asia,469,4,9,69.1,321.9,3,0,Quadcopter,DroneHub,247.69,GPS
+DRN-018,2021-01-06,South America,2,2,7,325.3,172.8,0,1,Fixed-Wing,AeroWorld,129.26,None
+DRN-018,2021-09-06,Asia,370,5,4,399.67,480.7,3,0,Fixed-Wing,AeroTech,133.13,Camera
+DRN-014,2022-05-02,Europe,23,5,8,183.21,318.8,2,0,Hexacopter,AeroWorld,267.14,None
+DRN-018,2023-09-08,Asia,480,2,6,375.38,332.9,1,0,Hybrid,SkyMall,231.79,Battery
+DRN-032,2022-10-01,Africa,302,4,5,164.07,74.0,4,0,Fixed-Wing,AeroTech,22.97,Motor
+DRN-014,2023-05-14,North America,89,3,6,467.41,47.0,5,0,Hybrid,AeroWorld,69.48,Motor
+DRN-021,2023-11-20,Europe,13,5,3,233.4,472.6,4,0,Fixed-Wing,AeroWorld,208.23,Camera
+DRN-028,2023-02-13,South America,361,4,10,457.06,455.2,4,1,Hexacopter,AeroTech,137.82,Software
+DRN-041,2022-06-13,Europe,368,5,10,370.36,497.5,4,0,Fixed-Wing,DroneHub,205.29,Motor
+DRN-011,2024-08-03,Asia,312,2,6,415.4,185.8,0,0,Hexacopter,AeroWorld,146.04,Software
+DRN-048,2020-06-01,North America,236,5,9,149.99,389.1,4,1,Quadcopter,AeroWorld,213.52,Software
+DRN-011,2021-04-17,Europe,270,3,1,287.75,21.7,5,1,Quadcopter,FlyPro,60.09,Camera
+DRN-009,2022-05-02,South America,421,3,6,419.83,149.7,0,1,Hybrid,AeroTech,159.16,Battery
+DRN-050,2023-09-05,Europe,45,5,3,452.28,218.0,2,1,Hybrid,SkyMall,201.18,Battery
+DRN-013,2021-10-07,North America,16,3,5,460.23,429.9,1,1,Fixed-Wing,AeroTech,133.2,None
+DRN-029,2024-09-10,Asia,333,2,2,463.37,395.6,5,1,Fixed-Wing,AeroTech,123.07,Battery
+DRN-010,2024-11-17,Asia,164,2,1,51.77,448.0,1,0,Hexacopter,AeroTech,40.2,Software
+DRN-048,2023-11-21,North America,278,5,9,80.76,485.3,2,0,Fixed-Wing,SkyMall,96.43,Battery
+DRN-048,2024-07-23,South America,7,3,4,145.68,118.8,1,1,Hexacopter,FlyPro,262.39,Battery
+DRN-041,2024-10-05,Africa,289,5,9,180.16,35.7,0,0,Quadcopter,DroneHub,246.53,Software
+DRN-030,2021-10-26,North America,49,3,1,73.18,39.6,4,0,Fixed-Wing,FlyPro,47.85,None
+DRN-005,2023-10-09,Europe,376,3,10,179.76,178.7,3,0,Fixed-Wing,DroneHub,181.09,Camera
+DRN-025,2023-09-18,Europe,325,1,10,362.55,354.9,0,0,Hybrid,DroneHub,117.36,GPS
+DRN-004,2021-02-24,South America,258,1,4,371.0,136.7,5,1,Quadcopter,AeroTech,53.37,None
+DRN-013,2024-04-14,Asia,142,4,3,215.26,15.8,3,1,Quadcopter,DroneHub,287.16,Software
+DRN-014,2020-03-23,South America,412,1,6,343.95,120.8,1,0,Quadcopter,SkyMall,176.79,Software
+DRN-033,2023-06-22,Europe,356,1,1,54.18,65.3,2,0,Hexacopter,AeroTech,76.23,Motor
+DRN-017,2023-09-04,North America,412,5,1,397.43,498.4,3,0,Hybrid,FlyPro,248.67,Camera
+DRN-008,2022-12-20,North America,459,1,10,346.64,388.7,2,1,Fixed-Wing,SkyMall,287.84,Software
+DRN-001,2022-03-29,South America,178,3,4,56.31,223.9,4,0,Hexacopter,DroneHub,96.74,None
+DRN-006,2020-11-23,Europe,181,2,4,452.52,266.8,0,0,Fixed-Wing,FlyPro,174.47,Motor
+DRN-031,2020-08-14,Asia,396,4,10,354.82,283.3,5,1,Fixed-Wing,SkyMall,156.7,Motor
+DRN-016,2021-02-09,Asia,252,5,4,422.99,137.4,5,0,Hybrid,AeroTech,246.59,Camera
+DRN-016,2020-12-01,Europe,28,2,3,205.17,406.7,5,0,Hybrid,AeroTech,198.02,Software
+DRN-049,2022-06-14,Africa,43,5,9,418.26,218.1,3,0,Quadcopter,AeroWorld,46.66,Battery
+DRN-050,2024-12-07,Africa,495,3,9,345.33,189.0,3,1,Hybrid,AeroWorld,121.7,None
+DRN-040,2022-09-14,Asia,380,5,6,490.12,395.9,5,0,Fixed-Wing,DroneHub,260.81,Camera
+DRN-024,2022-11-27,North America,440,2,3,187.02,333.7,3,0,Hybrid,FlyPro,78.07,Motor
+DRN-001,2024-07-02,North America,180,3,2,249.38,62.3,5,0,Hybrid,FlyPro,84.2,Software
+DRN-042,2024-01-14,Asia,382,1,2,268.99,331.5,1,1,Quadcopter,AeroWorld,238.06,Battery
+DRN-039,2022-01-31,North America,174,5,9,417.59,187.5,1,0,Hybrid,SkyMall,123.63,Software
+DRN-047,2022-08-07,Africa,442,1,8,377.2,405.0,5,1,Hexacopter,DroneHub,80.28,Software
+DRN-002,2023-03-18,North America,453,5,3,379.54,237.7,2,1,Quadcopter,DroneHub,78.89,Motor
+DRN-001,2024-06-19,Asia,260,1,4,266.1,337.4,2,0,Hexacopter,AeroTech,82.6,Motor
+DRN-034,2022-06-27,Europe,135,1,7,85.93,273.7,2,1,Hexacopter,SkyMall,67.33,Software
+DRN-033,2023-02-04,Africa,430,5,8,234.38,278.7,3,1,Quadcopter,DroneHub,280.73,Battery
+DRN-003,2024-11-01,Europe,405,2,1,135.29,45.8,3,0,Quadcopter,AeroTech,260.02,Battery
+DRN-023,2024-06-23,Asia,266,1,4,356.06,220.5,1,0,Fixed-Wing,SkyMall,280.45,Motor
+DRN-050,2021-03-15,Europe,286,1,6,328.85,168.5,1,0,Hexacopter,SkyMall,85.47,Motor
+DRN-022,2022-01-07,Asia,209,2,1,446.77,232.8,2,0,Hexacopter,DroneHub,76.95,Battery
+DRN-007,2023-12-05,Asia,481,1,3,113.18,30.8,5,1,Hexacopter,AeroWorld,250.7,None
+DRN-018,2022-10-22,Europe,381,4,0,486.1,381.1,2,0,Hexacopter,AeroTech,206.75,Software
+DRN-041,2022-10-23,Africa,70,1,5,97.2,103.1,5,1,Fixed-Wing,DroneHub,175.89,Software
+DRN-004,2022-04-13,Asia,356,4,5,96.95,262.1,0,0,Hexacopter,AeroWorld,257.32,None
+DRN-028,2024-01-10,South America,130,1,7,275.17,21.9,5,1,Quadcopter,DroneHub,113.82,Battery
+DRN-009,2021-10-31,Africa,419,5,0,402.08,383.0,3,1,Hexacopter,SkyMall,21.88,Camera
+DRN-033,2021-07-07,Africa,426,1,6,438.44,123.6,1,0,Hexacopter,SkyMall,76.77,Camera
+DRN-031,2020-08-06,Africa,492,5,7,125.92,50.4,3,1,Hexacopter,SkyMall,151.67,Software
+DRN-016,2023-04-16,Europe,366,4,1,192.88,255.1,1,1,Quadcopter,DroneHub,190.47,Motor
+DRN-001,2021-09-04,North America,174,1,4,432.69,185.3,3,1,Hexacopter,AeroWorld,264.94,Motor
+DRN-003,2024-07-20,Africa,465,5,3,321.56,51.3,5,1,Quadcopter,FlyPro,112.54,Camera
+DRN-010,2022-06-21,Europe,258,3,10,382.26,245.8,0,1,Hybrid,SkyMall,74.87,None
+DRN-023,2024-09-20,Europe,56,4,0,448.21,277.4,3,1,Hybrid,AeroTech,27.85,Camera
+DRN-022,2021-10-13,South America,212,3,7,127.92,468.8,3,1,Hybrid,AeroWorld,263.33,None
+DRN-007,2024-01-02,South America,222,4,9,338.13,482.6,4,0,Fixed-Wing,FlyPro,254.84,Battery
+DRN-045,2021-03-09,Africa,451,2,2,498.92,199.3,4,0,Hexacopter,SkyMall,44.98,Camera
+DRN-041,2021-11-05,Africa,156,2,0,373.46,20.8,5,0,Quadcopter,AeroWorld,113.85,None
+DRN-033,2020-03-26,South America,106,5,3,121.68,484.7,3,1,Fixed-Wing,SkyMall,121.25,Software
+DRN-006,2020-01-29,North America,345,3,10,265.49,351.6,0,0,Quadcopter,SkyMall,297.7,Software
+DRN-035,2023-10-21,North America,303,5,8,486.58,248.8,5,1,Hexacopter,SkyMall,280.05,Software
+DRN-048,2023-10-01,Africa,303,3,7,231.96,363.4,3,1,Hybrid,FlyPro,151.44,Software
+DRN-035,2022-04-25,Asia,332,2,0,484.27,318.1,2,0,Fixed-Wing,AeroTech,195.74,GPS
+DRN-007,2024-07-12,North America,60,4,2,136.34,497.2,4,1,Hybrid,AeroTech,95.79,None
+DRN-031,2020-01-11,Africa,349,5,9,91.47,449.3,0,1,Quadcopter,FlyPro,218.91,Motor
+DRN-021,2021-04-01,Europe,412,2,2,333.25,42.5,5,1,Hexacopter,FlyPro,139.97,Software
+DRN-006,2023-04-12,South America,97,1,6,106.06,493.2,0,0,Fixed-Wing,AeroTech,126.53,Motor
+DRN-007,2022-04-27,Africa,312,2,2,178.64,229.6,1,1,Hexacopter,SkyMall,51.83,Camera
+DRN-017,2020-08-22,North America,8,3,1,148.06,435.6,0,0,Fixed-Wing,DroneHub,112.35,Motor
+DRN-024,2020-05-20,North America,305,2,10,93.21,337.7,5,1,Hexacopter,AeroTech,171.57,Camera
+DRN-028,2020-02-15,Africa,439,5,2,439.72,372.2,5,0,Fixed-Wing,AeroWorld,33.69,Motor
+DRN-043,2023-06-11,North America,7,5,4,451.76,73.0,3,1,Hybrid,FlyPro,47.4,Software
+DRN-005,2023-09-04,Africa,235,2,2,116.23,149.7,5,1,Hexacopter,SkyMall,199.64,None
+DRN-010,2021-10-02,Asia,361,4,0,440.39,395.4,1,1,Hexacopter,DroneHub,236.22,Motor
+DRN-046,2023-04-15,Asia,63,2,9,119.88,162.4,1,1,Hexacopter,FlyPro,138.48,Battery
+DRN-015,2022-11-18,Europe,286,3,6,174.75,290.7,1,1,Fixed-Wing,SkyMall,99.75,Software
+DRN-011,2021-01-23,Africa,191,4,6,141.02,64.9,1,0,Hexacopter,AeroWorld,177.32,Battery
+DRN-010,2022-10-25,North America,49,5,6,492.24,262.0,3,1,Quadcopter,AeroTech,87.87,Software
+DRN-050,2024-10-10,Europe,217,3,9,368.82,374.0,2,1,Hexacopter,FlyPro,38.32,GPS
+DRN-050,2021-07-13,Europe,413,1,5,288.48,450.0,0,1,Fixed-Wing,DroneHub,186.02,None
+DRN-036,2023-02-20,Asia,147,5,5,443.96,150.2,1,0,Fixed-Wing,AeroWorld,214.71,Camera
+DRN-010,2023-12-30,Africa,411,1,5,176.06,25.6,1,0,Quadcopter,SkyMall,158.66,None
+DRN-013,2021-03-01,Asia,291,2,4,389.16,30.0,1,1,Hexacopter,FlyPro,42.89,Software
+DRN-003,2022-12-02,Europe,206,2,0,250.56,167.5,5,1,Fixed-Wing,AeroWorld,298.83,Battery
+DRN-019,2024-02-26,North America,112,4,8,216.57,254.8,5,0,Hexacopter,AeroTech,253.51,None
+DRN-040,2022-04-10,North America,306,5,6,409.78,489.5,5,1,Hybrid,DroneHub,47.11,GPS
+DRN-038,2022-07-24,Europe,282,2,0,463.49,32.1,3,0,Fixed-Wing,FlyPro,42.21,GPS
+DRN-022,2022-09-14,South America,6,5,4,286.67,192.8,0,0,Hybrid,FlyPro,285.24,Software
+DRN-042,2022-12-27,Asia,400,2,4,182.54,291.8,5,1,Hexacopter,SkyMall,162.47,GPS
+DRN-033,2024-02-02,North America,103,1,3,80.11,198.7,2,0,Fixed-Wing,SkyMall,209.94,Software
+DRN-045,2022-04-03,South America,124,2,5,273.04,218.3,5,0,Hexacopter,DroneHub,232.71,GPS
+DRN-003,2020-06-05,South America,122,2,1,285.91,98.0,5,1,Quadcopter,AeroTech,80.32,Camera
+DRN-010,2021-09-21,Europe,237,2,1,207.35,484.1,3,0,Fixed-Wing,AeroTech,212.86,Battery
+DRN-007,2024-01-01,Asia,25,3,1,427.36,491.2,1,0,Hexacopter,DroneHub,270.8,Battery
+DRN-038,2023-11-19,North America,174,1,5,190.55,12.3,2,1,Fixed-Wing,AeroWorld,265.87,Battery
+DRN-038,2020-06-04,South America,185,2,5,95.4,171.3,4,1,Quadcopter,AeroTech,217.68,Camera
+DRN-041,2021-09-14,Asia,425,3,4,492.04,414.0,1,0,Hexacopter,FlyPro,181.37,Battery
+DRN-008,2021-03-30,North America,90,3,6,474.72,187.9,0,0,Quadcopter,AeroWorld,257.56,Software
+DRN-024,2024-07-15,North America,19,2,10,327.96,328.8,0,0,Quadcopter,AeroWorld,44.14,GPS
+DRN-001,2020-11-10,North America,246,4,2,189.94,272.7,3,0,Fixed-Wing,SkyMall,174.37,Battery
+DRN-005,2023-07-15,North America,137,5,7,248.62,110.7,3,0,Hybrid,DroneHub,254.81,GPS
+DRN-032,2022-08-05,Asia,409,4,10,215.37,165.4,0,0,Fixed-Wing,AeroTech,177.3,GPS
+DRN-011,2020-02-02,Europe,158,3,5,353.89,346.5,3,0,Quadcopter,AeroWorld,217.08,Battery
+DRN-030,2021-03-20,South America,220,3,0,120.29,266.1,2,1,Quadcopter,FlyPro,38.1,Battery
+DRN-023,2022-07-13,North America,354,5,6,495.86,392.1,5,0,Fixed-Wing,SkyMall,26.44,Battery
+DRN-034,2024-12-11,Africa,25,2,5,214.56,221.9,1,1,Hexacopter,DroneHub,38.08,Battery
+DRN-032,2020-07-29,South America,454,5,8,220.18,176.7,1,0,Fixed-Wing,AeroTech,129.7,Motor
+DRN-042,2022-02-02,Asia,114,4,10,425.92,440.4,4,1,Quadcopter,AeroTech,185.86,Camera
+DRN-004,2023-05-13,Asia,394,1,10,63.67,149.0,5,1,Quadcopter,SkyMall,247.4,Battery
+DRN-005,2023-09-20,North America,278,2,3,136.77,149.3,2,0,Quadcopter,FlyPro,27.42,Camera
+DRN-032,2020-11-07,South America,332,3,3,424.91,436.2,1,1,Hybrid,SkyMall,88.72,None
+DRN-035,2024-03-27,South America,77,3,6,64.39,138.3,4,0,Hybrid,AeroWorld,120.78,None
+DRN-031,2022-03-25,Asia,321,3,3,160.72,15.3,4,0,Hexacopter,DroneHub,33.14,Motor
+DRN-006,2022-04-28,Europe,212,2,2,218.31,78.4,0,1,Hybrid,FlyPro,162.71,Camera
+DRN-047,2022-04-07,South America,266,4,3,171.36,355.8,1,0,Quadcopter,AeroTech,79.16,GPS
+DRN-020,2024-10-19,South America,36,5,5,153.13,15.3,5,0,Hybrid,AeroWorld,177.71,Battery
+DRN-013,2021-10-31,Europe,136,4,8,312.11,478.7,5,0,Hexacopter,SkyMall,238.33,Camera
+DRN-004,2024-11-26,Asia,125,5,10,59.96,35.7,2,1,Quadcopter,FlyPro,161.62,Battery
+DRN-012,2021-06-29,Asia,325,4,10,362.67,454.7,0,1,Hexacopter,DroneHub,253.94,GPS
+DRN-030,2024-09-04,Africa,376,3,2,490.63,109.7,0,0,Fixed-Wing,DroneHub,102.58,Battery
+DRN-025,2020-03-29,North America,190,5,2,343.75,401.6,1,1,Hexacopter,AeroTech,216.07,Software
+DRN-039,2021-01-03,Asia,462,2,4,94.07,66.9,1,1,Quadcopter,FlyPro,221.93,Software
+DRN-010,2020-09-19,North America,120,3,0,414.21,470.5,2,1,Hexacopter,DroneHub,104.11,GPS
+DRN-018,2024-04-26,Europe,36,4,9,280.21,208.8,4,0,Hexacopter,AeroWorld,145.48,Camera
+DRN-026,2024-06-19,Africa,388,1,6,366.3,310.7,2,0,Fixed-Wing,DroneHub,210.88,GPS
+DRN-041,2022-04-20,Europe,16,3,3,322.73,193.3,3,1,Hybrid,SkyMall,290.7,Software
+DRN-043,2024-03-11,North America,214,1,0,437.16,292.4,0,1,Hybrid,AeroWorld,238.47,Battery
+DRN-019,2024-12-25,Europe,154,1,10,461.79,105.6,1,0,Quadcopter,AeroTech,100.93,Battery
+DRN-035,2022-01-21,Africa,207,1,10,240.56,159.1,3,0,Hybrid,SkyMall,261.69,Camera
+DRN-038,2020-10-08,South America,240,5,6,433.69,354.3,1,1,Hexacopter,FlyPro,239.14,Battery
+DRN-013,2023-04-10,Asia,197,5,0,400.88,35.1,2,1,Hybrid,AeroWorld,49.25,Camera
+DRN-001,2024-12-30,Africa,153,4,8,182.98,158.3,3,1,Fixed-Wing,SkyMall,252.24,Camera
+DRN-005,2022-06-16,Africa,480,5,1,138.45,447.1,2,1,Fixed-Wing,FlyPro,209.47,Motor
+DRN-007,2020-02-22,South America,350,2,5,172.32,99.4,4,1,Fixed-Wing,FlyPro,247.28,None
+DRN-042,2024-01-05,South America,273,2,9,225.97,179.6,1,1,Quadcopter,SkyMall,175.95,None
+DRN-022,2024-04-22,South America,67,5,0,318.14,217.6,5,0,Hybrid,AeroWorld,96.9,GPS
+DRN-021,2023-06-13,South America,483,3,5,309.73,141.5,1,0,Fixed-Wing,DroneHub,193.56,GPS
+DRN-025,2022-10-10,North America,372,1,0,125.87,79.6,2,1,Hexacopter,SkyMall,123.38,GPS
+DRN-028,2023-02-27,North America,48,2,2,353.04,398.4,3,1,Hexacopter,SkyMall,137.88,None
+DRN-050,2024-09-06,Asia,139,4,2,60.4,62.9,0,0,Hybrid,AeroWorld,268.68,Motor
+DRN-001,2023-12-17,Africa,341,5,1,199.14,337.3,2,1,Hybrid,AeroWorld,248.14,Camera
+DRN-038,2023-03-22,Africa,126,5,9,340.92,377.3,2,1,Hexacopter,AeroWorld,290.01,GPS
+DRN-014,2021-08-01,Europe,165,4,7,427.42,175.3,5,1,Fixed-Wing,SkyMall,137.59,Camera
+DRN-017,2024-12-01,North America,306,4,6,93.72,487.2,4,0,Fixed-Wing,AeroWorld,241.03,Camera
+DRN-043,2023-05-26,Europe,344,1,7,417.24,189.3,4,1,Hexacopter,SkyMall,291.3,GPS
+DRN-017,2024-02-20,Africa,380,2,3,399.92,127.4,0,1,Hexacopter,FlyPro,98.89,Motor
+DRN-014,2020-05-07,Africa,173,4,3,147.2,85.5,4,0,Quadcopter,AeroWorld,92.42,Motor
+DRN-033,2020-09-06,North America,253,1,1,447.34,174.2,0,1,Hybrid,DroneHub,21.21,GPS
+DRN-020,2021-09-17,South America,381,5,7,159.09,88.6,3,1,Hexacopter,AeroWorld,163.45,None
+DRN-029,2021-08-06,North America,147,4,8,62.41,173.3,0,0,Hexacopter,AeroTech,287.03,Battery
+DRN-006,2021-10-08,South America,327,3,2,216.79,228.3,2,0,Hexacopter,AeroWorld,35.14,Camera
+DRN-026,2020-08-03,South America,4,2,8,493.89,184.2,1,0,Hybrid,SkyMall,115.28,Software
+DRN-035,2024-05-31,Africa,322,4,2,497.22,316.8,5,1,Quadcopter,FlyPro,158.03,Motor
+DRN-020,2023-12-18,South America,360,2,7,258.04,158.2,0,1,Hexacopter,DroneHub,247.1,Motor
+DRN-029,2024-06-06,South America,261,2,8,61.54,191.9,0,0,Fixed-Wing,AeroWorld,195.84,GPS
+DRN-040,2024-07-18,Europe,418,5,3,86.99,245.8,5,1,Hybrid,DroneHub,292.3,Camera
+DRN-029,2023-07-07,South America,243,5,4,116.28,339.2,4,0,Hybrid,FlyPro,24.29,Camera
+DRN-039,2021-11-27,South America,494,2,8,470.81,119.9,1,1,Quadcopter,AeroWorld,216.79,Software
+DRN-032,2024-05-27,Asia,3,3,9,440.96,55.4,3,0,Fixed-Wing,SkyMall,145.93,GPS
+DRN-015,2021-02-04,Africa,435,1,1,355.4,384.9,2,0,Hexacopter,AeroWorld,221.62,Camera
+DRN-050,2024-12-06,South America,151,5,4,115.21,231.3,4,1,Fixed-Wing,AeroTech,148.27,Software
+DRN-047,2020-01-20,Africa,278,2,8,87.07,257.7,1,1,Hexacopter,FlyPro,96.61,Software
+DRN-026,2023-06-20,North America,377,4,0,251.94,143.5,2,1,Fixed-Wing,FlyPro,288.61,Battery
+DRN-006,2024-07-13,Africa,20,5,10,423.84,264.3,5,1,Fixed-Wing,FlyPro,123.13,Camera
+DRN-019,2021-04-18,Asia,389,4,7,315.57,290.3,2,1,Quadcopter,FlyPro,56.57,None
+DRN-004,2021-07-17,South America,135,5,9,162.05,201.1,2,0,Hybrid,AeroTech,272.5,Camera
+DRN-030,2023-08-02,Europe,336,4,10,376.48,95.7,0,1,Hybrid,AeroTech,281.78,GPS
+DRN-037,2022-01-17,Asia,443,3,10,160.57,215.3,2,0,Fixed-Wing,DroneHub,26.83,Motor
+DRN-040,2020-04-28,Europe,1,1,3,394.52,31.5,2,0,Quadcopter,SkyMall,65.11,None
+DRN-032,2022-01-06,South America,56,1,5,302.13,114.5,0,1,Hybrid,AeroTech,277.47,None
+DRN-006,2024-09-04,Asia,489,3,1,68.82,166.9,2,1,Hybrid,AeroWorld,261.96,Camera
+DRN-016,2022-09-23,Africa,281,3,8,58.5,221.2,5,1,Hybrid,AeroTech,33.67,Motor
+DRN-040,2023-12-30,Europe,165,2,4,345.54,416.2,4,1,Quadcopter,AeroWorld,298.48,Camera
+DRN-034,2023-01-24,Asia,424,2,9,291.16,18.3,2,1,Hexacopter,SkyMall,235.89,Battery
+DRN-043,2021-01-25,South America,156,2,6,250.08,37.7,4,1,Hybrid,FlyPro,194.25,Software
+DRN-035,2022-04-04,North America,486,3,9,402.83,16.9,2,0,Quadcopter,SkyMall,29.26,Motor
+DRN-025,2023-08-13,Asia,31,2,10,342.61,160.0,2,1,Fixed-Wing,SkyMall,101.7,Software
+DRN-008,2020-10-05,Africa,452,3,8,390.08,478.3,1,0,Fixed-Wing,SkyMall,89.58,Motor
+DRN-047,2022-01-18,Africa,258,1,5,71.77,105.4,2,1,Fixed-Wing,AeroTech,132.83,None
+DRN-013,2023-03-24,South America,252,5,4,143.66,405.3,2,1,Quadcopter,AeroTech,120.81,Software
+DRN-036,2021-05-13,Africa,141,4,4,210.87,13.2,2,1,Quadcopter,AeroWorld,20.45,None
+DRN-017,2021-11-06,Asia,375,2,0,109.95,270.9,2,0,Hybrid,FlyPro,298.27,None
+DRN-002,2024-05-17,Africa,335,4,2,206.42,398.2,2,0,Quadcopter,DroneHub,103.04,Software
+DRN-010,2023-07-17,South America,216,5,1,257.02,178.9,0,1,Hybrid,AeroTech,243.95,Software
+DRN-033,2022-04-07,North America,83,5,1,239.14,183.7,3,1,Hybrid,DroneHub,154.3,None
+DRN-028,2020-04-27,South America,221,4,5,241.88,39.2,4,1,Hybrid,AeroTech,137.85,Software
+DRN-024,2024-10-01,North America,420,2,7,263.03,438.0,1,1,Fixed-Wing,AeroWorld,293.16,GPS
+DRN-005,2024-04-27,Europe,241,1,6,477.53,377.0,1,1,Quadcopter,FlyPro,148.4,None
+DRN-043,2024-08-23,Europe,341,4,1,176.65,368.4,0,0,Fixed-Wing,FlyPro,106.73,Software
+DRN-016,2021-12-29,Asia,381,2,5,98.6,19.5,3,0,Fixed-Wing,SkyMall,23.77,GPS
+DRN-016,2021-10-07,Africa,474,5,1,486.36,75.0,2,1,Hexacopter,DroneHub,116.35,Software
+DRN-016,2020-03-26,Africa,390,4,3,382.2,429.7,2,1,Fixed-Wing,SkyMall,157.44,Software
+DRN-019,2023-04-30,South America,98,1,7,272.78,72.7,2,1,Quadcopter,AeroTech,240.9,None
+DRN-037,2021-12-08,Europe,263,4,0,196.42,23.9,4,0,Hybrid,SkyMall,128.96,Camera
+DRN-032,2024-04-19,Europe,397,4,1,458.2,226.1,5,1,Hybrid,SkyMall,274.41,None
+DRN-017,2021-03-19,Asia,288,2,10,175.4,143.2,2,0,Hexacopter,SkyMall,164.1,None
+DRN-002,2024-09-22,Europe,48,1,4,138.54,114.1,0,1,Hybrid,FlyPro,114.78,Camera
+DRN-013,2021-07-23,North America,450,3,0,310.98,489.9,5,1,Quadcopter,SkyMall,50.68,Camera
+DRN-001,2021-02-25,Europe,234,2,3,407.24,127.0,0,1,Fixed-Wing,DroneHub,103.79,None
+DRN-018,2020-05-17,North America,219,5,9,410.25,415.9,1,0,Fixed-Wing,AeroTech,279.26,Camera
+DRN-015,2023-09-21,Asia,405,3,5,409.81,205.7,5,1,Hexacopter,FlyPro,224.58,None
+DRN-025,2021-05-21,North America,469,2,4,352.22,95.5,2,1,Fixed-Wing,AeroWorld,217.94,Camera
+DRN-010,2021-01-30,North America,64,3,7,207.28,117.0,5,0,Fixed-Wing,AeroWorld,165.95,Battery
+DRN-019,2024-08-13,Europe,423,2,7,290.51,125.9,4,0,Quadcopter,SkyMall,118.4,GPS
+DRN-049,2021-09-09,North America,114,1,1,364.9,404.1,5,0,Fixed-Wing,AeroTech,121.43,Camera
+DRN-003,2024-06-23,Europe,23,4,7,267.33,482.5,1,1,Quadcopter,FlyPro,214.47,Motor
+DRN-030,2024-08-19,North America,314,1,2,433.91,26.6,3,0,Hybrid,AeroTech,154.84,None
+DRN-039,2024-07-04,Asia,50,5,9,429.03,88.8,3,1,Hybrid,SkyMall,179.15,Software
+DRN-005,2024-04-03,North America,446,4,6,285.22,132.3,5,0,Hexacopter,FlyPro,205.27,Motor
+DRN-022,2021-07-10,Europe,5,3,9,251.95,111.8,1,0,Hexacopter,DroneHub,140.01,GPS
+DRN-046,2024-05-04,South America,283,4,4,463.69,60.4,2,1,Hexacopter,AeroTech,205.06,Camera
+DRN-033,2020-12-15,South America,18,3,6,405.63,27.1,5,1,Quadcopter,FlyPro,278.16,None
+DRN-040,2021-01-22,North America,302,3,10,54.92,367.2,0,0,Fixed-Wing,AeroTech,196.75,Battery
+DRN-049,2022-04-08,North America,22,3,3,482.66,304.7,3,1,Fixed-Wing,SkyMall,262.21,Battery
+DRN-010,2023-07-18,South America,253,3,5,250.87,425.2,1,0,Fixed-Wing,AeroTech,211.9,GPS
+DRN-020,2023-05-29,Asia,25,1,5,318.04,443.1,4,1,Quadcopter,FlyPro,64.61,None
+DRN-020,2021-04-19,Asia,372,4,8,341.52,224.9,1,0,Quadcopter,FlyPro,199.63,None
+DRN-040,2020-12-20,Africa,136,4,7,309.46,90.4,2,0,Fixed-Wing,DroneHub,38.08,GPS
+DRN-045,2022-10-31,South America,193,3,3,96.66,423.6,1,1,Hybrid,AeroTech,213.3,Software
+DRN-020,2024-02-02,North America,21,1,4,314.27,431.5,5,0,Hexacopter,AeroTech,208.36,GPS
+DRN-045,2021-08-23,North America,201,2,10,431.81,283.5,1,0,Hexacopter,AeroTech,145.13,Battery
+DRN-042,2023-09-19,Asia,271,2,8,125.27,271.6,4,1,Hybrid,SkyMall,279.46,Motor
+DRN-021,2021-01-25,Africa,426,4,3,229.48,385.0,3,0,Fixed-Wing,SkyMall,256.41,None
+DRN-014,2022-03-11,Asia,310,5,6,168.98,354.4,5,0,Hybrid,AeroTech,161.78,Camera
+DRN-004,2022-04-15,Asia,175,4,4,81.73,180.7,0,1,Hexacopter,SkyMall,93.14,Motor
+DRN-002,2021-02-07,Asia,371,4,1,150.26,26.7,5,1,Hybrid,AeroWorld,141.78,Software
+DRN-047,2024-02-25,Africa,70,3,9,145.99,242.0,4,1,Fixed-Wing,AeroWorld,137.89,Software
+DRN-046,2020-03-12,North America,343,4,0,433.35,404.3,5,0,Fixed-Wing,SkyMall,24.58,Battery
+DRN-025,2021-05-16,Africa,359,5,5,170.94,460.5,3,1,Fixed-Wing,AeroTech,152.73,Battery
+DRN-037,2022-05-05,Africa,241,3,6,398.65,374.0,1,1,Fixed-Wing,FlyPro,66.58,None
+DRN-039,2023-01-21,Asia,216,2,2,253.95,430.7,0,0,Fixed-Wing,AeroTech,235.63,GPS
+DRN-009,2021-06-16,Asia,218,4,6,273.25,235.1,1,1,Quadcopter,SkyMall,209.02,None
+DRN-046,2021-02-20,Africa,216,3,0,103.8,284.9,3,1,Hybrid,SkyMall,106.67,Motor
+DRN-020,2023-03-06,Asia,307,5,1,352.7,371.0,3,0,Hybrid,AeroWorld,292.4,GPS
+DRN-004,2024-05-22,South America,455,5,4,210.69,51.8,3,0,Hybrid,SkyMall,79.88,Software
+DRN-014,2021-07-07,Europe,477,1,2,257.31,294.9,1,1,Fixed-Wing,SkyMall,297.37,Battery
+DRN-036,2023-12-31,South America,448,2,4,382.42,344.7,1,1,Quadcopter,FlyPro,78.28,None
+DRN-016,2022-04-05,Europe,445,3,2,362.01,332.7,1,1,Quadcopter,DroneHub,169.32,Battery
+DRN-040,2024-09-25,Europe,242,4,10,173.13,273.8,5,0,Quadcopter,DroneHub,193.04,None
+DRN-033,2023-01-12,Africa,445,5,1,257.95,398.5,1,0,Hybrid,AeroTech,262.97,GPS
+DRN-045,2024-09-14,Europe,402,5,9,263.81,436.1,1,0,Hexacopter,FlyPro,100.1,None
+DRN-040,2021-08-04,South America,62,2,2,284.94,208.1,2,1,Fixed-Wing,SkyMall,175.56,GPS
+DRN-018,2021-07-21,Africa,82,4,2,291.93,423.2,4,0,Fixed-Wing,AeroWorld,84.9,GPS
+DRN-028,2020-12-27,Europe,134,4,3,385.85,309.9,5,0,Hybrid,FlyPro,236.34,Camera
+DRN-049,2025-01-01,Africa,496,1,7,403.01,488.3,0,1,Hybrid,DroneHub,30.94,Camera
+DRN-031,2024-04-21,South America,224,3,2,144.8,66.9,5,0,Hybrid,SkyMall,121.97,None
+DRN-033,2023-01-21,Africa,206,5,0,286.79,213.3,4,0,Hybrid,FlyPro,207.22,GPS
+DRN-004,2021-03-09,Africa,86,1,0,188.3,401.7,2,1,Quadcopter,AeroTech,86.31,Battery
+DRN-039,2024-09-08,Europe,206,5,10,318.25,474.2,4,1,Hybrid,DroneHub,299.34,Software
+DRN-019,2023-05-24,Asia,74,2,5,370.47,117.0,1,1,Hybrid,AeroTech,276.07,GPS
+DRN-009,2022-06-10,South America,426,2,3,489.95,375.7,4,1,Fixed-Wing,AeroTech,51.92,Motor
+DRN-028,2021-07-24,Asia,328,3,4,410.14,209.4,5,0,Quadcopter,DroneHub,149.05,GPS
+DRN-022,2021-12-03,North America,82,3,4,163.22,320.8,3,1,Fixed-Wing,FlyPro,257.87,Battery
+DRN-001,2021-06-17,Africa,333,5,5,144.91,380.5,0,0,Quadcopter,FlyPro,298.1,Battery
+DRN-013,2023-01-29,Asia,108,1,0,468.23,274.1,0,1,Hybrid,DroneHub,64.95,Software
+DRN-028,2022-04-06,Asia,154,4,4,324.71,413.3,5,1,Hexacopter,AeroTech,100.46,Motor
+DRN-049,2023-08-25,North America,226,5,6,200.97,244.4,3,0,Hexacopter,DroneHub,201.8,None
+DRN-049,2023-08-28,Europe,240,3,9,100.26,205.4,5,0,Hexacopter,SkyMall,250.94,None
+DRN-012,2022-04-06,Africa,400,1,5,425.12,285.7,1,0,Fixed-Wing,SkyMall,134.66,Battery
+DRN-024,2024-08-27,Europe,17,5,3,438.84,376.2,1,0,Hybrid,DroneHub,241.75,None
+DRN-008,2024-08-18,South America,290,3,6,279.47,349.6,3,1,Hexacopter,AeroWorld,87.57,Software
+DRN-039,2021-02-19,Asia,240,4,8,140.23,66.4,3,1,Hexacopter,FlyPro,227.97,Motor
+DRN-004,2023-11-01,Asia,183,5,3,88.52,455.8,0,0,Hybrid,SkyMall,76.22,Motor
+DRN-039,2021-07-19,Asia,310,1,8,304.63,475.2,1,1,Hexacopter,AeroWorld,56.36,Software
+DRN-034,2024-06-20,Africa,185,2,6,201.08,153.2,3,0,Hybrid,DroneHub,90.29,Software
+DRN-025,2020-12-05,Asia,118,2,0,494.78,136.6,3,0,Hybrid,FlyPro,253.88,Battery
+DRN-012,2023-03-28,Africa,217,2,9,208.03,494.4,4,1,Hexacopter,SkyMall,120.35,Motor
+DRN-022,2022-10-08,North America,397,3,5,289.54,365.7,1,1,Fixed-Wing,DroneHub,297.14,Camera
+DRN-011,2020-07-20,North America,271,1,9,108.09,150.9,0,1,Hexacopter,DroneHub,55.24,Motor
+DRN-015,2022-07-26,Africa,497,1,1,464.76,493.9,0,0,Hybrid,DroneHub,195.54,None
+DRN-021,2022-07-12,Europe,360,3,5,363.35,43.5,3,0,Quadcopter,FlyPro,223.96,Software
+DRN-020,2021-02-13,Africa,77,4,9,455.09,328.5,2,1,Hybrid,FlyPro,47.53,GPS
+DRN-005,2021-05-23,Europe,410,2,10,301.06,420.4,4,1,Quadcopter,DroneHub,296.71,GPS
+DRN-010,2020-08-15,Africa,439,1,2,360.18,175.3,2,1,Fixed-Wing,DroneHub,21.82,GPS
+DRN-043,2022-05-31,Asia,143,2,0,127.96,90.5,3,1,Hexacopter,AeroWorld,190.66,Software
+DRN-020,2022-10-13,South America,97,3,9,246.75,47.2,4,0,Hybrid,AeroTech,86.04,None
+DRN-019,2021-01-24,Africa,368,3,9,142.42,260.1,0,0,Hybrid,AeroWorld,56.12,GPS
+DRN-038,2022-08-15,Asia,495,3,0,190.94,193.2,1,0,Quadcopter,DroneHub,170.47,Camera
+DRN-003,2023-11-02,South America,177,5,5,201.3,187.3,3,0,Quadcopter,AeroWorld,245.19,Battery
+DRN-005,2023-02-19,Asia,227,3,0,156.62,402.4,2,1,Fixed-Wing,SkyMall,192.04,GPS
+DRN-004,2022-11-23,South America,313,4,8,138.51,36.0,4,0,Hexacopter,DroneHub,190.06,GPS
+DRN-029,2023-03-15,Europe,296,2,4,326.48,424.6,3,0,Hexacopter,FlyPro,205.8,Battery
+DRN-005,2023-01-05,South America,319,2,1,480.5,313.7,1,0,Hexacopter,SkyMall,117.75,Camera
+DRN-039,2020-01-27,Europe,184,3,5,178.67,252.9,0,0,Fixed-Wing,SkyMall,164.02,Camera
+DRN-019,2021-11-23,Asia,300,5,0,495.4,238.2,2,0,Hexacopter,FlyPro,119.79,GPS
+DRN-016,2024-03-05,North America,226,5,2,253.47,231.0,4,0,Hybrid,SkyMall,198.43,GPS
+DRN-016,2022-01-20,North America,11,1,0,462.41,350.1,4,1,Fixed-Wing,DroneHub,292.53,None
+DRN-023,2024-02-22,Africa,420,4,1,251.44,62.6,5,0,Quadcopter,AeroTech,44.98,Motor
+DRN-007,2024-01-12,Europe,321,2,3,84.94,20.9,2,0,Hexacopter,AeroWorld,205.22,Motor
+DRN-006,2022-03-19,Africa,27,4,7,488.57,425.3,1,1,Hexacopter,AeroWorld,132.94,Software
+DRN-031,2022-12-12,North America,434,5,7,161.65,248.5,2,1,Hybrid,FlyPro,30.07,Camera
+DRN-039,2021-11-05,Europe,283,5,8,80.48,125.2,4,1,Quadcopter,AeroWorld,242.02,GPS
+DRN-008,2021-04-12,Africa,327,3,6,320.1,344.2,2,1,Fixed-Wing,AeroWorld,131.76,GPS
+DRN-032,2023-01-26,Africa,313,1,0,361.38,17.6,0,1,Quadcopter,AeroWorld,134.14,None
+DRN-018,2021-03-18,Asia,344,2,4,220.02,382.3,2,1,Quadcopter,FlyPro,241.27,Motor
+DRN-007,2021-07-31,Africa,180,5,8,476.09,86.1,2,1,Hybrid,AeroWorld,135.44,None
+DRN-018,2022-08-04,Asia,139,2,0,290.29,184.3,4,1,Fixed-Wing,AeroWorld,87.32,Battery
+DRN-021,2023-12-07,Asia,436,5,5,497.29,316.4,3,1,Hexacopter,SkyMall,266.45,Motor
+DRN-016,2021-07-14,North America,433,1,0,151.79,303.1,1,0,Fixed-Wing,DroneHub,261.83,None
+DRN-023,2020-02-11,South America,326,3,9,382.95,87.1,4,0,Quadcopter,AeroWorld,101.43,GPS
+DRN-006,2023-04-17,North America,247,1,9,196.1,209.7,2,1,Hybrid,SkyMall,220.87,None
+DRN-034,2024-09-02,Europe,117,1,10,388.67,396.2,0,0,Hexacopter,DroneHub,120.69,Software
+DRN-015,2020-06-25,South America,145,4,1,203.63,226.1,1,0,Quadcopter,SkyMall,286.48,GPS
+DRN-008,2022-03-11,Europe,277,3,6,271.97,72.3,5,0,Hexacopter,SkyMall,266.06,GPS
+DRN-010,2020-08-29,Europe,56,2,8,119.07,369.0,2,1,Hybrid,SkyMall,145.57,Software
+DRN-040,2020-02-22,Africa,337,4,5,326.9,399.9,2,0,Quadcopter,AeroTech,55.64,Camera
+DRN-014,2023-10-03,Europe,289,1,0,456.64,43.4,3,0,Hexacopter,SkyMall,118.23,None
+DRN-016,2020-12-03,Asia,323,1,9,341.6,319.5,5,1,Hybrid,AeroTech,176.4,Software
+DRN-005,2021-01-04,North America,99,4,6,273.03,379.2,2,1,Quadcopter,AeroTech,169.45,Camera
+DRN-050,2022-08-24,South America,415,5,2,338.4,289.4,3,1,Quadcopter,SkyMall,78.63,GPS
+DRN-003,2023-06-17,North America,92,3,2,199.88,393.1,3,0,Hexacopter,AeroWorld,219.72,Software
+DRN-045,2021-01-13,Africa,6,4,9,250.87,82.7,2,0,Hybrid,AeroTech,192.4,Camera
+DRN-016,2020-04-26,Asia,204,1,3,125.67,375.6,2,0,Fixed-Wing,SkyMall,157.95,Motor
+DRN-041,2023-01-08,South America,346,3,6,307.09,477.5,5,1,Fixed-Wing,AeroWorld,79.77,Software
+DRN-025,2024-06-10,North America,53,1,5,269.62,480.6,2,1,Hexacopter,SkyMall,223.08,Motor
+DRN-010,2020-08-06,South America,16,4,1,248.23,329.8,3,1,Hybrid,FlyPro,92.83,GPS
+DRN-022,2020-12-02,North America,490,1,6,373.31,130.4,2,0,Hybrid,AeroWorld,283.42,GPS
+DRN-025,2022-09-24,South America,193,3,10,491.23,167.0,2,0,Hexacopter,DroneHub,44.97,Software
+DRN-038,2020-02-06,Africa,82,1,10,453.07,214.4,4,0,Fixed-Wing,FlyPro,44.29,Battery
+DRN-033,2023-10-23,Africa,32,4,6,468.65,71.1,1,0,Fixed-Wing,DroneHub,258.56,Battery
+DRN-009,2021-08-16,South America,15,4,4,363.12,304.6,5,0,Quadcopter,AeroWorld,191.16,Battery
+DRN-034,2020-04-05,Europe,157,5,7,224.82,463.9,0,0,Hybrid,AeroWorld,161.57,Battery
+DRN-011,2024-04-04,Africa,202,2,9,423.31,228.5,1,1,Hybrid,AeroWorld,184.74,Software
+DRN-042,2022-01-28,North America,131,3,7,305.68,336.2,3,1,Fixed-Wing,DroneHub,164.98,None
+DRN-034,2022-12-30,South America,333,5,9,160.43,206.7,0,0,Hexacopter,AeroWorld,251.3,None
+DRN-038,2024-05-17,Asia,131,1,2,476.61,272.3,4,0,Quadcopter,DroneHub,270.74,Software
+DRN-034,2020-01-24,North America,14,5,10,217.96,227.8,3,1,Quadcopter,SkyMall,126.73,Camera
+DRN-042,2021-03-03,North America,429,2,3,213.81,226.7,1,1,Quadcopter,AeroWorld,113.31,None
+DRN-032,2021-07-21,South America,152,1,7,411.91,320.2,4,0,Hexacopter,DroneHub,64.28,Camera
+DRN-003,2022-06-28,North America,351,5,4,468.21,54.6,4,0,Fixed-Wing,AeroWorld,288.01,Battery
+DRN-011,2020-10-25,Europe,426,5,0,55.05,340.6,4,0,Fixed-Wing,AeroWorld,225.65,Software
+DRN-005,2023-04-11,North America,360,5,6,471.19,176.5,2,0,Quadcopter,FlyPro,82.02,Battery
+DRN-036,2024-07-26,Africa,345,1,8,455.89,188.4,1,0,Hexacopter,DroneHub,251.33,None
+DRN-011,2020-03-28,Europe,397,2,5,276.98,183.5,0,1,Quadcopter,SkyMall,149.03,None
+DRN-050,2024-06-11,Asia,448,2,10,177.46,226.6,3,0,Quadcopter,AeroTech,258.79,Software
+DRN-007,2022-10-28,Europe,160,1,2,439.98,415.0,1,0,Quadcopter,AeroTech,210.52,None
+DRN-004,2022-02-27,Asia,20,5,6,373.34,402.6,1,1,Hexacopter,AeroTech,275.84,Camera
+DRN-018,2022-05-05,Europe,178,4,2,386.31,366.4,4,0,Hexacopter,AeroTech,167.68,Software
+DRN-018,2020-08-29,Africa,373,4,6,216.03,450.1,0,1,Fixed-Wing,SkyMall,165.31,Battery
+DRN-003,2023-03-10,South America,325,3,3,481.19,131.4,5,0,Fixed-Wing,AeroWorld,22.59,None
+DRN-045,2020-12-15,South America,368,2,4,184.84,33.0,1,0,Fixed-Wing,AeroTech,282.12,None
+DRN-043,2020-08-19,Africa,112,3,5,361.66,101.1,4,1,Hybrid,AeroTech,125.59,Motor
+DRN-038,2024-05-13,South America,63,1,8,253.3,145.0,4,1,Fixed-Wing,FlyPro,107.08,Battery
+DRN-013,2024-03-11,Asia,128,4,1,141.63,314.7,0,0,Fixed-Wing,DroneHub,63.01,None
+DRN-019,2024-03-21,Africa,210,1,1,139.7,104.2,1,1,Hexacopter,DroneHub,151.31,Motor
+DRN-037,2023-05-30,Europe,208,3,5,152.37,39.3,3,1,Fixed-Wing,DroneHub,27.06,GPS
+DRN-018,2023-04-18,South America,373,3,3,263.85,140.9,5,1,Quadcopter,FlyPro,276.61,Motor
+DRN-031,2023-09-18,North America,391,4,4,59.85,438.4,0,0,Quadcopter,AeroTech,256.16,Camera
+DRN-045,2022-04-10,Africa,318,3,7,420.21,205.6,0,0,Hexacopter,SkyMall,143.67,Battery
+DRN-045,2024-03-30,South America,88,5,7,377.07,332.2,1,0,Hexacopter,SkyMall,79.67,Motor
+DRN-007,2022-05-30,North America,165,3,3,296.58,299.3,0,0,Hexacopter,DroneHub,26.48,GPS
+DRN-011,2021-04-14,Asia,487,2,5,267.99,101.1,0,0,Hybrid,AeroWorld,143.1,GPS
+DRN-011,2022-08-09,Europe,172,2,5,378.1,419.2,3,0,Hexacopter,SkyMall,88.36,None
+DRN-049,2021-05-27,Europe,381,3,1,110.23,388.2,4,1,Hexacopter,SkyMall,136.45,Camera
+DRN-041,2023-07-04,Europe,236,2,3,195.74,296.0,5,1,Hexacopter,DroneHub,47.78,GPS
+DRN-027,2024-05-22,Europe,129,5,10,430.13,49.7,2,0,Hybrid,FlyPro,156.51,None
+DRN-032,2021-06-12,North America,213,3,0,133.15,496.0,4,0,Hybrid,AeroTech,211.84,None
+DRN-040,2023-08-10,Asia,67,4,6,268.64,287.9,0,0,Fixed-Wing,AeroWorld,122.22,None
+DRN-034,2022-05-11,Africa,246,5,3,262.0,135.6,4,0,Fixed-Wing,SkyMall,28.7,Battery
+DRN-026,2024-07-13,North America,455,2,5,66.61,264.2,1,0,Fixed-Wing,AeroTech,276.09,Camera
+DRN-039,2023-11-09,Africa,324,5,5,430.63,42.2,3,1,Hexacopter,AeroWorld,202.88,GPS
+DRN-046,2024-07-07,Asia,422,1,7,493.45,197.5,1,1,Quadcopter,DroneHub,141.06,None
+DRN-034,2020-07-09,Europe,313,5,7,104.63,287.3,1,1,Hybrid,AeroTech,251.59,None
+DRN-042,2024-02-13,Europe,160,4,8,114.49,204.8,2,0,Hybrid,AeroWorld,55.87,Camera
+DRN-014,2020-08-17,South America,249,3,3,438.95,320.7,2,1,Fixed-Wing,AeroWorld,234.45,None
+DRN-021,2023-05-23,South America,472,5,7,480.57,227.5,4,1,Fixed-Wing,DroneHub,235.39,Software
+DRN-004,2024-07-31,South America,190,3,8,90.36,473.4,3,1,Quadcopter,AeroTech,128.43,None
+DRN-042,2024-06-06,North America,368,2,1,417.94,31.3,5,0,Hybrid,DroneHub,172.44,GPS
+DRN-041,2021-11-26,South America,215,5,4,167.99,54.3,3,0,Hexacopter,AeroWorld,243.27,Camera
+DRN-019,2024-11-02,Europe,327,2,9,101.35,453.3,5,0,Hybrid,AeroTech,298.67,Camera
+DRN-033,2021-01-15,Asia,452,1,2,385.46,145.1,0,0,Hybrid,FlyPro,167.15,GPS
+DRN-039,2022-04-18,North America,473,3,9,413.12,275.5,5,1,Fixed-Wing,SkyMall,114.57,Battery
+DRN-008,2024-04-21,Asia,15,5,1,212.82,72.5,1,1,Hybrid,FlyPro,99.22,Battery
+DRN-025,2024-01-10,Europe,409,5,7,113.87,158.6,1,0,Hexacopter,FlyPro,69.89,Software
+DRN-033,2024-08-06,Europe,446,5,5,100.63,48.5,3,1,Quadcopter,SkyMall,168.53,Battery
+DRN-014,2024-01-01,North America,151,5,9,72.95,125.6,0,0,Fixed-Wing,FlyPro,179.14,Software
+DRN-027,2023-05-20,North America,214,4,8,239.61,433.3,0,0,Hybrid,SkyMall,295.85,GPS
+DRN-018,2024-06-03,South America,447,2,10,122.61,437.1,3,0,Fixed-Wing,DroneHub,131.54,Battery
+DRN-032,2024-10-28,South America,99,5,5,242.08,189.4,2,0,Hexacopter,AeroWorld,151.76,Battery
+DRN-022,2024-12-15,South America,279,4,8,92.51,223.5,4,0,Hybrid,AeroWorld,189.04,Software
+DRN-048,2021-02-01,Europe,277,1,5,487.18,205.4,3,0,Hybrid,DroneHub,160.4,Motor
+DRN-012,2020-12-04,Asia,424,1,1,318.91,75.9,2,1,Fixed-Wing,DroneHub,200.74,Battery
+DRN-038,2024-12-30,Africa,292,2,7,299.25,170.0,0,1,Hexacopter,AeroWorld,261.08,None
+DRN-025,2022-11-22,Europe,241,5,9,334.32,411.7,4,1,Hexacopter,SkyMall,258.89,None
+DRN-016,2021-01-31,North America,73,5,5,489.92,464.7,3,1,Quadcopter,AeroWorld,117.35,Software
+DRN-041,2020-10-10,Africa,8,2,8,335.85,272.9,0,0,Hexacopter,AeroWorld,115.34,Motor
+DRN-010,2023-01-27,Africa,408,3,3,179.93,290.5,0,1,Quadcopter,DroneHub,181.63,GPS
+DRN-029,2022-04-13,North America,18,4,9,365.26,80.7,3,1,Hybrid,AeroWorld,290.6,None
+DRN-005,2024-08-20,Asia,282,4,8,461.17,148.7,1,0,Quadcopter,SkyMall,102.51,Motor
+DRN-049,2023-05-30,Asia,284,1,10,121.14,489.4,3,1,Hybrid,DroneHub,155.21,GPS
+DRN-043,2021-11-04,North America,1,5,3,185.41,120.5,3,0,Quadcopter,DroneHub,30.27,Motor
+DRN-020,2023-10-28,Europe,421,5,3,81.97,414.3,1,1,Quadcopter,AeroWorld,212.69,Camera
+DRN-033,2021-12-11,Africa,309,2,3,313.29,53.4,0,1,Hybrid,AeroTech,263.26,Motor
+DRN-039,2022-11-05,North America,247,1,7,101.4,235.4,5,0,Hexacopter,DroneHub,177.06,Camera
+DRN-006,2022-08-06,North America,323,2,4,363.28,295.5,2,1,Quadcopter,AeroTech,53.82,None
+DRN-014,2024-12-22,South America,27,5,2,393.79,16.8,4,1,Fixed-Wing,AeroWorld,164.6,Motor
+DRN-008,2021-04-28,South America,188,3,9,444.87,175.6,0,0,Fixed-Wing,AeroTech,179.29,Battery
+DRN-036,2024-07-10,Asia,133,2,8,204.49,74.0,4,0,Hexacopter,AeroWorld,122.26,Battery
+DRN-019,2024-11-23,Europe,362,3,4,256.86,17.5,5,1,Hybrid,AeroWorld,246.67,None
+DRN-050,2022-08-15,South America,118,3,1,152.38,123.6,5,0,Hexacopter,AeroTech,150.57,Software
+DRN-004,2022-06-29,Africa,171,1,1,246.91,331.3,0,0,Quadcopter,SkyMall,24.41,GPS
+DRN-045,2024-10-29,South America,330,3,6,480.71,72.8,1,1,Hexacopter,DroneHub,134.26,None
+DRN-033,2021-04-13,North America,452,2,5,447.67,206.9,3,1,Hexacopter,AeroTech,95.93,Software
+DRN-050,2024-06-24,Europe,76,4,4,78.7,159.1,5,0,Hybrid,AeroWorld,295.39,Battery
+DRN-046,2024-02-11,Europe,193,3,10,323.43,300.0,3,1,Hexacopter,SkyMall,103.79,Software
+DRN-027,2022-01-13,North America,61,1,3,431.67,19.1,1,1,Hexacopter,SkyMall,195.04,None
+DRN-015,2024-12-18,Africa,238,4,10,125.33,375.2,0,1,Quadcopter,SkyMall,88.38,Motor
+DRN-040,2024-08-11,Europe,306,2,9,59.77,236.6,5,0,Quadcopter,DroneHub,100.55,None
+DRN-003,2023-10-25,North America,423,5,6,276.72,52.4,1,0,Quadcopter,DroneHub,58.92,Software
+DRN-029,2021-03-06,Africa,236,5,3,499.89,180.5,4,0,Fixed-Wing,AeroTech,81.34,Software
+DRN-019,2022-10-26,Europe,298,2,3,204.69,335.3,2,0,Hexacopter,SkyMall,169.03,Battery
+DRN-033,2024-01-09,South America,105,5,1,83.72,475.5,1,1,Hexacopter,AeroTech,37.36,Software
+DRN-039,2023-09-03,North America,461,1,5,431.17,427.7,5,0,Hexacopter,DroneHub,126.38,Motor
+DRN-032,2024-05-10,North America,447,2,6,381.38,334.1,4,0,Hybrid,AeroTech,150.17,Camera
+DRN-014,2022-07-28,South America,137,3,4,134.63,377.1,2,0,Hexacopter,DroneHub,179.62,GPS
+DRN-033,2024-03-05,Asia,51,5,8,475.75,309.0,5,1,Hybrid,FlyPro,65.14,Motor
+DRN-020,2022-12-04,South America,139,3,3,154.59,335.0,4,0,Quadcopter,SkyMall,80.78,Software
+DRN-039,2020-04-22,North America,218,4,10,171.37,319.9,5,0,Quadcopter,SkyMall,169.24,Camera
+DRN-005,2023-11-26,Europe,183,1,2,228.68,155.5,2,0,Quadcopter,AeroTech,38.77,None
+DRN-044,2022-05-20,North America,147,1,10,477.61,282.6,0,1,Fixed-Wing,SkyMall,57.39,GPS
+DRN-025,2021-10-27,North America,194,4,7,59.85,316.1,1,1,Quadcopter,DroneHub,26.31,Camera
+DRN-019,2020-03-23,Asia,307,1,10,487.63,276.8,5,0,Hexacopter,AeroTech,289.5,None
+DRN-018,2023-09-11,South America,355,3,9,314.71,410.9,3,0,Hybrid,FlyPro,93.84,Software
+DRN-049,2022-12-10,South America,479,5,8,395.81,331.8,0,0,Quadcopter,AeroTech,129.87,Camera
+DRN-014,2021-07-28,Europe,493,2,4,123.68,135.2,3,1,Hexacopter,DroneHub,229.03,Motor
+DRN-045,2022-03-27,Europe,406,3,3,461.53,431.9,5,0,Quadcopter,FlyPro,71.32,Motor
+DRN-034,2022-03-07,Europe,447,5,6,487.94,165.1,5,1,Fixed-Wing,AeroTech,28.7,GPS
+DRN-025,2020-10-14,South America,212,5,5,159.18,374.6,1,1,Quadcopter,AeroWorld,278.84,Battery
+DRN-014,2020-10-12,South America,23,4,1,76.03,382.0,3,1,Quadcopter,AeroTech,72.24,Battery
+DRN-022,2021-12-09,Europe,93,2,9,303.27,423.3,1,0,Hybrid,DroneHub,61.4,Motor
+DRN-022,2024-02-10,North America,355,1,2,149.46,289.0,3,0,Fixed-Wing,AeroTech,145.12,Battery
+DRN-002,2020-05-30,Asia,322,4,9,151.15,374.6,5,0,Fixed-Wing,FlyPro,137.81,Battery
+DRN-037,2024-02-23,South America,378,4,1,166.9,480.5,0,1,Fixed-Wing,AeroWorld,171.72,GPS
+DRN-018,2023-12-08,North America,298,3,6,266.65,15.9,4,0,Quadcopter,AeroTech,118.31,Software
+DRN-010,2023-06-17,Africa,21,5,0,98.35,40.4,4,0,Fixed-Wing,SkyMall,32.43,Camera
+DRN-035,2023-06-02,South America,109,1,4,484.83,302.5,4,0,Hexacopter,AeroTech,185.21,Motor
+DRN-002,2021-09-11,Europe,38,4,0,382.7,89.0,2,1,Hexacopter,AeroWorld,139.53,Software
+DRN-021,2023-10-16,North America,262,5,6,94.29,422.2,5,1,Hexacopter,SkyMall,47.65,Battery
+DRN-012,2024-04-09,Europe,350,3,9,476.48,72.4,2,1,Hybrid,DroneHub,263.45,None
+DRN-016,2024-04-29,South America,247,2,10,221.45,38.6,3,1,Hybrid,FlyPro,267.39,GPS
+DRN-026,2020-02-21,North America,479,5,3,98.69,49.8,5,0,Quadcopter,AeroTech,141.04,GPS
+DRN-024,2024-10-14,Europe,111,1,10,310.57,378.1,3,1,Quadcopter,SkyMall,287.32,Software
+DRN-031,2021-02-16,Asia,313,1,9,428.81,106.5,1,0,Quadcopter,AeroWorld,153.29,Battery
+DRN-046,2021-12-14,Asia,305,3,10,470.19,174.2,0,0,Fixed-Wing,AeroWorld,227.89,Battery
+DRN-033,2021-05-26,Europe,9,2,4,463.52,165.8,0,1,Hexacopter,AeroTech,207.02,Battery
+DRN-050,2021-07-26,Europe,230,1,0,108.92,401.9,3,1,Hexacopter,SkyMall,282.6,Camera
+DRN-027,2020-02-17,North America,87,2,4,307.94,64.0,0,0,Quadcopter,AeroWorld,184.83,GPS
+DRN-043,2023-01-06,Africa,147,1,7,478.88,159.0,2,0,Hybrid,FlyPro,140.37,Battery
+DRN-038,2022-05-28,South America,454,2,10,147.18,339.4,3,1,Hybrid,FlyPro,207.8,Camera
+DRN-019,2020-08-26,North America,217,2,9,139.04,471.2,3,1,Quadcopter,AeroTech,164.13,None
+DRN-014,2022-09-18,Asia,241,2,4,85.17,390.5,5,0,Hybrid,AeroWorld,261.48,Software
+DRN-035,2021-03-03,Africa,363,3,0,145.6,115.8,4,1,Hybrid,FlyPro,113.29,None
+DRN-013,2023-05-03,Asia,372,5,4,75.71,105.2,5,1,Fixed-Wing,DroneHub,218.29,GPS
+DRN-043,2021-03-23,Africa,90,1,2,340.23,290.4,1,1,Quadcopter,SkyMall,110.22,Software
+DRN-036,2021-01-28,Asia,35,4,3,441.82,150.1,2,0,Fixed-Wing,AeroTech,242.53,Camera
+DRN-050,2023-06-22,North America,402,2,0,204.96,120.8,0,1,Fixed-Wing,AeroWorld,122.69,Camera
+DRN-013,2020-11-22,Africa,303,4,0,78.4,132.9,5,1,Hexacopter,SkyMall,278.27,Software
+DRN-050,2024-12-06,Europe,350,5,4,192.22,111.3,4,0,Fixed-Wing,FlyPro,185.47,GPS
+DRN-043,2020-10-12,Africa,318,1,4,180.38,64.3,0,0,Fixed-Wing,FlyPro,207.79,Software
+DRN-009,2020-06-06,Africa,260,1,8,354.96,108.3,0,0,Hybrid,DroneHub,157.26,Camera
+DRN-006,2024-04-25,Asia,187,2,8,240.4,116.3,4,0,Hybrid,DroneHub,42.57,Battery
+DRN-005,2021-09-09,Europe,361,3,6,429.33,302.3,5,1,Hybrid,FlyPro,137.81,Camera
+DRN-040,2022-05-17,Africa,240,5,2,291.08,384.7,0,0,Hybrid,AeroTech,77.09,Software
+DRN-033,2023-05-16,South America,220,3,5,144.64,162.0,2,0,Hybrid,AeroWorld,179.97,Camera
+DRN-015,2023-02-12,South America,411,1,0,244.92,41.2,3,1,Fixed-Wing,AeroTech,151.82,Motor
+DRN-027,2020-11-18,Europe,31,3,9,328.04,461.3,3,1,Hexacopter,DroneHub,94.76,Software
+DRN-046,2020-05-18,South America,434,4,10,312.21,64.0,4,0,Hybrid,AeroTech,82.87,Camera
+DRN-021,2024-12-10,South America,254,1,7,412.36,292.1,0,1,Hybrid,FlyPro,156.15,Camera
+DRN-023,2022-03-08,North America,445,5,6,347.27,412.0,0,1,Hybrid,SkyMall,175.44,Battery
+DRN-049,2022-08-11,North America,247,1,0,435.84,308.9,1,0,Hexacopter,FlyPro,215.23,Software
+DRN-019,2020-08-28,South America,243,4,0,462.62,278.3,2,0,Hexacopter,AeroWorld,37.76,Camera
+DRN-036,2022-08-22,Asia,431,5,4,376.31,418.6,1,1,Hexacopter,FlyPro,126.91,Battery
+DRN-048,2020-10-27,Asia,414,2,0,60.93,361.7,3,1,Quadcopter,SkyMall,53.96,Software
+DRN-018,2023-08-17,Europe,217,2,9,185.53,493.4,3,1,Fixed-Wing,AeroWorld,153.57,Motor
+DRN-023,2020-06-23,North America,384,5,0,367.65,126.6,3,0,Quadcopter,AeroWorld,268.68,Battery
+DRN-038,2022-08-05,Europe,257,5,5,204.08,324.9,0,1,Quadcopter,DroneHub,246.76,Camera
+DRN-009,2023-03-17,Africa,135,1,0,185.72,474.3,3,1,Hybrid,SkyMall,77.91,GPS
+DRN-040,2021-06-19,Africa,99,1,6,205.17,451.3,1,1,Hybrid,FlyPro,94.98,Software
+DRN-024,2022-12-09,North America,320,2,9,487.32,395.3,5,1,Fixed-Wing,FlyPro,28.08,Software
+DRN-001,2022-08-04,Europe,365,3,1,362.27,270.9,1,1,Hexacopter,AeroWorld,238.2,GPS
+DRN-042,2021-05-19,North America,32,5,0,320.32,140.9,5,1,Hexacopter,SkyMall,67.6,GPS
+DRN-008,2021-11-17,Europe,272,2,9,253.01,365.3,5,1,Fixed-Wing,AeroTech,276.39,GPS
+DRN-001,2020-11-01,North America,141,1,2,460.75,230.9,5,1,Hybrid,SkyMall,108.06,Battery
+DRN-038,2023-07-15,Africa,239,5,5,495.15,144.1,4,1,Fixed-Wing,DroneHub,96.08,Camera
+DRN-018,2023-07-14,Europe,159,3,7,112.21,460.9,1,1,Fixed-Wing,AeroTech,94.16,None
+DRN-020,2023-02-20,North America,488,3,5,441.4,335.2,0,0,Quadcopter,AeroWorld,69.97,Camera
+DRN-007,2023-01-21,Europe,24,2,4,64.86,345.3,0,1,Quadcopter,AeroTech,292.19,Battery
+DRN-032,2022-09-06,South America,392,1,9,181.58,458.8,5,0,Hybrid,AeroTech,93.2,Camera
+DRN-009,2022-06-06,Asia,53,1,0,471.11,477.9,2,1,Fixed-Wing,FlyPro,35.14,Software
+DRN-021,2024-09-11,North America,377,1,6,194.01,282.0,4,1,Quadcopter,DroneHub,181.23,Camera
+DRN-046,2024-09-20,Asia,28,5,1,339.83,120.8,2,1,Quadcopter,AeroTech,29.03,Camera
+DRN-044,2022-01-08,North America,64,1,0,305.85,304.5,1,1,Hexacopter,DroneHub,27.84,Battery
+DRN-031,2024-03-10,Europe,220,1,9,181.16,437.8,4,0,Hybrid,SkyMall,251.14,Software
+DRN-016,2022-08-22,Europe,427,5,8,273.43,299.8,1,0,Hybrid,SkyMall,145.99,Camera
+DRN-011,2024-01-29,South America,280,4,7,456.73,326.5,3,0,Hexacopter,DroneHub,141.49,GPS
+DRN-016,2020-03-11,Europe,253,4,5,111.58,356.5,5,1,Hexacopter,AeroTech,108.79,Camera
+DRN-006,2022-01-03,North America,131,5,1,356.62,358.2,0,0,Fixed-Wing,AeroWorld,117.22,Motor
+DRN-032,2021-05-02,South America,229,1,6,278.03,96.6,0,1,Hybrid,AeroTech,181.72,Battery
+DRN-049,2024-08-05,North America,279,4,4,251.49,97.4,1,0,Hexacopter,AeroWorld,227.19,Motor
+DRN-020,2023-11-22,South America,371,3,6,67.0,374.9,1,1,Quadcopter,DroneHub,149.15,Motor
+DRN-010,2023-08-01,Europe,39,2,8,405.61,69.4,0,1,Quadcopter,AeroWorld,125.74,GPS
+DRN-025,2022-03-08,Europe,414,2,2,228.63,109.4,3,0,Hexacopter,FlyPro,197.08,Camera
+DRN-005,2021-05-07,South America,411,3,7,83.47,324.4,1,0,Hybrid,SkyMall,47.65,Battery
+DRN-038,2024-04-28,Asia,39,2,2,484.43,114.2,0,1,Quadcopter,AeroWorld,263.0,None
+DRN-022,2021-07-30,Africa,213,5,4,437.22,46.4,1,0,Quadcopter,AeroTech,174.68,GPS
+DRN-029,2024-04-29,North America,486,2,4,368.31,368.5,1,1,Hexacopter,SkyMall,196.57,GPS
+DRN-003,2022-09-07,South America,285,3,8,426.95,236.6,0,1,Hybrid,AeroTech,76.5,None
+DRN-030,2021-06-30,Asia,108,3,7,314.99,138.2,5,1,Hexacopter,DroneHub,175.97,None
+DRN-020,2024-04-10,Europe,201,2,7,290.78,476.0,5,1,Quadcopter,DroneHub,249.87,Motor
+DRN-042,2024-03-21,North America,448,4,1,250.51,93.9,1,0,Fixed-Wing,SkyMall,284.6,Motor
+DRN-042,2024-09-16,North America,233,5,2,265.04,302.8,3,0,Fixed-Wing,FlyPro,131.97,Software
+DRN-045,2022-12-09,Asia,83,4,10,452.51,320.9,0,1,Hexacopter,FlyPro,168.91,None
+DRN-016,2020-04-04,Europe,72,3,7,173.68,277.7,3,1,Quadcopter,SkyMall,223.4,Motor
+DRN-013,2024-05-01,North America,192,1,3,444.72,329.8,2,0,Quadcopter,FlyPro,59.27,Motor
+DRN-044,2020-11-19,Africa,466,3,9,464.65,292.6,1,1,Fixed-Wing,FlyPro,211.11,Motor
+DRN-015,2020-09-20,Europe,332,2,3,183.18,420.0,1,1,Quadcopter,FlyPro,145.83,Motor
+DRN-031,2021-02-24,North America,22,4,4,326.89,352.5,0,1,Fixed-Wing,AeroTech,177.66,None
+DRN-049,2021-03-31,North America,273,1,1,413.19,157.8,0,1,Fixed-Wing,DroneHub,82.61,Software
+DRN-011,2022-02-24,Africa,137,3,4,112.52,213.8,4,1,Fixed-Wing,SkyMall,40.44,Battery
+DRN-017,2021-03-14,Asia,380,3,0,209.15,166.7,5,0,Hexacopter,SkyMall,74.63,None
+DRN-001,2022-02-01,Asia,243,2,0,76.78,29.5,3,1,Hexacopter,FlyPro,241.98,None
+DRN-047,2022-06-05,Africa,379,2,3,396.94,199.6,2,0,Fixed-Wing,AeroTech,128.72,Motor
+DRN-005,2023-06-26,South America,337,1,1,194.5,106.0,0,0,Quadcopter,AeroWorld,290.11,Motor
+DRN-024,2023-12-01,Africa,157,5,5,72.65,486.6,5,1,Fixed-Wing,DroneHub,185.96,None
+DRN-028,2023-03-11,Africa,262,2,10,175.2,376.5,5,0,Hexacopter,SkyMall,98.37,None
+DRN-043,2024-11-22,North America,205,2,1,216.69,88.5,5,1,Quadcopter,AeroWorld,109.32,Battery
+DRN-027,2020-07-11,South America,374,2,9,261.94,301.8,3,1,Quadcopter,SkyMall,267.74,Battery
+DRN-003,2020-03-06,Europe,403,1,6,93.21,130.9,4,1,Hybrid,AeroWorld,186.72,Camera
+DRN-014,2021-05-31,North America,31,5,0,462.07,310.3,1,0,Quadcopter,DroneHub,196.55,Software
+DRN-041,2022-09-27,Europe,104,4,0,197.44,306.4,2,1,Hexacopter,FlyPro,222.14,Battery
+DRN-050,2023-09-12,Europe,172,2,6,470.09,311.8,2,0,Quadcopter,SkyMall,219.42,Battery
+DRN-037,2023-08-03,South America,230,2,0,147.64,101.9,4,1,Fixed-Wing,DroneHub,45.31,Software
+DRN-036,2021-01-14,South America,74,2,7,126.56,436.9,5,0,Quadcopter,DroneHub,266.71,GPS
+DRN-027,2020-11-24,Africa,402,2,4,78.38,154.9,2,1,Quadcopter,AeroWorld,97.9,None
+DRN-042,2022-05-25,Asia,35,1,2,257.15,70.3,1,0,Hexacopter,DroneHub,129.56,Camera
+DRN-038,2021-05-12,North America,238,4,7,442.55,499.2,4,1,Quadcopter,SkyMall,134.42,Battery
+DRN-023,2023-03-06,North America,307,4,7,91.32,189.9,2,0,Quadcopter,AeroTech,241.4,Battery
+DRN-018,2022-12-14,North America,16,2,5,419.33,33.4,3,0,Fixed-Wing,AeroTech,80.86,Software
+DRN-038,2022-06-03,Europe,479,5,4,105.95,267.1,5,1,Fixed-Wing,AeroTech,255.15,Camera
+DRN-030,2023-11-20,South America,63,1,4,344.54,11.1,4,1,Quadcopter,SkyMall,67.02,Software
+DRN-045,2021-05-26,South America,417,4,10,279.39,445.4,2,0,Fixed-Wing,FlyPro,284.49,Battery
+DRN-050,2021-01-31,Asia,418,2,8,181.44,334.0,4,0,Quadcopter,AeroWorld,31.08,Motor
+DRN-016,2021-08-05,Asia,188,2,5,101.72,311.9,5,0,Fixed-Wing,FlyPro,184.39,GPS
+DRN-036,2021-01-03,Africa,144,3,2,173.84,199.7,1,0,Hybrid,AeroTech,250.38,Software
+DRN-003,2024-07-22,North America,201,3,5,265.74,44.1,2,1,Quadcopter,AeroWorld,223.02,None
+DRN-032,2022-12-13,Europe,219,2,10,176.86,279.9,5,0,Hexacopter,SkyMall,70.63,GPS
+DRN-022,2023-07-20,South America,426,4,4,309.34,334.0,1,1,Hexacopter,SkyMall,215.37,GPS
+DRN-031,2021-10-17,Europe,461,2,2,331.79,53.9,0,1,Quadcopter,AeroTech,100.06,Battery
+DRN-022,2021-07-10,Europe,329,2,3,238.84,100.3,1,1,Quadcopter,FlyPro,242.34,Software
+DRN-043,2024-01-09,Asia,271,5,1,93.85,118.8,3,0,Quadcopter,AeroWorld,274.79,Camera
+DRN-031,2021-11-20,Europe,456,1,10,61.45,300.8,1,1,Fixed-Wing,DroneHub,145.43,Battery
+DRN-001,2023-01-01,South America,475,2,9,278.63,255.1,0,1,Hybrid,AeroWorld,167.49,Motor
+DRN-005,2024-01-22,South America,424,2,3,100.3,355.0,2,1,Quadcopter,AeroWorld,135.46,Software
+DRN-004,2020-06-28,Asia,413,5,9,167.14,487.6,4,1,Hexacopter,AeroWorld,185.8,Software
+DRN-017,2024-07-31,Europe,46,5,4,479.48,335.4,1,0,Fixed-Wing,AeroTech,268.47,Battery
+DRN-030,2022-11-03,Africa,170,3,5,115.71,126.2,4,1,Quadcopter,DroneHub,228.64,Camera
+DRN-047,2020-10-30,South America,229,5,7,397.65,465.7,3,0,Hybrid,DroneHub,245.9,None
+DRN-013,2022-09-01,Africa,230,4,8,92.23,396.0,3,0,Quadcopter,AeroWorld,226.77,Battery
+DRN-007,2020-03-22,Africa,386,5,1,97.85,221.7,2,0,Hybrid,DroneHub,167.81,Software
+DRN-010,2024-11-29,Asia,115,1,5,175.91,442.7,3,1,Fixed-Wing,FlyPro,91.48,Software
+DRN-039,2021-06-28,South America,33,4,10,330.62,146.3,0,0,Quadcopter,DroneHub,205.82,Camera
+DRN-022,2021-06-02,Europe,151,4,0,271.92,153.5,5,0,Hybrid,AeroTech,286.6,Software
+DRN-045,2021-08-05,Africa,137,2,10,359.73,36.8,1,0,Hexacopter,FlyPro,226.43,Camera
+DRN-003,2020-04-29,North America,489,5,9,365.81,361.3,5,0,Fixed-Wing,SkyMall,141.57,Battery
+DRN-003,2024-05-05,Africa,387,2,10,332.83,280.5,2,1,Hybrid,SkyMall,150.03,None
+DRN-039,2021-10-31,North America,63,4,6,411.48,221.7,0,0,Hybrid,FlyPro,125.36,Motor
+DRN-007,2020-02-25,North America,380,5,5,216.95,382.6,4,1,Hybrid,SkyMall,254.69,None
+DRN-005,2020-03-20,North America,146,5,4,290.27,373.9,4,1,Hexacopter,AeroTech,254.14,Motor
+DRN-016,2023-02-11,North America,146,2,8,265.88,161.6,0,1,Fixed-Wing,DroneHub,171.44,GPS
+DRN-003,2020-11-20,South America,484,2,4,185.26,145.5,0,0,Hexacopter,AeroWorld,226.03,GPS
+DRN-029,2022-04-16,Africa,411,1,4,82.84,204.6,0,1,Fixed-Wing,DroneHub,134.12,None
+DRN-029,2020-04-02,South America,396,1,8,147.84,447.4,3,1,Hexacopter,DroneHub,73.72,None
+DRN-025,2023-02-22,South America,426,5,5,227.13,313.3,0,1,Fixed-Wing,SkyMall,142.99,GPS
+DRN-026,2024-06-10,Africa,319,4,4,284.75,76.4,4,0,Hybrid,FlyPro,241.44,GPS
+DRN-050,2021-10-28,Africa,30,5,4,188.98,450.3,5,1,Quadcopter,SkyMall,165.94,None
+DRN-018,2020-11-22,Asia,311,4,5,401.01,237.5,3,0,Hybrid,AeroWorld,283.71,None
+DRN-032,2024-04-15,South America,427,4,4,163.05,166.3,3,0,Quadcopter,SkyMall,30.3,None
+DRN-039,2024-05-30,Asia,496,2,6,399.0,397.3,2,1,Fixed-Wing,FlyPro,296.62,None
+DRN-036,2022-12-28,Africa,210,1,7,447.02,462.3,0,1,Hexacopter,AeroTech,280.27,Battery
+DRN-010,2022-11-18,Asia,454,4,5,272.46,209.9,4,1,Quadcopter,AeroWorld,108.46,Motor
+DRN-026,2022-02-01,Africa,218,1,1,266.89,406.1,4,1,Fixed-Wing,AeroWorld,78.1,Battery
+DRN-019,2024-03-01,Asia,6,5,0,302.44,422.4,0,1,Hexacopter,FlyPro,111.54,Software
+DRN-005,2023-08-21,North America,359,3,5,164.24,369.0,4,0,Hexacopter,AeroTech,56.22,Motor
+DRN-030,2022-05-17,Asia,174,3,4,147.32,114.5,3,0,Fixed-Wing,AeroWorld,196.88,Battery
+DRN-044,2022-10-22,South America,216,5,6,278.24,470.6,4,1,Fixed-Wing,FlyPro,284.52,Software
+DRN-049,2021-05-31,Africa,250,3,6,194.28,64.3,0,0,Hybrid,AeroTech,189.03,Battery
+DRN-001,2021-08-13,Asia,269,1,1,291.93,222.6,5,1,Hybrid,AeroWorld,160.86,None
+DRN-012,2020-10-31,North America,489,2,0,377.33,416.8,2,0,Quadcopter,AeroWorld,29.43,Software
+DRN-010,2024-03-06,North America,377,4,9,53.75,203.2,4,0,Hybrid,FlyPro,136.33,Motor
+DRN-035,2021-07-20,Africa,72,2,5,372.3,193.3,1,0,Hexacopter,SkyMall,24.09,Battery
+DRN-034,2020-04-09,Europe,188,5,4,287.17,94.8,2,1,Hexacopter,AeroWorld,187.38,Motor
+DRN-050,2021-09-25,Africa,419,2,8,127.03,13.6,3,1,Quadcopter,SkyMall,72.14,Motor
+DRN-030,2021-06-21,North America,112,1,6,396.17,194.4,4,1,Fixed-Wing,AeroTech,296.79,Camera
+DRN-040,2020-10-22,South America,298,5,10,114.34,415.0,0,1,Hybrid,DroneHub,115.6,Camera
+DRN-014,2022-12-17,Africa,148,5,0,138.93,97.2,5,1,Hexacopter,SkyMall,280.73,None
+DRN-027,2021-03-20,Africa,330,5,9,386.42,492.1,3,0,Fixed-Wing,AeroWorld,40.08,Software
+DRN-025,2023-01-09,Europe,270,1,10,131.59,461.0,0,1,Hexacopter,AeroWorld,171.51,Camera
+DRN-022,2020-11-30,North America,173,2,8,409.02,104.6,2,1,Quadcopter,FlyPro,90.82,None
+DRN-027,2022-06-14,Asia,207,4,7,108.04,232.8,1,1,Fixed-Wing,AeroWorld,65.99,Motor
+DRN-031,2020-06-01,Europe,381,3,6,84.68,174.5,5,0,Hybrid,SkyMall,179.35,GPS
+DRN-040,2024-03-23,Africa,22,5,8,346.96,247.2,2,1,Quadcopter,AeroTech,235.86,Battery
+DRN-006,2023-08-26,Africa,77,5,2,459.32,438.7,2,0,Quadcopter,DroneHub,107.26,Camera
+DRN-025,2020-04-14,Asia,281,2,7,314.31,341.0,4,0,Quadcopter,FlyPro,166.21,None
+DRN-021,2023-12-20,South America,119,2,3,332.53,114.9,3,1,Quadcopter,AeroWorld,219.35,Battery
+DRN-021,2022-01-24,Europe,294,5,6,410.14,93.1,4,1,Quadcopter,AeroWorld,158.98,Motor
+DRN-048,2024-01-11,North America,498,4,0,251.53,58.6,4,1,Fixed-Wing,AeroTech,211.16,Camera
+DRN-022,2023-11-07,South America,479,5,6,129.43,306.3,3,1,Quadcopter,SkyMall,204.74,None
+DRN-028,2024-12-06,South America,180,3,9,479.21,144.4,2,0,Hybrid,DroneHub,248.71,Camera
+DRN-015,2024-05-04,Africa,447,5,9,234.74,405.0,4,0,Hybrid,DroneHub,84.25,Battery
+DRN-030,2022-12-16,Asia,104,1,10,102.26,304.5,5,0,Hybrid,SkyMall,297.36,None
+DRN-047,2024-06-26,South America,217,4,10,256.65,247.1,0,1,Quadcopter,AeroTech,40.86,Camera
+DRN-029,2022-07-11,South America,167,2,0,138.47,14.9,3,1,Fixed-Wing,AeroWorld,161.62,GPS
+DRN-040,2024-07-22,Europe,300,2,10,249.03,284.3,3,0,Hybrid,AeroWorld,90.65,GPS
+DRN-017,2022-06-26,North America,255,3,0,317.15,274.0,5,0,Quadcopter,FlyPro,192.64,None
+DRN-010,2024-07-08,Africa,42,4,8,239.04,418.7,2,1,Quadcopter,DroneHub,284.11,GPS
+DRN-019,2020-12-19,Asia,224,5,9,355.71,234.3,0,0,Quadcopter,SkyMall,245.93,None
+DRN-039,2020-08-30,North America,262,5,7,410.91,454.1,1,1,Hexacopter,DroneHub,246.73,GPS
+DRN-035,2024-10-28,North America,342,4,3,95.43,11.7,3,1,Hexacopter,AeroWorld,278.13,Camera
+DRN-033,2024-03-11,Africa,375,4,4,299.47,75.8,5,1,Quadcopter,SkyMall,240.93,Camera
+DRN-026,2022-12-03,North America,395,3,5,264.99,118.3,1,0,Fixed-Wing,AeroTech,167.85,GPS
+DRN-005,2022-07-24,Europe,89,1,5,178.59,294.3,1,1,Hybrid,SkyMall,247.12,None
+DRN-011,2023-04-20,Asia,171,1,8,136.44,66.5,3,1,Quadcopter,DroneHub,85.15,Camera
+DRN-049,2020-12-21,North America,352,1,2,199.48,257.8,5,1,Hybrid,DroneHub,63.87,Motor
+DRN-016,2024-03-03,Asia,407,4,8,74.1,132.8,2,0,Hybrid,AeroTech,43.21,Camera
+DRN-016,2022-01-09,Europe,156,1,9,142.68,121.8,2,1,Quadcopter,AeroTech,42.41,GPS
+DRN-007,2021-06-26,South America,38,4,8,251.34,446.4,4,1,Hybrid,SkyMall,141.87,GPS
+DRN-014,2023-05-19,South America,254,2,8,219.0,468.8,5,0,Hybrid,AeroTech,130.13,Camera
+DRN-033,2020-02-27,Asia,348,2,2,424.13,431.5,3,0,Fixed-Wing,FlyPro,140.59,None
+DRN-033,2024-07-08,Africa,24,4,3,186.71,147.6,2,1,Fixed-Wing,SkyMall,276.55,Camera
+DRN-006,2024-06-05,Asia,201,1,6,360.8,172.6,1,0,Hexacopter,AeroWorld,27.69,Software
+DRN-036,2021-02-11,South America,195,4,5,458.52,396.8,0,1,Fixed-Wing,AeroTech,110.75,None
+DRN-024,2022-12-12,Asia,182,1,8,456.49,267.5,3,1,Hexacopter,AeroWorld,199.27,None
+DRN-028,2021-01-02,Europe,73,5,9,311.92,273.1,2,1,Quadcopter,AeroTech,288.02,Camera
+DRN-044,2020-08-25,South America,92,1,2,214.95,457.7,0,0,Hexacopter,AeroTech,168.03,Camera
+DRN-002,2021-05-10,Asia,75,3,2,421.82,216.9,3,0,Hybrid,DroneHub,277.07,Camera
+DRN-015,2020-08-23,Africa,151,3,4,341.09,460.0,3,0,Quadcopter,AeroTech,29.85,None
+DRN-045,2021-05-02,South America,79,3,5,398.89,379.3,3,1,Fixed-Wing,AeroTech,139.47,Camera
+DRN-028,2020-06-07,Asia,60,5,3,274.26,255.9,4,1,Fixed-Wing,SkyMall,203.58,GPS
+DRN-020,2022-01-10,Africa,429,3,8,203.37,215.3,2,0,Hybrid,DroneHub,268.4,Software
+DRN-013,2021-03-08,Europe,442,2,2,96.03,382.2,1,1,Fixed-Wing,AeroTech,282.81,GPS
+DRN-030,2021-10-19,Africa,401,2,0,484.98,217.7,5,0,Hexacopter,AeroWorld,291.1,Camera
+DRN-030,2021-04-27,Africa,141,1,1,190.95,362.0,3,0,Quadcopter,FlyPro,178.86,Battery
+DRN-003,2022-02-13,North America,323,4,2,323.07,389.2,4,0,Fixed-Wing,FlyPro,130.75,Camera
+DRN-018,2021-04-20,Europe,313,2,4,143.24,353.1,2,0,Hybrid,FlyPro,119.15,Motor
+DRN-038,2022-01-08,South America,470,2,10,191.21,182.4,0,1,Hybrid,FlyPro,139.32,Motor
+DRN-007,2022-07-28,Europe,324,5,5,440.74,316.7,2,0,Hexacopter,FlyPro,54.63,None
+DRN-034,2022-02-16,Asia,79,4,3,224.13,61.6,2,1,Quadcopter,SkyMall,110.52,None
+DRN-009,2023-05-21,Asia,163,4,7,63.38,232.7,2,1,Hybrid,AeroTech,263.1,Camera
+DRN-040,2024-07-21,North America,251,2,9,440.64,93.0,4,1,Hybrid,DroneHub,233.71,Software
+DRN-013,2024-07-16,Europe,89,2,8,417.21,327.2,2,1,Hybrid,DroneHub,239.37,GPS
+DRN-043,2024-02-22,North America,255,3,0,135.26,232.7,2,0,Hybrid,DroneHub,162.67,GPS
+DRN-045,2024-12-22,Europe,464,4,1,128.24,305.3,5,1,Hexacopter,AeroTech,27.37,Software
+DRN-030,2021-08-19,Asia,223,4,9,97.98,419.5,4,0,Fixed-Wing,FlyPro,23.17,Software
+DRN-011,2024-02-11,Europe,298,1,10,492.28,185.2,0,1,Quadcopter,AeroTech,21.49,GPS
+DRN-021,2023-01-14,Asia,164,3,6,90.04,346.6,4,0,Quadcopter,FlyPro,215.35,Software
+DRN-044,2024-05-31,South America,198,3,5,161.99,88.5,1,0,Hybrid,AeroWorld,220.99,GPS
+DRN-041,2024-10-21,Europe,376,3,5,78.65,480.5,1,1,Hexacopter,AeroTech,27.42,Software
+DRN-049,2023-06-13,Europe,293,4,1,94.86,39.0,5,0,Hexacopter,SkyMall,140.23,Camera
+DRN-018,2024-09-30,Asia,115,2,5,416.47,254.0,4,1,Fixed-Wing,AeroWorld,194.33,None
+DRN-043,2024-01-22,North America,225,1,1,248.55,25.1,5,0,Hybrid,SkyMall,239.76,Motor
+DRN-032,2023-10-24,Africa,495,2,0,439.48,168.5,2,1,Quadcopter,SkyMall,275.67,Battery
+DRN-032,2021-12-16,North America,306,3,3,216.54,356.1,4,1,Fixed-Wing,DroneHub,34.82,Camera
+DRN-036,2024-02-18,North America,280,5,9,333.38,439.8,5,1,Quadcopter,AeroTech,253.19,None
+DRN-025,2020-07-09,South America,356,5,10,204.35,263.7,3,1,Hexacopter,AeroTech,197.8,None
+DRN-037,2024-02-19,North America,36,1,9,92.67,481.3,2,1,Fixed-Wing,AeroTech,187.63,None
+DRN-017,2020-05-19,South America,497,1,10,303.21,172.9,2,1,Hexacopter,DroneHub,281.82,None
+DRN-029,2022-11-23,North America,289,1,9,286.01,137.5,3,0,Hexacopter,FlyPro,120.17,Software
+DRN-011,2024-08-14,Europe,292,3,2,293.67,224.5,1,0,Fixed-Wing,AeroTech,134.49,GPS
+DRN-020,2024-02-12,Asia,160,3,5,300.97,100.4,0,0,Hybrid,AeroWorld,193.57,None
+DRN-030,2023-03-23,Asia,334,4,6,460.22,469.4,1,0,Quadcopter,AeroTech,238.88,GPS
+DRN-050,2024-08-19,North America,396,2,3,369.03,380.8,4,0,Fixed-Wing,FlyPro,256.72,Software
+DRN-020,2023-08-09,South America,69,4,0,348.26,378.9,2,1,Fixed-Wing,FlyPro,114.72,Camera
+DRN-029,2020-04-22,North America,399,1,8,151.25,330.5,2,0,Quadcopter,FlyPro,51.09,GPS
+DRN-022,2022-11-03,North America,51,1,2,226.88,80.8,5,1,Hexacopter,FlyPro,86.24,GPS
+DRN-004,2023-09-05,Asia,469,2,5,108.78,118.8,2,1,Hybrid,DroneHub,126.45,Motor
+DRN-013,2023-04-01,Europe,296,4,6,260.66,415.7,3,0,Hexacopter,AeroTech,216.02,Camera
+DRN-024,2024-07-04,South America,236,4,1,294.22,439.9,3,1,Hybrid,SkyMall,135.19,Camera
+DRN-017,2022-04-11,North America,372,4,9,143.78,483.5,1,0,Quadcopter,AeroTech,84.69,Software
+DRN-015,2020-04-17,Asia,114,3,2,404.29,72.2,4,0,Hybrid,SkyMall,158.73,Software
+DRN-015,2020-04-22,Europe,201,1,8,192.18,450.0,0,1,Quadcopter,FlyPro,24.42,Motor
+DRN-011,2023-07-10,Europe,77,1,2,202.1,412.4,0,1,Hybrid,DroneHub,23.27,Camera
+DRN-016,2020-01-10,South America,453,3,1,477.66,86.8,5,0,Hybrid,AeroWorld,195.19,Motor
+DRN-024,2023-07-12,South America,304,5,6,198.42,54.6,5,1,Quadcopter,DroneHub,269.01,None
+DRN-023,2021-09-10,North America,385,1,1,199.32,380.5,4,1,Fixed-Wing,AeroWorld,162.63,Battery
+DRN-040,2020-03-14,South America,240,3,1,413.23,413.5,1,0,Fixed-Wing,FlyPro,208.16,Camera
+DRN-038,2021-07-03,Europe,87,3,7,72.98,234.1,0,0,Hexacopter,DroneHub,148.08,GPS
+DRN-032,2024-08-27,Europe,457,1,4,258.94,257.9,4,0,Quadcopter,DroneHub,239.64,None
+DRN-025,2024-09-27,Africa,471,5,1,255.45,68.0,3,0,Hexacopter,FlyPro,151.67,Battery
+DRN-005,2021-04-20,South America,481,5,9,224.01,485.4,1,0,Hexacopter,AeroTech,156.04,Battery
+DRN-033,2022-11-24,Europe,335,3,10,92.68,496.1,5,0,Fixed-Wing,SkyMall,237.67,None
+DRN-038,2022-08-02,South America,143,5,4,234.14,469.6,3,0,Quadcopter,SkyMall,25.36,Motor
+DRN-047,2020-06-22,Asia,210,5,2,78.35,377.0,4,0,Fixed-Wing,FlyPro,194.5,Software
+DRN-026,2023-09-19,Asia,389,2,2,321.87,16.5,0,0,Fixed-Wing,AeroTech,122.3,Software
+DRN-014,2022-01-14,South America,377,2,9,282.97,437.8,2,0,Fixed-Wing,AeroTech,204.02,Motor
+DRN-031,2021-12-16,Europe,30,4,9,444.03,385.3,3,0,Hexacopter,AeroWorld,283.76,Software
+DRN-012,2022-04-21,South America,94,5,6,405.56,394.5,0,1,Hybrid,AeroWorld,79.86,Software
+DRN-036,2024-04-09,Europe,231,2,3,127.45,358.3,0,0,Fixed-Wing,AeroTech,298.71,GPS
+DRN-044,2021-05-08,Europe,483,4,9,295.49,328.4,4,0,Fixed-Wing,AeroTech,276.31,Motor
+DRN-028,2022-04-28,Europe,344,3,9,106.4,212.0,2,1,Hexacopter,DroneHub,80.28,Camera
+DRN-032,2023-12-16,South America,363,3,2,234.26,156.5,5,1,Quadcopter,AeroWorld,208.71,Motor
+DRN-002,2020-07-29,North America,460,3,4,346.25,72.3,2,1,Fixed-Wing,DroneHub,25.54,Battery
+DRN-023,2020-09-07,North America,436,4,3,291.68,235.4,3,1,Quadcopter,FlyPro,185.82,GPS
+DRN-025,2020-09-11,North America,135,2,2,318.05,417.4,4,1,Hybrid,AeroTech,62.17,Motor
+DRN-045,2020-01-24,Asia,246,5,1,181.48,236.9,5,1,Fixed-Wing,AeroWorld,87.23,Motor
+DRN-005,2023-10-15,South America,259,4,0,74.04,416.6,1,1,Hexacopter,AeroTech,74.08,Battery
+DRN-008,2023-01-14,South America,280,3,6,489.53,191.2,3,1,Fixed-Wing,AeroWorld,73.78,GPS
+DRN-048,2020-12-07,Asia,22,3,7,328.48,414.8,3,0,Hexacopter,AeroTech,289.63,None
+DRN-017,2021-03-18,Africa,353,4,5,168.14,51.0,4,1,Quadcopter,SkyMall,137.17,Battery
+DRN-026,2024-06-22,North America,178,2,7,379.2,301.8,0,1,Quadcopter,AeroWorld,95.44,None
+DRN-044,2023-06-12,Asia,213,4,4,452.12,410.6,0,0,Hybrid,FlyPro,266.0,Camera
+DRN-030,2023-05-28,Europe,395,3,3,260.37,185.0,0,1,Hexacopter,AeroWorld,138.05,Battery
+DRN-033,2020-04-03,South America,414,2,7,67.7,319.2,4,1,Fixed-Wing,AeroWorld,196.01,Motor
+DRN-036,2024-06-27,South America,252,5,6,294.85,243.7,3,0,Quadcopter,AeroWorld,82.56,Software
+DRN-025,2021-07-10,Europe,342,3,2,120.09,347.4,2,0,Hybrid,DroneHub,200.91,Battery
+DRN-037,2022-06-17,Asia,474,5,7,409.67,252.2,5,0,Fixed-Wing,SkyMall,186.8,GPS
+DRN-003,2024-10-14,Asia,55,5,6,449.91,216.1,0,1,Fixed-Wing,DroneHub,174.93,GPS
+DRN-040,2023-01-05,Asia,40,5,2,234.26,333.8,2,1,Hexacopter,DroneHub,269.49,Motor
+DRN-038,2020-01-27,Asia,397,5,10,292.91,310.3,1,1,Hybrid,DroneHub,170.52,GPS
+DRN-046,2024-11-05,Asia,400,4,4,236.67,213.0,3,1,Hybrid,FlyPro,110.47,GPS
+DRN-003,2024-03-21,Europe,473,1,10,448.05,457.2,1,1,Quadcopter,AeroWorld,235.42,Motor
+DRN-041,2023-11-17,Asia,175,5,8,477.07,92.7,2,1,Fixed-Wing,AeroTech,28.58,Camera
+DRN-014,2023-01-29,North America,347,4,1,382.79,48.8,0,1,Hybrid,AeroTech,101.19,Battery
+DRN-043,2020-05-11,South America,483,2,10,370.64,458.0,2,1,Fixed-Wing,AeroWorld,172.25,Camera
+DRN-014,2023-05-29,Europe,136,1,9,366.69,236.5,3,0,Fixed-Wing,AeroTech,260.13,Battery
+DRN-039,2023-01-26,Asia,320,4,1,106.43,167.3,1,1,Fixed-Wing,DroneHub,83.86,Motor
+DRN-010,2021-03-17,Asia,42,3,1,190.27,344.0,5,1,Hybrid,DroneHub,40.65,Software
+DRN-005,2024-01-31,North America,226,5,1,149.66,387.5,4,0,Quadcopter,DroneHub,22.03,Battery
+DRN-035,2024-10-27,Asia,287,3,6,88.11,389.2,4,0,Hybrid,DroneHub,147.07,GPS
+DRN-006,2021-07-18,North America,9,1,9,496.96,222.3,5,0,Hexacopter,AeroTech,92.94,Battery
+DRN-023,2023-01-17,Asia,19,5,0,138.04,160.4,4,0,Hybrid,SkyMall,108.38,Software
+DRN-013,2021-04-21,North America,437,3,4,284.06,423.0,0,0,Hexacopter,AeroTech,281.84,Battery
+DRN-044,2024-01-17,South America,27,2,4,112.8,111.7,0,1,Fixed-Wing,SkyMall,97.36,Software
+DRN-046,2023-05-11,Africa,220,5,6,458.24,356.2,1,0,Fixed-Wing,SkyMall,84.46,Software
+DRN-018,2024-08-22,Africa,346,3,9,465.14,298.0,3,1,Fixed-Wing,AeroWorld,215.47,Camera
+DRN-007,2021-04-03,South America,330,3,1,420.43,102.6,2,1,Hexacopter,FlyPro,89.57,None
+DRN-010,2021-06-22,South America,237,5,9,415.46,487.6,3,1,Hexacopter,AeroWorld,280.53,Motor
+DRN-038,2023-12-04,Africa,237,3,10,175.46,173.4,3,0,Hexacopter,FlyPro,273.64,Camera
+DRN-039,2020-05-06,Africa,268,3,3,163.85,243.3,0,1,Quadcopter,DroneHub,22.46,Battery
+DRN-029,2020-02-23,Asia,266,2,8,316.18,149.5,0,0,Quadcopter,AeroWorld,66.36,Camera
+DRN-014,2023-11-20,Asia,43,4,6,477.52,300.8,2,1,Hexacopter,AeroWorld,249.07,Battery
+DRN-016,2023-10-10,Africa,47,5,7,124.88,35.9,2,1,Hexacopter,AeroWorld,112.75,GPS
+DRN-019,2024-01-26,Europe,63,3,0,291.87,205.4,0,1,Fixed-Wing,AeroTech,237.8,None
+DRN-025,2024-03-31,Asia,282,2,1,307.15,113.3,1,0,Hexacopter,AeroWorld,174.88,None
+DRN-023,2024-11-19,Europe,336,5,4,181.97,352.2,1,0,Hexacopter,FlyPro,207.2,Motor
+DRN-037,2024-05-14,Europe,107,4,10,492.22,45.3,0,1,Hexacopter,DroneHub,137.88,Software
+DRN-015,2021-12-13,North America,186,1,6,193.22,254.4,2,1,Hybrid,DroneHub,223.31,Motor
+DRN-039,2020-04-06,South America,466,2,5,102.18,424.5,1,0,Fixed-Wing,DroneHub,141.76,GPS
+DRN-048,2024-03-14,North America,57,2,6,348.85,390.2,0,0,Hybrid,FlyPro,192.04,None
+DRN-012,2022-01-23,Europe,160,2,1,221.11,309.5,5,0,Quadcopter,AeroTech,108.96,Motor
+DRN-033,2021-08-03,South America,274,5,5,249.66,68.8,3,0,Fixed-Wing,AeroWorld,244.65,GPS
+DRN-038,2023-08-23,Asia,63,1,2,418.36,55.4,5,1,Hybrid,AeroTech,107.62,Motor
+DRN-044,2022-09-25,Africa,445,3,2,338.99,90.4,5,0,Hexacopter,AeroWorld,158.06,Camera
+DRN-001,2020-04-26,Africa,107,3,9,302.84,210.5,5,1,Quadcopter,DroneHub,299.52,None
+DRN-040,2021-08-24,Asia,135,5,4,426.85,275.7,5,1,Hexacopter,AeroTech,282.46,GPS
+DRN-049,2022-04-19,South America,317,4,0,284.08,232.5,3,1,Fixed-Wing,AeroWorld,52.33,Camera
+DRN-037,2022-09-18,South America,497,2,8,108.5,348.7,2,0,Quadcopter,FlyPro,216.44,GPS
+DRN-012,2024-12-26,Asia,467,3,7,294.69,14.7,4,0,Hexacopter,AeroWorld,232.7,Software
+DRN-031,2023-11-28,Europe,69,3,4,122.15,322.0,5,0,Quadcopter,AeroWorld,295.4,GPS
+DRN-048,2023-04-15,South America,193,1,2,124.44,443.7,4,0,Quadcopter,DroneHub,21.69,Motor
+DRN-001,2023-12-16,Asia,486,4,1,94.65,96.7,2,1,Fixed-Wing,FlyPro,159.64,Software
+DRN-007,2021-03-19,Asia,151,1,3,184.71,335.2,5,0,Quadcopter,AeroWorld,44.05,Battery
+DRN-038,2021-12-23,Africa,482,2,0,146.05,139.5,2,0,Hexacopter,AeroWorld,256.08,GPS
+DRN-048,2021-08-25,Europe,103,5,5,405.48,307.4,2,0,Hybrid,DroneHub,151.43,Software
+DRN-042,2023-02-17,Asia,74,4,7,314.13,152.5,1,1,Hexacopter,AeroTech,255.83,GPS
+DRN-038,2024-07-17,Europe,253,2,0,194.36,194.1,2,1,Hexacopter,FlyPro,120.42,Camera
+DRN-049,2021-02-22,South America,17,2,4,326.63,227.4,5,0,Hybrid,AeroWorld,184.26,Battery
+DRN-022,2023-10-18,North America,53,2,3,388.11,100.2,1,0,Hybrid,AeroWorld,179.33,GPS
+DRN-015,2021-01-19,South America,442,2,5,276.72,121.1,1,0,Fixed-Wing,SkyMall,52.21,Motor
+DRN-009,2021-12-07,Africa,411,1,1,51.05,234.9,4,1,Hexacopter,SkyMall,73.54,Battery
+DRN-013,2022-02-06,Africa,395,2,8,210.17,239.8,1,1,Hybrid,AeroTech,74.57,Software
+DRN-032,2022-06-01,Asia,332,1,3,315.66,314.4,2,1,Hybrid,FlyPro,79.25,Software
+DRN-003,2020-04-17,Africa,189,1,10,214.59,336.4,4,0,Quadcopter,AeroTech,175.13,Battery
+DRN-007,2024-10-03,Europe,345,4,1,338.28,46.3,0,0,Hexacopter,FlyPro,34.31,Software
+DRN-044,2020-06-12,Asia,161,3,9,243.28,142.8,0,1,Hybrid,DroneHub,232.32,Software
+DRN-006,2020-05-29,North America,252,2,5,346.89,420.3,3,1,Quadcopter,AeroTech,210.72,GPS
+DRN-035,2021-04-12,North America,8,1,0,69.54,105.0,4,0,Quadcopter,AeroWorld,202.4,Battery
+DRN-049,2023-10-18,Asia,131,3,6,468.62,201.5,5,0,Hexacopter,SkyMall,32.25,Camera
+DRN-046,2024-12-14,Asia,155,2,6,183.58,99.4,5,1,Hybrid,DroneHub,286.04,GPS
+DRN-049,2024-05-02,Europe,209,3,9,250.55,364.2,3,1,Fixed-Wing,AeroWorld,187.33,Motor
+DRN-042,2020-09-11,Africa,230,5,0,454.67,50.7,4,1,Hexacopter,AeroTech,186.16,Motor
+DRN-031,2020-04-22,South America,94,5,4,180.57,437.0,5,1,Hybrid,AeroTech,130.93,Motor
+DRN-011,2020-09-04,Africa,52,4,7,233.5,481.3,3,1,Hexacopter,AeroWorld,269.1,Motor
+DRN-020,2024-08-21,Africa,369,2,10,262.34,476.7,1,0,Fixed-Wing,SkyMall,244.56,Camera
+DRN-018,2023-08-02,South America,298,1,1,353.48,40.2,3,0,Quadcopter,DroneHub,284.32,Camera
+DRN-010,2020-04-23,Africa,118,3,8,320.09,96.2,0,1,Quadcopter,AeroTech,183.34,None
+DRN-049,2021-07-15,South America,195,1,8,330.39,220.2,2,0,Hexacopter,AeroTech,63.3,GPS
+DRN-032,2023-09-24,North America,85,4,4,330.36,421.8,1,0,Quadcopter,DroneHub,176.59,GPS
+DRN-028,2022-12-18,Europe,5,1,5,386.46,47.0,4,1,Hexacopter,DroneHub,137.14,Motor
+DRN-003,2023-02-08,North America,153,5,1,212.86,367.5,0,0,Hexacopter,SkyMall,124.35,GPS
+DRN-008,2021-09-22,North America,437,4,2,354.46,193.8,4,0,Hexacopter,SkyMall,206.92,Battery
+DRN-050,2021-12-29,South America,307,4,3,173.41,288.4,3,1,Fixed-Wing,FlyPro,258.19,None
+DRN-041,2022-04-23,North America,112,5,8,103.33,223.0,2,0,Hybrid,SkyMall,132.92,Software
+DRN-004,2023-02-16,Africa,195,4,5,72.73,475.1,0,0,Hexacopter,SkyMall,291.47,GPS
+DRN-046,2022-07-17,Europe,439,5,8,447.94,180.3,5,1,Quadcopter,AeroTech,60.55,GPS
+DRN-003,2023-12-21,Africa,174,2,5,186.93,466.1,1,0,Hybrid,SkyMall,208.73,None
+DRN-048,2022-01-29,North America,241,1,5,222.54,219.1,2,1,Fixed-Wing,AeroTech,148.79,None
+DRN-002,2020-08-04,South America,344,2,8,92.8,161.7,4,1,Fixed-Wing,FlyPro,213.19,None
+DRN-029,2021-09-16,North America,231,2,9,140.96,181.3,2,1,Hexacopter,AeroTech,147.02,None
+DRN-015,2020-05-30,Europe,263,1,2,61.7,384.7,5,1,Hexacopter,AeroWorld,198.08,Battery
+DRN-017,2023-07-30,Africa,365,5,1,275.84,11.5,5,0,Hybrid,AeroTech,80.14,GPS
+DRN-035,2024-07-27,Africa,189,3,7,385.43,133.8,1,0,Quadcopter,FlyPro,241.27,Motor
+DRN-003,2020-06-30,Africa,292,3,8,346.81,490.0,4,1,Hexacopter,AeroWorld,155.83,Software
+DRN-003,2022-06-06,South America,38,5,7,400.51,98.4,2,1,Quadcopter,AeroTech,290.39,Camera
+DRN-007,2023-11-06,Europe,43,1,7,473.82,164.3,4,1,Quadcopter,DroneHub,43.34,Battery
+DRN-030,2021-11-23,Asia,137,3,3,472.31,201.5,1,1,Quadcopter,AeroTech,249.17,Camera
+DRN-047,2022-07-06,North America,222,2,8,93.09,359.7,2,0,Hybrid,AeroWorld,155.57,Battery
+DRN-020,2024-01-02,Africa,72,4,9,207.9,477.1,0,0,Hybrid,AeroWorld,94.82,Camera
+DRN-008,2021-06-29,North America,298,1,7,462.86,354.3,0,1,Fixed-Wing,AeroWorld,220.03,GPS
+DRN-004,2022-10-14,Asia,176,5,10,222.86,253.4,4,1,Quadcopter,FlyPro,294.52,Camera
+DRN-018,2023-09-05,Africa,347,4,8,134.7,445.1,3,1,Fixed-Wing,FlyPro,128.34,Camera
+DRN-039,2024-10-19,South America,369,5,1,476.12,398.5,0,1,Quadcopter,AeroTech,45.18,Software
+DRN-044,2024-09-15,South America,60,3,0,380.03,344.3,2,1,Hybrid,SkyMall,232.16,None
+DRN-011,2024-11-08,Africa,113,4,0,153.56,64.7,5,0,Fixed-Wing,DroneHub,230.94,Software
+DRN-040,2023-04-16,South America,222,4,8,428.01,207.0,2,0,Hybrid,SkyMall,82.55,None
+DRN-046,2023-01-08,Africa,423,5,1,366.75,39.6,0,0,Hybrid,AeroTech,169.46,Motor
+DRN-043,2022-12-13,Europe,129,1,4,297.88,452.6,2,0,Hybrid,SkyMall,171.05,None
+DRN-048,2024-05-27,Africa,498,3,2,445.2,213.0,3,1,Hexacopter,DroneHub,69.06,GPS
+DRN-005,2022-08-12,North America,363,2,7,373.37,135.8,2,1,Hybrid,AeroTech,227.75,Software
+DRN-048,2020-01-31,Africa,499,1,2,165.24,488.5,0,1,Quadcopter,SkyMall,147.65,GPS
+DRN-007,2021-01-25,Africa,406,5,3,125.9,416.8,4,0,Quadcopter,AeroTech,203.48,GPS
+DRN-024,2023-05-20,Africa,453,5,9,403.34,426.7,0,1,Hexacopter,FlyPro,41.92,Battery
+DRN-036,2020-01-16,South America,65,1,7,83.3,491.5,2,1,Hexacopter,FlyPro,52.69,Motor
+DRN-006,2022-07-17,Asia,399,2,2,269.09,136.9,0,1,Quadcopter,DroneHub,167.82,GPS
+DRN-028,2023-01-13,Asia,301,2,5,80.54,362.9,1,0,Quadcopter,SkyMall,23.19,None
+DRN-010,2020-07-31,South America,389,2,9,97.71,40.3,2,1,Fixed-Wing,SkyMall,179.55,GPS
+DRN-044,2020-04-24,South America,320,4,3,360.1,301.0,0,0,Hexacopter,AeroWorld,99.21,None
+DRN-019,2023-03-22,Africa,424,4,5,152.66,298.4,4,1,Hybrid,SkyMall,146.43,None
+DRN-020,2024-11-06,Europe,61,2,4,113.28,369.5,2,1,Hexacopter,AeroWorld,159.06,GPS
+DRN-033,2021-08-09,South America,414,4,5,441.86,141.3,5,0,Hybrid,AeroTech,194.13,GPS
+DRN-010,2020-11-15,Africa,275,4,5,167.08,330.0,0,1,Fixed-Wing,AeroTech,294.18,Motor
+DRN-033,2020-11-25,Europe,18,1,4,327.14,482.7,2,1,Fixed-Wing,FlyPro,157.81,GPS
+DRN-011,2021-01-16,Asia,6,4,7,399.78,204.6,0,0,Hexacopter,AeroTech,263.11,None
+DRN-005,2021-06-23,Africa,106,1,9,99.52,78.6,4,1,Hybrid,AeroTech,186.87,Software
+DRN-029,2022-10-16,Asia,403,1,3,207.9,356.0,2,1,Hybrid,AeroTech,137.68,Battery
+DRN-006,2023-01-16,Africa,370,1,9,390.38,83.6,3,1,Hybrid,FlyPro,129.53,Motor
+DRN-034,2024-12-07,North America,387,2,8,195.04,249.5,3,0,Fixed-Wing,SkyMall,175.61,Camera
+DRN-017,2020-10-15,South America,98,1,4,224.64,63.0,2,1,Hybrid,AeroWorld,44.07,Camera
+DRN-011,2022-08-18,South America,458,2,6,115.88,199.7,0,0,Quadcopter,AeroTech,177.49,Motor
+DRN-013,2023-09-14,North America,467,5,2,176.48,217.4,0,0,Quadcopter,AeroTech,209.56,GPS
+DRN-007,2022-05-24,North America,361,3,8,197.95,184.8,1,0,Hybrid,FlyPro,134.91,Battery
+DRN-040,2023-07-11,Asia,292,5,5,222.47,92.9,5,1,Fixed-Wing,SkyMall,42.84,None
+DRN-020,2020-08-06,Asia,495,3,2,348.72,404.5,4,1,Hexacopter,SkyMall,275.06,Camera
+DRN-036,2022-03-22,Africa,288,3,2,288.54,71.4,4,1,Quadcopter,FlyPro,118.88,Battery
+DRN-002,2020-11-16,Europe,362,4,2,193.08,107.3,2,0,Fixed-Wing,SkyMall,240.93,Battery
+DRN-047,2022-01-02,Europe,265,2,2,480.65,262.9,1,0,Hybrid,DroneHub,284.28,None
+DRN-003,2020-11-07,Europe,19,5,2,452.55,265.5,4,1,Quadcopter,AeroTech,80.07,Software
+DRN-028,2024-08-10,South America,349,3,1,458.13,193.4,1,0,Fixed-Wing,FlyPro,291.93,GPS
+DRN-047,2024-02-24,North America,53,4,0,208.31,78.7,1,1,Fixed-Wing,FlyPro,95.02,GPS
+DRN-034,2020-01-23,Asia,387,5,0,246.99,206.6,5,1,Hexacopter,FlyPro,150.56,GPS
+DRN-006,2022-11-28,Asia,189,5,8,410.61,92.4,4,0,Hybrid,AeroTech,164.74,Motor
+DRN-003,2020-04-30,Asia,479,2,8,413.59,129.8,1,1,Hexacopter,AeroTech,193.26,GPS
+DRN-045,2022-06-20,Europe,331,2,7,434.76,127.9,3,0,Hybrid,FlyPro,253.65,None
+DRN-029,2020-12-20,Asia,222,4,9,279.71,357.3,5,0,Quadcopter,DroneHub,170.07,Motor
+DRN-030,2022-12-26,North America,255,3,0,354.81,352.9,5,0,Quadcopter,DroneHub,114.33,None
+DRN-016,2021-05-14,Asia,442,2,5,124.22,252.2,2,1,Quadcopter,SkyMall,67.42,Battery
+DRN-031,2021-12-31,North America,338,2,9,379.91,477.1,3,1,Fixed-Wing,AeroTech,257.25,Software
+DRN-006,2024-07-30,South America,220,2,7,175.86,380.2,5,1,Fixed-Wing,AeroTech,208.99,None
+DRN-023,2024-11-08,South America,150,3,7,494.57,269.7,5,0,Hybrid,FlyPro,94.14,Camera
+DRN-021,2021-10-14,South America,479,1,4,381.73,189.4,5,1,Quadcopter,DroneHub,204.5,GPS
+DRN-047,2022-09-09,North America,463,4,1,419.31,341.2,3,1,Hexacopter,AeroTech,253.48,GPS
+DRN-039,2022-03-11,Asia,102,3,6,402.29,337.2,1,1,Quadcopter,AeroWorld,120.15,Motor
+DRN-010,2024-01-28,Europe,128,2,1,212.81,160.2,3,0,Hexacopter,AeroTech,265.9,Camera
+DRN-026,2023-05-16,Asia,274,4,1,389.28,301.7,1,1,Hybrid,AeroWorld,20.07,Battery
+DRN-030,2021-03-30,Europe,289,2,10,152.6,289.7,5,1,Quadcopter,AeroWorld,197.61,Battery
+DRN-037,2023-01-03,North America,405,1,7,118.87,111.7,1,0,Hexacopter,DroneHub,125.54,Camera
+DRN-039,2020-07-29,Asia,350,3,0,77.8,16.4,4,0,Hexacopter,DroneHub,161.96,Motor
+DRN-003,2022-11-03,North America,371,3,5,121.53,367.0,2,1,Fixed-Wing,AeroWorld,196.81,Software
+DRN-039,2021-05-07,South America,292,3,10,348.01,204.2,0,1,Fixed-Wing,DroneHub,247.9,Software
+DRN-038,2020-06-22,Africa,54,5,6,89.73,362.9,0,1,Quadcopter,FlyPro,269.6,Battery
+DRN-016,2023-03-30,South America,398,2,9,189.03,45.8,3,0,Fixed-Wing,DroneHub,213.17,Software
+DRN-001,2020-03-20,Asia,254,3,10,316.58,174.7,2,1,Hexacopter,AeroWorld,176.13,None
+DRN-018,2024-06-12,Asia,13,2,7,233.1,275.6,4,1,Hexacopter,AeroTech,26.92,GPS
+DRN-037,2023-11-09,Asia,348,2,0,394.77,201.1,3,1,Quadcopter,SkyMall,70.16,None
+DRN-045,2021-07-25,Asia,46,2,6,395.6,362.9,3,1,Hybrid,DroneHub,48.93,Camera
+DRN-049,2024-03-19,Asia,109,1,0,351.91,74.7,0,0,Quadcopter,FlyPro,205.6,Camera
+DRN-011,2023-11-20,South America,119,4,4,157.83,340.4,5,1,Hexacopter,FlyPro,288.54,GPS
+DRN-026,2024-12-18,South America,158,3,5,101.64,325.5,5,0,Quadcopter,AeroTech,199.33,Camera
+DRN-015,2021-01-02,Asia,407,3,10,429.6,252.2,5,1,Quadcopter,AeroTech,257.02,Battery
+DRN-020,2023-02-08,North America,201,3,7,268.86,78.1,1,1,Hybrid,DroneHub,247.11,Camera
+DRN-022,2024-07-07,Europe,363,2,3,112.77,235.2,3,1,Fixed-Wing,AeroTech,284.64,Battery
+DRN-030,2020-09-15,North America,5,3,1,324.63,301.1,2,1,Quadcopter,FlyPro,271.36,Software
+DRN-015,2022-04-05,Asia,494,1,3,145.38,91.3,2,0,Hybrid,FlyPro,158.75,None
+DRN-045,2020-07-07,Europe,301,5,9,67.95,96.5,4,1,Fixed-Wing,AeroTech,177.67,Motor
+DRN-033,2024-12-19,Europe,155,1,2,261.75,374.3,0,0,Hexacopter,AeroTech,214.35,Battery
+DRN-021,2020-11-11,North America,456,2,7,343.34,395.1,3,1,Quadcopter,AeroWorld,220.87,None
+DRN-011,2024-08-21,Africa,241,4,2,452.3,11.1,4,0,Hybrid,FlyPro,96.59,GPS
+DRN-028,2024-11-02,Asia,184,3,6,79.19,399.4,4,0,Fixed-Wing,FlyPro,278.78,Camera
+DRN-045,2022-06-26,Asia,122,3,8,177.36,385.1,5,1,Hexacopter,DroneHub,254.58,None
+DRN-014,2023-04-07,Africa,81,3,2,367.85,422.6,2,0,Hexacopter,DroneHub,114.55,Camera
+DRN-036,2020-07-26,Africa,473,1,3,301.88,324.1,2,0,Quadcopter,AeroTech,70.19,Software
+DRN-037,2022-03-23,South America,51,3,6,252.23,95.2,1,1,Hexacopter,FlyPro,229.07,Motor
+DRN-032,2020-04-26,Africa,337,5,8,403.03,128.5,5,0,Hexacopter,FlyPro,166.44,None
+DRN-002,2021-02-08,Africa,312,4,10,306.76,94.4,2,1,Hybrid,AeroTech,152.86,GPS
+DRN-031,2021-12-31,Africa,123,5,7,269.56,137.4,1,0,Hexacopter,AeroTech,214.9,GPS
+DRN-018,2020-09-19,North America,366,5,3,377.27,307.7,2,0,Quadcopter,SkyMall,269.46,Battery
+DRN-030,2023-04-20,South America,386,3,2,359.52,229.9,2,1,Quadcopter,SkyMall,55.95,None
+DRN-001,2024-09-28,South America,138,1,2,206.67,45.5,0,0,Hexacopter,AeroTech,131.58,None
+DRN-027,2024-07-23,North America,402,1,2,261.52,188.9,0,0,Hexacopter,AeroWorld,150.13,Motor
+DRN-046,2022-05-09,Africa,27,3,7,369.06,39.7,4,1,Hexacopter,DroneHub,24.82,None
+DRN-016,2020-10-12,Asia,86,4,4,310.3,252.1,5,0,Quadcopter,AeroTech,115.89,Battery
+DRN-049,2020-09-04,South America,441,4,0,181.64,435.6,1,1,Quadcopter,DroneHub,199.18,GPS
+DRN-037,2022-11-28,South America,499,3,4,388.28,468.2,2,0,Hexacopter,AeroTech,180.07,GPS
+DRN-047,2021-10-08,Asia,470,5,5,323.33,431.4,3,1,Quadcopter,FlyPro,226.5,Motor
+DRN-027,2023-06-03,South America,189,2,8,172.0,48.0,5,1,Fixed-Wing,AeroTech,187.2,None
+DRN-022,2020-11-05,Asia,497,5,8,486.6,330.9,1,0,Hexacopter,FlyPro,194.82,Software
+DRN-035,2022-11-20,North America,75,1,10,55.32,401.8,1,0,Quadcopter,FlyPro,253.4,None
+DRN-024,2024-05-24,North America,453,2,1,100.48,328.4,5,0,Fixed-Wing,FlyPro,185.3,GPS
+DRN-037,2023-09-25,North America,328,5,3,288.83,217.6,2,0,Hybrid,AeroTech,53.14,Battery
+DRN-018,2023-01-04,North America,301,2,3,77.13,289.4,5,1,Hexacopter,AeroWorld,255.96,Motor
+DRN-037,2021-11-08,North America,165,3,2,180.39,101.4,3,1,Hybrid,SkyMall,89.52,Battery
+DRN-006,2020-01-08,North America,393,2,10,344.44,212.5,5,1,Fixed-Wing,SkyMall,144.01,GPS
+DRN-001,2023-08-15,Africa,177,2,5,214.14,196.1,0,0,Quadcopter,AeroWorld,110.24,Software
+DRN-032,2024-01-07,South America,126,1,4,275.37,210.6,0,0,Hexacopter,DroneHub,26.3,None
+DRN-033,2023-12-15,South America,435,4,4,219.72,139.9,4,0,Hybrid,SkyMall,134.12,Software
+DRN-037,2023-07-19,Europe,402,3,9,118.39,258.2,0,0,Hexacopter,AeroTech,185.25,Motor
+DRN-029,2024-06-27,Asia,163,2,9,341.74,173.8,0,0,Hexacopter,FlyPro,28.21,Software
+DRN-048,2022-07-07,Europe,205,4,10,424.43,208.6,5,0,Hybrid,AeroTech,149.68,None
+DRN-019,2023-08-21,Asia,191,3,2,312.17,110.6,1,0,Quadcopter,FlyPro,177.44,GPS
+DRN-043,2023-12-26,North America,16,1,7,105.39,472.2,1,0,Fixed-Wing,DroneHub,177.07,Battery
+DRN-022,2024-12-06,Europe,120,1,6,368.98,101.9,3,1,Hexacopter,AeroWorld,107.52,GPS
+DRN-008,2020-05-03,Asia,347,3,10,201.07,263.0,0,1,Hexacopter,DroneHub,141.58,None
+DRN-016,2022-01-13,North America,142,2,4,422.78,144.1,5,0,Hybrid,FlyPro,142.35,Motor
+DRN-019,2021-08-28,Asia,98,4,4,427.57,320.1,0,0,Fixed-Wing,DroneHub,262.99,Motor
+DRN-021,2021-07-06,North America,35,1,4,188.36,259.6,1,0,Hybrid,AeroWorld,297.16,Camera
+DRN-016,2021-08-30,Asia,170,5,2,334.49,137.4,5,0,Hexacopter,SkyMall,169.25,Battery
+DRN-043,2022-02-09,Africa,242,5,5,241.91,436.5,4,0,Hexacopter,SkyMall,160.44,Motor
+DRN-042,2022-09-19,North America,419,4,8,225.1,265.3,4,1,Hybrid,SkyMall,74.43,Battery
+DRN-035,2022-06-10,North America,6,5,5,90.25,287.2,1,1,Fixed-Wing,AeroTech,71.53,Battery
+DRN-026,2020-03-07,Africa,308,5,3,74.37,27.0,4,0,Fixed-Wing,DroneHub,177.55,None
+DRN-015,2022-12-12,Asia,476,3,2,492.84,388.5,1,1,Fixed-Wing,SkyMall,29.29,Motor
+DRN-035,2024-07-20,South America,124,4,2,381.49,90.2,3,0,Hybrid,AeroWorld,286.35,Motor
+DRN-021,2021-09-07,Europe,3,1,10,148.62,20.5,5,1,Quadcopter,AeroTech,43.32,Camera
+DRN-005,2023-06-24,Europe,269,4,4,112.86,332.6,0,1,Hexacopter,DroneHub,77.14,Battery
+DRN-008,2021-12-04,Europe,276,1,9,122.97,67.8,5,0,Hexacopter,SkyMall,291.2,Software
+DRN-049,2021-03-05,Europe,365,3,9,141.23,89.5,4,1,Fixed-Wing,FlyPro,73.17,None
+DRN-010,2021-05-31,Europe,171,1,5,223.65,39.7,5,0,Quadcopter,SkyMall,286.61,None
+DRN-046,2024-01-24,North America,43,1,9,324.12,408.3,3,1,Quadcopter,AeroTech,228.53,Battery
+DRN-011,2024-07-11,South America,494,3,0,196.25,350.6,0,0,Quadcopter,FlyPro,196.3,None
+DRN-031,2024-04-16,North America,192,2,2,345.08,242.2,0,1,Hybrid,AeroWorld,136.84,None
+DRN-003,2020-12-27,Europe,144,2,0,177.8,401.7,3,0,Quadcopter,FlyPro,25.04,Motor
+DRN-037,2023-07-23,Asia,121,3,6,127.09,60.0,0,1,Hybrid,AeroTech,201.6,Software
+DRN-018,2024-12-07,North America,332,5,3,242.33,373.2,0,1,Quadcopter,DroneHub,268.82,Battery
+DRN-020,2021-06-25,North America,458,3,1,360.59,168.7,0,0,Hexacopter,DroneHub,41.27,Camera
+DRN-006,2022-11-28,Europe,120,1,0,449.8,201.6,4,1,Fixed-Wing,FlyPro,223.17,Software
+DRN-037,2022-03-14,Africa,438,2,10,429.64,454.5,4,1,Hexacopter,DroneHub,113.58,GPS
+DRN-009,2022-12-31,Europe,39,4,5,422.1,231.7,4,0,Hexacopter,AeroWorld,65.45,Motor
+DRN-041,2020-02-22,North America,451,3,1,85.5,464.0,0,0,Hexacopter,FlyPro,142.11,Camera
+DRN-034,2023-10-31,North America,71,5,8,173.72,372.5,3,1,Fixed-Wing,FlyPro,62.34,Motor
+DRN-044,2022-07-14,Asia,257,1,0,136.95,364.5,4,1,Hexacopter,AeroWorld,82.25,Software
+DRN-036,2020-07-30,Asia,384,5,10,490.92,326.0,2,1,Quadcopter,SkyMall,28.04,Motor
+DRN-028,2021-10-30,Europe,375,4,10,348.54,208.4,0,0,Hybrid,SkyMall,222.64,GPS
+DRN-001,2022-01-15,North America,290,3,2,282.37,462.3,0,0,Hexacopter,DroneHub,166.87,Camera
+DRN-043,2020-10-02,North America,154,2,1,130.99,246.4,3,0,Quadcopter,AeroWorld,49.32,GPS
+DRN-041,2021-03-18,South America,211,4,4,245.93,355.3,3,0,Fixed-Wing,AeroWorld,209.47,GPS
+DRN-040,2020-08-19,Asia,28,5,6,207.79,440.4,3,0,Fixed-Wing,SkyMall,130.86,Camera
+DRN-048,2023-09-01,Asia,358,1,6,50.27,347.2,3,0,Fixed-Wing,DroneHub,50.03,GPS
+DRN-027,2021-11-25,Europe,251,3,10,373.75,377.3,2,1,Quadcopter,FlyPro,141.31,GPS
+DRN-043,2022-03-22,Asia,373,1,10,74.31,116.6,3,0,Hexacopter,DroneHub,284.53,Battery
+DRN-044,2023-05-10,South America,328,3,1,189.54,150.0,4,0,Hybrid,SkyMall,71.77,Software
+DRN-046,2022-10-18,Europe,168,1,6,434.57,389.6,2,0,Fixed-Wing,SkyMall,43.23,Motor
+DRN-031,2022-10-05,North America,355,1,7,135.34,14.3,2,0,Hexacopter,AeroWorld,42.54,None
+DRN-046,2022-10-22,Asia,179,1,0,297.21,346.6,4,0,Hexacopter,SkyMall,88.33,Battery
+DRN-045,2024-05-23,Europe,98,1,7,111.09,252.5,2,0,Hybrid,DroneHub,191.41,Motor
+DRN-032,2024-03-27,Africa,263,1,4,404.25,162.0,1,0,Fixed-Wing,AeroTech,57.99,GPS
+DRN-004,2024-01-17,Africa,470,2,8,278.66,46.9,1,0,Quadcopter,DroneHub,24.27,Software
+DRN-028,2024-04-29,North America,341,3,3,291.31,296.9,4,0,Quadcopter,SkyMall,237.05,GPS
+DRN-008,2024-02-20,Asia,434,3,0,55.52,448.5,3,0,Fixed-Wing,FlyPro,182.56,Camera
+DRN-008,2022-06-19,South America,150,5,7,113.24,253.7,2,1,Fixed-Wing,SkyMall,261.6,Motor
+DRN-005,2022-01-27,South America,428,1,6,439.83,419.8,3,1,Fixed-Wing,SkyMall,148.8,GPS
+DRN-034,2021-01-05,Africa,220,2,5,120.83,497.5,1,1,Quadcopter,SkyMall,66.39,Software
+DRN-013,2022-07-02,Asia,277,5,10,498.19,357.0,4,0,Hexacopter,FlyPro,257.27,Software
+DRN-002,2024-06-25,Africa,303,2,2,194.02,166.9,3,0,Fixed-Wing,SkyMall,98.51,Motor
+DRN-036,2023-04-08,North America,112,3,4,378.17,313.6,2,0,Fixed-Wing,SkyMall,204.95,Software
+DRN-026,2024-01-29,Asia,174,4,8,122.99,157.4,1,1,Hybrid,AeroTech,284.88,Motor
+DRN-026,2023-04-08,Africa,101,3,1,68.62,63.9,3,0,Hybrid,AeroWorld,289.39,Motor
+DRN-015,2021-01-09,Europe,349,1,9,195.56,224.9,5,1,Fixed-Wing,AeroWorld,91.97,Motor
+DRN-027,2023-10-20,North America,272,2,9,124.66,16.2,4,1,Hybrid,FlyPro,226.99,GPS
+DRN-041,2023-01-12,Asia,372,2,8,337.05,274.5,5,1,Quadcopter,SkyMall,20.26,GPS
+DRN-034,2024-09-15,South America,103,1,8,391.9,433.9,2,0,Quadcopter,SkyMall,102.2,Motor
+DRN-043,2022-03-12,North America,424,4,6,128.77,57.7,5,0,Fixed-Wing,DroneHub,137.08,Battery
+DRN-027,2022-10-27,North America,187,2,0,285.88,257.7,5,0,Fixed-Wing,AeroTech,70.94,Motor
+DRN-016,2020-06-20,Europe,282,2,9,394.66,340.8,4,1,Hexacopter,FlyPro,222.66,Motor
+DRN-040,2022-04-01,Asia,262,4,5,85.82,407.7,3,0,Hybrid,SkyMall,275.89,None
+DRN-003,2021-07-17,North America,59,3,9,281.43,54.0,0,1,Hexacopter,FlyPro,46.74,Motor
+DRN-027,2021-05-18,North America,479,3,2,192.7,201.5,5,0,Fixed-Wing,FlyPro,118.53,Battery
+DRN-036,2024-09-01,Europe,465,3,7,455.7,323.4,5,1,Hexacopter,AeroTech,278.48,GPS
+DRN-046,2021-01-04,Europe,37,2,2,405.2,460.6,4,1,Quadcopter,AeroTech,189.62,Camera
+DRN-044,2021-10-02,North America,219,5,2,195.19,117.9,0,0,Hybrid,DroneHub,145.6,Camera
+DRN-037,2021-08-23,Africa,5,1,8,248.36,223.5,2,0,Quadcopter,AeroWorld,213.71,Camera
+DRN-033,2021-07-16,Europe,384,4,3,258.59,92.1,2,0,Hexacopter,FlyPro,111.79,Motor
+DRN-017,2024-07-09,Africa,500,2,2,206.63,379.9,4,1,Hexacopter,DroneHub,75.36,GPS
+DRN-016,2024-08-12,Asia,430,1,10,135.1,383.1,2,1,Fixed-Wing,SkyMall,31.55,Motor
+DRN-049,2020-03-02,Europe,62,1,1,197.52,244.4,0,0,Hybrid,FlyPro,158.54,Software
+DRN-023,2020-02-24,South America,25,3,0,165.89,466.8,5,0,Fixed-Wing,AeroWorld,52.06,Camera
+DRN-002,2021-08-06,Africa,486,2,7,77.74,417.1,3,1,Hybrid,SkyMall,108.76,GPS
+DRN-033,2024-02-28,North America,431,3,1,338.26,199.5,3,1,Fixed-Wing,FlyPro,219.46,GPS
+DRN-026,2024-03-12,Asia,446,2,10,377.65,234.9,4,1,Fixed-Wing,AeroWorld,147.22,Motor
+DRN-040,2021-07-10,North America,121,4,2,153.63,472.7,4,0,Quadcopter,SkyMall,136.74,GPS
+DRN-012,2022-12-21,Africa,164,2,6,325.38,365.3,5,1,Hybrid,SkyMall,86.81,None
+DRN-030,2024-08-06,North America,331,5,3,396.09,381.5,3,1,Fixed-Wing,AeroTech,243.27,Software
+DRN-049,2021-02-12,North America,16,1,8,369.88,283.2,0,1,Fixed-Wing,AeroWorld,156.55,Software
+DRN-029,2022-11-02,Europe,55,1,2,223.81,79.3,4,0,Fixed-Wing,FlyPro,124.37,Software
+DRN-032,2021-07-08,Africa,332,5,7,295.63,53.5,5,0,Quadcopter,AeroTech,186.9,Battery
+DRN-031,2024-03-25,Africa,414,5,2,243.76,364.4,5,1,Hybrid,FlyPro,80.58,GPS
+DRN-015,2023-09-03,Europe,147,1,8,444.27,346.3,0,0,Hybrid,SkyMall,104.9,Software
+DRN-017,2021-05-22,South America,204,3,4,159.97,424.9,0,1,Hexacopter,SkyMall,241.72,Motor
+DRN-021,2021-09-03,South America,430,3,9,323.47,390.0,1,1,Hybrid,FlyPro,283.76,GPS
+DRN-010,2022-07-08,Asia,437,4,7,279.47,75.1,5,1,Fixed-Wing,AeroTech,298.19,Battery
+DRN-043,2020-01-12,North America,6,3,10,69.08,460.8,1,0,Hybrid,DroneHub,190.83,None
+DRN-010,2020-04-03,North America,364,1,5,443.93,273.4,5,1,Hybrid,AeroWorld,25.53,Motor
+DRN-004,2022-06-28,South America,58,4,2,210.79,199.0,0,1,Hexacopter,AeroTech,130.82,Motor
+DRN-048,2021-05-03,Europe,308,4,2,216.69,13.6,3,0,Quadcopter,SkyMall,49.18,None
+DRN-049,2021-12-24,Europe,102,5,6,358.0,344.3,3,0,Hybrid,FlyPro,252.17,Camera
+DRN-045,2021-10-31,Asia,433,4,5,383.3,351.6,1,0,Quadcopter,SkyMall,146.68,Battery
+DRN-040,2020-11-09,Africa,347,2,9,490.61,293.9,3,0,Hybrid,AeroTech,184.72,GPS
+DRN-033,2021-05-21,Europe,65,5,8,268.94,420.1,1,0,Hexacopter,AeroWorld,95.6,Software
+DRN-039,2024-01-25,Europe,324,3,4,301.96,114.4,4,0,Fixed-Wing,SkyMall,197.72,Battery
+DRN-011,2021-08-16,Europe,56,2,5,141.63,377.6,4,1,Quadcopter,AeroWorld,87.41,Motor
+DRN-049,2020-05-18,Africa,393,1,3,276.15,204.2,0,1,Hybrid,SkyMall,150.29,Battery
+DRN-044,2022-03-12,North America,155,3,10,64.23,402.7,0,0,Fixed-Wing,AeroTech,234.11,Battery
+DRN-004,2024-09-30,North America,137,1,3,240.0,392.1,2,0,Hexacopter,FlyPro,232.13,GPS
+DRN-038,2022-12-21,North America,461,4,1,202.58,161.8,1,0,Fixed-Wing,DroneHub,276.13,Motor
+DRN-030,2020-06-26,Africa,215,2,4,237.68,90.6,2,1,Fixed-Wing,SkyMall,167.15,GPS
+DRN-001,2021-11-03,Europe,309,3,6,240.78,301.7,2,0,Hybrid,AeroTech,149.92,None
+DRN-020,2023-02-11,South America,262,1,2,341.59,427.8,2,1,Hybrid,FlyPro,63.78,Battery
+DRN-041,2022-03-03,South America,30,4,4,187.42,410.0,1,1,Fixed-Wing,AeroWorld,290.39,Battery
+DRN-030,2023-06-19,North America,397,2,7,279.34,375.3,5,0,Hexacopter,AeroTech,230.71,Motor
+DRN-012,2021-03-08,South America,36,2,10,460.17,55.0,5,0,Hybrid,AeroTech,206.79,Software
+DRN-034,2024-07-02,Asia,465,2,1,96.05,283.8,1,1,Hybrid,AeroWorld,73.6,GPS
+DRN-008,2021-11-27,Europe,97,4,4,121.64,387.6,2,1,Hexacopter,FlyPro,115.76,GPS
+DRN-034,2022-09-06,South America,413,2,10,270.64,99.3,4,0,Hybrid,AeroWorld,293.17,Battery
+DRN-016,2021-07-11,Asia,376,4,10,170.83,173.4,5,1,Quadcopter,SkyMall,114.17,Battery
+DRN-010,2023-01-17,Europe,305,2,7,156.32,129.9,4,0,Hybrid,FlyPro,262.19,GPS
+DRN-031,2021-05-24,Asia,253,5,1,89.58,130.7,0,0,Quadcopter,SkyMall,198.34,GPS
+DRN-047,2020-05-17,Asia,362,4,9,496.63,446.3,0,0,Quadcopter,SkyMall,51.13,None
+DRN-018,2023-03-14,Asia,480,2,3,239.42,69.1,4,0,Fixed-Wing,FlyPro,208.96,Motor
+DRN-014,2024-10-31,South America,499,3,2,207.79,84.8,5,1,Hybrid,AeroWorld,216.83,GPS
+DRN-048,2023-07-04,Europe,107,3,2,217.69,168.5,1,1,Hybrid,DroneHub,80.98,Battery
+DRN-039,2024-09-12,North America,128,4,4,190.57,339.2,3,0,Fixed-Wing,SkyMall,178.09,Software
+DRN-015,2023-11-07,Africa,268,1,2,436.87,481.0,5,1,Fixed-Wing,FlyPro,21.28,Camera
+DRN-026,2020-01-05,Europe,434,4,0,306.0,178.8,5,1,Fixed-Wing,AeroTech,90.32,Motor
+DRN-017,2021-10-24,North America,325,3,0,321.28,96.1,2,1,Fixed-Wing,SkyMall,77.51,GPS
+DRN-010,2022-09-20,Europe,237,3,4,459.04,41.7,3,0,Fixed-Wing,AeroWorld,248.43,None
+DRN-017,2022-12-31,Africa,487,5,4,169.49,200.4,5,0,Quadcopter,AeroWorld,83.38,Camera
+DRN-017,2023-08-11,Europe,251,5,3,359.69,208.0,5,1,Quadcopter,AeroWorld,88.65,Battery
+DRN-049,2022-06-15,Asia,181,4,10,328.34,112.3,1,1,Hexacopter,AeroTech,283.7,None
+DRN-039,2020-04-14,South America,57,4,2,78.28,228.1,0,0,Quadcopter,DroneHub,297.14,Motor
+DRN-034,2022-10-06,North America,38,3,8,498.38,290.0,2,1,Hybrid,FlyPro,291.24,Battery
+DRN-012,2021-09-17,North America,333,3,9,131.66,65.8,5,0,Fixed-Wing,DroneHub,249.74,Software
+DRN-035,2022-12-03,Africa,216,1,1,189.0,395.8,5,1,Hybrid,SkyMall,271.07,Software
+DRN-023,2024-04-01,Europe,322,3,7,103.81,366.0,5,1,Hexacopter,DroneHub,230.4,Camera
+DRN-047,2022-01-10,Africa,20,1,10,180.82,257.9,1,1,Quadcopter,AeroTech,105.39,Battery
+DRN-039,2021-02-22,Africa,279,4,0,250.87,285.2,5,0,Hexacopter,FlyPro,188.15,Battery
+DRN-008,2024-07-22,Asia,477,2,0,67.33,72.2,5,1,Hexacopter,AeroTech,93.33,Battery
+DRN-050,2022-12-30,North America,2,3,3,434.67,407.9,3,1,Fixed-Wing,SkyMall,132.12,Camera
+DRN-030,2022-10-07,Asia,5,5,4,396.21,368.3,2,0,Quadcopter,AeroTech,153.67,Motor
+DRN-013,2021-12-22,Africa,319,4,2,61.48,367.8,0,0,Fixed-Wing,SkyMall,248.95,GPS
+DRN-037,2022-10-10,South America,160,5,1,122.13,457.0,5,1,Hybrid,SkyMall,253.94,None
+DRN-047,2024-06-20,Europe,51,1,6,113.29,453.1,0,0,Hexacopter,AeroWorld,60.99,None
+DRN-039,2023-11-27,North America,390,5,0,364.7,451.3,2,1,Hexacopter,SkyMall,121.46,Battery
+DRN-037,2020-05-03,Asia,95,2,10,394.37,375.6,0,1,Fixed-Wing,AeroTech,177.93,Motor
+DRN-013,2022-12-30,Africa,156,2,6,364.16,233.6,1,1,Quadcopter,DroneHub,58.3,Software
+DRN-001,2020-10-28,Africa,185,3,0,336.48,64.2,0,0,Quadcopter,DroneHub,219.64,Motor
+DRN-037,2024-05-27,South America,270,5,8,312.94,91.5,3,0,Quadcopter,DroneHub,220.78,Software
+DRN-034,2024-01-03,Asia,40,2,8,171.46,34.7,0,1,Hexacopter,AeroWorld,116.23,GPS
+DRN-011,2020-11-28,Africa,194,1,7,358.29,295.3,0,1,Quadcopter,AeroWorld,114.27,Software
+DRN-039,2023-04-15,North America,242,5,8,273.48,105.8,0,0,Hexacopter,SkyMall,168.3,GPS
+DRN-040,2021-05-08,North America,206,2,6,61.26,436.2,4,1,Quadcopter,FlyPro,217.81,Battery
+DRN-037,2022-10-22,North America,42,4,8,72.77,26.0,2,1,Quadcopter,AeroWorld,198.77,Camera
+DRN-019,2021-06-09,Africa,458,1,2,188.97,369.7,3,0,Hybrid,FlyPro,209.09,Battery
+DRN-042,2022-04-18,South America,172,1,3,65.0,475.6,4,1,Quadcopter,AeroTech,239.34,Camera
+DRN-008,2021-05-25,Europe,40,2,1,263.28,202.9,0,1,Fixed-Wing,FlyPro,175.48,Software
+DRN-014,2022-12-14,Asia,111,3,2,218.92,141.6,0,0,Quadcopter,FlyPro,139.35,Software
+DRN-032,2020-12-09,Asia,77,4,3,97.74,28.5,1,0,Fixed-Wing,DroneHub,113.43,Software
+DRN-004,2022-12-08,South America,418,3,9,206.84,390.5,3,0,Quadcopter,FlyPro,167.91,GPS
+DRN-041,2024-08-17,Asia,415,4,0,383.57,457.8,1,0,Fixed-Wing,SkyMall,80.31,GPS
+DRN-048,2024-09-08,Europe,47,2,0,225.8,429.1,3,0,Hexacopter,SkyMall,270.54,None
+DRN-042,2022-04-23,North America,410,1,9,214.26,347.9,0,0,Hexacopter,FlyPro,299.33,None
+DRN-014,2022-10-07,South America,428,1,9,67.6,343.3,3,1,Quadcopter,SkyMall,137.26,Software
+DRN-012,2020-12-07,Asia,358,5,8,443.67,352.6,1,1,Fixed-Wing,SkyMall,76.45,GPS
+DRN-037,2024-06-28,South America,157,4,4,351.56,167.1,3,1,Hexacopter,FlyPro,203.48,Motor
+DRN-030,2021-11-20,North America,80,5,2,205.73,221.3,2,0,Hybrid,AeroWorld,186.45,Motor
+DRN-033,2021-03-08,Asia,168,5,6,438.4,213.7,2,0,Hybrid,AeroWorld,20.85,Software
+DRN-042,2021-05-01,Africa,229,1,3,56.42,426.3,2,0,Fixed-Wing,SkyMall,159.08,Motor
+DRN-031,2022-03-19,Africa,31,1,2,345.22,417.3,1,0,Hybrid,AeroWorld,194.63,None
+DRN-032,2020-03-29,Europe,207,3,2,271.45,53.2,1,0,Quadcopter,DroneHub,175.03,None
+DRN-028,2022-05-05,Europe,22,1,5,203.01,218.0,4,0,Quadcopter,FlyPro,205.14,Battery
+DRN-004,2021-12-21,Europe,319,1,5,342.93,157.8,1,0,Fixed-Wing,AeroTech,78.0,Motor
+DRN-020,2020-03-25,North America,43,5,10,54.88,490.3,4,1,Fixed-Wing,FlyPro,43.22,GPS
+DRN-018,2020-03-26,Asia,404,1,4,312.0,429.1,1,0,Fixed-Wing,AeroTech,296.98,Software
+DRN-039,2021-08-31,Asia,12,2,2,199.28,474.9,0,1,Fixed-Wing,SkyMall,142.25,Motor
+DRN-015,2021-07-25,Africa,252,5,6,419.12,319.7,0,1,Hybrid,SkyMall,39.1,GPS
+DRN-046,2020-01-30,South America,415,5,6,199.2,365.5,1,1,Fixed-Wing,AeroWorld,224.26,None
+DRN-003,2022-12-05,North America,217,5,10,245.45,164.7,2,1,Quadcopter,SkyMall,151.74,Battery
+DRN-023,2022-11-03,Africa,111,1,3,371.12,221.8,0,0,Fixed-Wing,AeroWorld,213.05,Motor
+DRN-046,2020-12-21,Asia,116,1,7,404.0,373.2,2,1,Hybrid,FlyPro,297.27,Software
+DRN-004,2020-01-06,South America,346,4,4,341.44,94.2,3,0,Hexacopter,DroneHub,290.58,Software
+DRN-012,2022-09-02,Europe,338,5,6,390.25,200.6,1,0,Quadcopter,AeroTech,196.73,Motor
+DRN-033,2024-05-18,Africa,333,4,7,254.47,178.7,5,0,Quadcopter,FlyPro,116.58,None
+DRN-022,2023-02-11,Europe,21,4,9,216.68,460.0,1,1,Quadcopter,SkyMall,93.91,Camera
+DRN-019,2020-04-09,Asia,60,3,8,433.04,294.6,3,1,Fixed-Wing,DroneHub,174.76,None
+DRN-027,2021-04-25,Asia,283,3,5,408.95,177.3,0,1,Quadcopter,AeroWorld,142.17,Battery
+DRN-036,2020-03-21,Europe,228,2,1,417.78,36.6,5,0,Fixed-Wing,AeroWorld,179.62,Software
+DRN-050,2021-06-21,Africa,121,2,9,436.33,444.9,1,0,Hybrid,AeroTech,82.01,Battery
+DRN-013,2024-02-25,Asia,469,1,10,265.1,206.0,2,1,Fixed-Wing,FlyPro,73.0,Camera
+DRN-018,2022-08-11,Africa,193,4,5,415.72,412.7,1,1,Hybrid,AeroTech,225.79,GPS
+DRN-003,2020-12-12,Africa,93,4,6,445.55,446.0,0,0,Fixed-Wing,FlyPro,254.74,Software
+DRN-014,2020-10-10,North America,71,4,4,192.35,42.4,4,1,Hybrid,AeroTech,191.77,Camera
+DRN-047,2022-04-22,Europe,470,3,0,281.24,38.5,3,1,Fixed-Wing,AeroWorld,126.17,Motor
+DRN-018,2022-06-09,Asia,6,2,4,93.03,269.1,1,1,Fixed-Wing,AeroWorld,190.39,GPS
+DRN-005,2024-06-10,South America,179,2,10,111.32,388.4,4,1,Hybrid,AeroTech,51.45,Battery
+DRN-039,2023-06-21,Asia,355,4,1,343.72,398.0,4,1,Hybrid,SkyMall,214.04,Software
+DRN-028,2021-02-16,Asia,140,4,0,207.35,277.5,5,0,Hexacopter,FlyPro,124.68,None
+DRN-009,2021-04-04,Asia,102,5,5,424.5,489.7,3,0,Quadcopter,SkyMall,137.92,None
+DRN-043,2024-04-13,North America,430,5,4,295.87,110.4,2,0,Hybrid,SkyMall,29.86,Battery
+DRN-025,2022-08-10,Africa,15,5,5,136.06,461.1,5,1,Fixed-Wing,FlyPro,229.06,None
+DRN-034,2020-12-30,Europe,74,5,3,75.41,216.0,5,1,Hexacopter,DroneHub,203.38,Motor
+DRN-034,2022-11-19,Africa,393,5,9,251.7,386.5,5,0,Fixed-Wing,AeroWorld,100.76,Camera
+DRN-018,2024-03-09,North America,64,1,4,132.62,152.5,0,0,Fixed-Wing,FlyPro,200.53,Camera
+DRN-014,2020-11-02,Africa,306,2,2,100.68,482.4,3,1,Hybrid,FlyPro,247.83,Camera
+DRN-048,2021-12-22,North America,86,5,3,377.87,116.3,2,1,Hybrid,FlyPro,225.81,Battery
+DRN-039,2023-10-16,Asia,184,4,10,144.51,310.9,0,1,Fixed-Wing,SkyMall,179.48,Battery
+DRN-030,2023-04-30,Africa,201,5,10,454.72,197.7,1,1,Quadcopter,AeroTech,113.97,Software
+DRN-010,2024-03-24,North America,40,3,3,90.64,218.8,0,1,Fixed-Wing,FlyPro,157.05,Motor
+DRN-034,2020-05-15,South America,120,2,0,188.02,444.2,5,1,Quadcopter,AeroWorld,168.49,Battery
+DRN-001,2020-12-09,Asia,120,4,0,190.3,448.1,2,0,Hexacopter,SkyMall,168.86,Camera
+DRN-010,2024-09-12,North America,75,5,0,254.57,101.0,3,0,Quadcopter,FlyPro,293.12,None
+DRN-037,2021-08-20,Africa,120,4,5,207.16,249.9,4,1,Hybrid,AeroWorld,244.91,Software
+DRN-019,2020-09-18,North America,475,2,1,208.81,122.0,0,1,Hexacopter,AeroWorld,142.21,None
+DRN-038,2024-10-12,North America,397,1,0,332.23,271.0,2,1,Fixed-Wing,AeroWorld,195.57,GPS
+DRN-004,2023-09-30,Europe,412,1,7,225.41,139.8,0,1,Hybrid,AeroWorld,216.53,Software
+DRN-045,2024-10-20,Africa,81,1,2,213.48,427.9,0,0,Fixed-Wing,AeroTech,64.11,Motor
+DRN-015,2023-08-01,Europe,491,1,4,136.24,477.3,3,1,Hexacopter,DroneHub,256.23,Motor
+DRN-003,2024-10-14,South America,354,5,2,285.32,127.3,3,0,Hybrid,DroneHub,118.59,Camera
+DRN-015,2024-06-19,North America,426,2,4,250.67,134.8,1,0,Hexacopter,FlyPro,278.0,Motor
+DRN-024,2024-11-15,Europe,105,3,7,120.25,264.5,1,1,Hexacopter,DroneHub,127.8,Software
+DRN-018,2020-01-25,South America,476,2,2,119.71,323.3,1,1,Hexacopter,SkyMall,95.67,Software
+DRN-003,2024-06-12,Asia,217,1,7,182.1,442.4,0,0,Quadcopter,AeroWorld,46.1,Camera
+DRN-008,2021-07-27,Europe,247,4,8,226.56,89.5,2,1,Quadcopter,AeroTech,256.56,Motor
+DRN-023,2024-06-24,Europe,346,5,2,108.84,251.6,2,1,Quadcopter,AeroTech,109.56,GPS
+DRN-012,2021-08-08,Europe,414,2,9,90.53,255.1,4,0,Hybrid,SkyMall,253.65,None
+DRN-036,2020-01-18,Africa,262,3,9,138.48,238.7,2,0,Quadcopter,DroneHub,45.54,Battery
+DRN-046,2020-07-06,Africa,35,3,0,106.89,148.4,1,1,Fixed-Wing,AeroWorld,86.48,Motor
+DRN-022,2020-07-31,Europe,10,1,7,326.36,163.1,5,0,Quadcopter,DroneHub,49.32,Camera
+DRN-050,2020-02-24,South America,243,4,8,496.2,197.2,3,0,Quadcopter,AeroTech,149.46,Camera
+DRN-002,2020-03-01,Europe,372,4,2,192.15,310.2,0,0,Hexacopter,AeroTech,235.27,Battery
+DRN-014,2023-07-26,Africa,453,3,2,489.54,51.5,1,0,Hexacopter,DroneHub,291.01,None
+DRN-009,2022-02-25,South America,266,4,3,460.69,342.8,5,0,Fixed-Wing,DroneHub,185.79,Software
+DRN-024,2024-01-08,Europe,313,1,0,497.47,456.2,4,0,Fixed-Wing,SkyMall,276.32,Motor
+DRN-032,2022-06-15,Asia,212,1,3,118.95,282.7,0,1,Hybrid,AeroWorld,65.11,Camera
+DRN-004,2021-06-24,Asia,37,3,0,372.85,461.5,2,0,Quadcopter,DroneHub,206.39,Software
+DRN-038,2023-06-15,North America,187,4,0,258.41,39.2,0,1,Hexacopter,DroneHub,151.05,Camera
+DRN-012,2020-03-31,South America,120,3,2,163.56,275.1,0,0,Hexacopter,FlyPro,28.3,GPS
+DRN-006,2020-12-05,Asia,329,5,2,205.74,429.1,5,1,Hybrid,AeroWorld,48.21,Motor
+DRN-028,2020-01-04,Europe,304,2,3,177.68,317.7,0,0,Hybrid,AeroTech,32.38,GPS
+DRN-042,2021-06-09,Africa,158,2,7,75.95,142.8,5,0,Hybrid,AeroWorld,217.25,Software
+DRN-015,2022-02-11,Africa,78,5,10,427.85,364.0,1,0,Quadcopter,FlyPro,240.79,GPS
+DRN-009,2022-02-13,Africa,271,4,0,411.51,108.7,5,1,Quadcopter,FlyPro,216.17,Motor
+DRN-015,2020-01-03,Asia,141,2,3,349.23,367.0,2,0,Fixed-Wing,FlyPro,284.75,None
+DRN-023,2024-07-09,Europe,390,5,4,327.25,386.1,4,0,Hybrid,SkyMall,225.92,Software
+DRN-036,2022-09-08,South America,472,5,3,375.68,140.8,3,0,Hybrid,FlyPro,250.27,Motor
+DRN-040,2021-11-23,North America,413,4,5,231.37,340.7,1,1,Fixed-Wing,DroneHub,85.0,Camera
+DRN-021,2020-03-25,North America,212,3,4,346.95,344.0,4,0,Hybrid,AeroTech,202.46,GPS
+DRN-033,2021-11-23,Europe,65,5,7,226.75,458.3,0,1,Hexacopter,DroneHub,209.98,Motor
+DRN-011,2020-01-24,Africa,58,5,9,248.79,273.1,4,1,Fixed-Wing,AeroTech,217.72,Software
+DRN-047,2024-12-26,North America,446,3,10,462.24,335.2,0,1,Hybrid,FlyPro,138.76,GPS
+DRN-022,2024-11-04,North America,385,2,5,396.16,213.3,1,0,Hybrid,SkyMall,48.71,Software
+DRN-035,2022-07-12,Asia,295,4,10,450.78,183.4,1,0,Quadcopter,AeroWorld,122.17,Software
+DRN-012,2020-02-24,South America,482,2,9,186.48,448.2,5,1,Hexacopter,DroneHub,72.69,Camera
+DRN-027,2023-06-14,Africa,299,4,10,151.18,130.2,0,0,Fixed-Wing,AeroWorld,229.29,GPS
+DRN-011,2020-02-11,Asia,259,3,9,252.42,243.5,1,1,Fixed-Wing,FlyPro,256.56,Camera
+DRN-030,2021-07-01,Asia,22,5,6,406.38,115.9,2,0,Quadcopter,DroneHub,65.79,Motor
+DRN-007,2022-12-18,North America,31,4,10,498.85,335.3,1,0,Hybrid,AeroWorld,236.21,Software
+DRN-007,2023-01-17,Asia,168,4,3,69.41,41.1,3,0,Fixed-Wing,DroneHub,131.75,GPS
+DRN-024,2022-02-01,South America,149,4,2,497.13,68.9,5,1,Quadcopter,DroneHub,146.98,Camera
+DRN-042,2020-04-17,Europe,157,1,0,382.06,31.6,2,1,Hybrid,FlyPro,27.27,Motor
+DRN-005,2020-12-21,Asia,277,3,1,359.89,170.3,2,1,Hybrid,AeroTech,61.14,Battery
+DRN-019,2021-11-12,Africa,400,3,0,88.16,195.8,3,0,Quadcopter,FlyPro,124.15,Software
+DRN-015,2022-05-20,Europe,152,2,5,388.7,489.6,4,0,Quadcopter,FlyPro,210.5,Camera
+DRN-009,2023-01-01,South America,258,1,8,461.45,219.0,1,0,Hexacopter,SkyMall,135.8,Motor
+DRN-044,2022-10-20,Asia,72,3,0,448.42,124.3,5,1,Fixed-Wing,AeroWorld,218.87,GPS
+DRN-001,2021-01-01,South America,383,2,7,91.49,139.0,5,0,Quadcopter,AeroWorld,82.41,Software
+DRN-021,2024-05-11,Asia,334,5,3,198.35,499.7,1,0,Hexacopter,FlyPro,151.38,None
+DRN-027,2021-05-12,South America,444,1,2,452.96,371.6,2,0,Fixed-Wing,AeroWorld,258.11,GPS
+DRN-032,2024-07-27,North America,401,3,4,390.03,216.6,3,1,Quadcopter,AeroWorld,143.77,Battery
+DRN-012,2020-01-08,Asia,37,2,5,405.65,155.8,5,1,Hexacopter,AeroTech,61.65,None
+DRN-022,2021-11-07,Asia,183,5,6,308.05,356.1,0,1,Quadcopter,FlyPro,253.94,GPS
+DRN-038,2021-10-24,South America,320,2,9,380.99,132.6,4,1,Hybrid,DroneHub,262.64,None
+DRN-010,2020-10-03,Europe,296,2,2,68.51,192.8,5,1,Hybrid,DroneHub,107.29,Battery
+DRN-047,2020-08-25,North America,65,1,10,161.12,126.4,3,1,Hexacopter,SkyMall,220.05,None
+DRN-045,2021-02-05,Africa,434,3,7,491.69,231.7,3,1,Fixed-Wing,DroneHub,96.0,Motor
+DRN-010,2024-08-13,Africa,493,2,9,132.31,262.3,0,1,Hexacopter,AeroWorld,218.58,GPS
+DRN-009,2022-03-05,Asia,95,1,3,84.45,59.3,2,1,Fixed-Wing,AeroTech,56.38,None
+DRN-026,2021-09-03,South America,481,2,1,372.34,198.5,2,0,Hexacopter,AeroTech,168.36,Software
+DRN-050,2022-01-10,Africa,154,2,1,322.19,440.4,5,0,Hybrid,FlyPro,59.11,Camera
+DRN-013,2022-07-07,North America,38,4,4,65.1,307.0,0,0,Hybrid,SkyMall,205.42,Battery
+DRN-009,2024-02-28,Asia,200,4,7,143.59,204.1,0,0,Quadcopter,DroneHub,181.82,Software
+DRN-016,2023-05-25,Asia,380,1,7,405.64,163.6,2,1,Hybrid,AeroTech,154.18,Battery
+DRN-027,2022-08-05,Asia,409,3,8,440.61,468.5,1,0,Fixed-Wing,AeroTech,142.01,Motor
+DRN-005,2022-06-08,North America,266,1,1,385.3,445.5,5,0,Quadcopter,AeroTech,82.99,Motor
+DRN-009,2021-08-11,South America,249,4,3,223.29,177.3,0,0,Fixed-Wing,SkyMall,138.6,None
+DRN-049,2024-12-12,Africa,408,2,6,71.32,379.5,2,0,Quadcopter,AeroTech,291.55,None
+DRN-016,2024-10-02,Europe,118,5,9,191.45,138.7,5,0,Fixed-Wing,SkyMall,57.1,None
+DRN-034,2021-02-25,North America,85,2,1,463.11,208.0,3,1,Hybrid,DroneHub,106.17,Camera
+DRN-046,2020-07-12,South America,239,2,4,332.36,294.2,2,0,Quadcopter,DroneHub,44.2,Motor
+DRN-039,2023-01-14,North America,193,2,5,82.6,396.9,3,1,Hexacopter,AeroWorld,129.95,Software
+DRN-038,2024-07-19,South America,178,5,1,428.45,341.3,5,0,Quadcopter,AeroWorld,180.3,None
+DRN-041,2023-09-28,Africa,275,2,7,70.98,298.5,1,1,Hybrid,AeroWorld,196.6,GPS
+DRN-010,2021-10-25,Europe,423,2,4,402.51,191.1,0,0,Hexacopter,SkyMall,248.43,Battery
+DRN-042,2021-04-10,Africa,110,1,1,210.11,209.7,3,0,Fixed-Wing,FlyPro,290.16,GPS
+DRN-048,2024-06-01,Europe,446,1,6,153.36,396.5,5,0,Fixed-Wing,AeroWorld,214.43,Motor
+DRN-038,2023-01-22,Europe,250,4,5,145.85,204.4,2,1,Hybrid,AeroTech,251.0,GPS
+DRN-012,2023-01-18,Europe,123,3,3,281.59,147.9,3,0,Fixed-Wing,AeroWorld,299.82,Motor
+DRN-018,2023-12-14,North America,151,5,5,375.77,293.2,5,0,Fixed-Wing,DroneHub,212.69,Software
+DRN-020,2022-06-27,Africa,401,2,3,328.81,265.8,2,0,Quadcopter,DroneHub,279.59,GPS
+DRN-021,2024-02-24,South America,260,3,10,94.49,92.4,3,0,Quadcopter,AeroTech,145.16,Motor
+DRN-042,2024-04-25,North America,224,1,5,311.91,151.4,5,0,Hexacopter,AeroWorld,272.58,None
+DRN-011,2024-01-08,South America,253,2,5,210.44,312.7,0,1,Fixed-Wing,AeroTech,78.14,Battery
+DRN-038,2020-01-26,Africa,444,3,1,351.32,402.8,2,1,Hexacopter,AeroWorld,259.83,Motor
+DRN-024,2020-07-31,Asia,33,2,7,118.25,282.1,1,1,Fixed-Wing,FlyPro,229.87,Camera
+DRN-029,2022-07-10,North America,97,4,6,113.81,460.4,3,0,Quadcopter,AeroWorld,83.51,Battery
+DRN-037,2021-09-26,Asia,410,2,2,359.68,333.2,4,0,Fixed-Wing,AeroTech,70.23,Motor
+DRN-008,2024-07-20,Africa,306,3,0,294.42,341.2,1,0,Fixed-Wing,FlyPro,64.2,None
+DRN-044,2022-09-06,South America,44,1,4,139.49,373.6,1,0,Quadcopter,AeroTech,275.82,Motor
+DRN-026,2021-03-14,Africa,450,2,7,365.24,265.5,1,0,Hexacopter,FlyPro,61.21,GPS
+DRN-023,2020-09-06,Europe,397,2,8,283.79,308.1,3,0,Hybrid,DroneHub,20.47,GPS
+DRN-043,2020-09-21,South America,31,5,4,279.96,458.3,1,0,Hexacopter,FlyPro,215.14,Motor
+DRN-018,2022-07-18,Asia,484,4,6,422.13,308.4,2,0,Hybrid,SkyMall,219.99,Software
+DRN-047,2020-03-14,Africa,45,5,1,418.67,66.6,3,0,Hybrid,DroneHub,139.98,None
+DRN-039,2023-09-11,Africa,479,3,2,357.23,227.4,4,0,Hexacopter,AeroWorld,207.51,Camera
+DRN-035,2021-11-27,North America,289,3,5,373.94,180.2,3,1,Quadcopter,AeroWorld,192.25,GPS
+DRN-050,2021-07-29,Europe,1,1,2,227.08,225.5,4,1,Hybrid,AeroWorld,220.92,GPS
+DRN-012,2022-04-21,North America,91,4,2,445.19,264.9,2,1,Hybrid,DroneHub,171.38,Motor
+DRN-020,2020-06-19,Africa,177,3,3,460.02,390.9,0,0,Hybrid,DroneHub,197.64,None
+DRN-007,2020-05-24,Europe,24,2,3,336.49,87.9,1,0,Hybrid,FlyPro,143.23,Motor
+DRN-022,2022-04-19,Europe,231,5,10,180.61,47.3,1,0,Quadcopter,AeroTech,66.38,GPS
+DRN-037,2020-10-30,South America,219,2,3,259.38,150.7,3,1,Quadcopter,SkyMall,268.99,Motor
+DRN-023,2021-03-23,North America,178,1,10,293.24,168.9,5,1,Hybrid,AeroWorld,180.69,None
+DRN-026,2020-05-21,Africa,63,4,4,185.81,38.4,3,1,Hexacopter,DroneHub,25.7,None
+DRN-033,2021-08-16,Africa,69,2,8,376.66,398.5,2,0,Fixed-Wing,DroneHub,210.68,Camera
+DRN-007,2021-01-20,Asia,9,2,7,377.73,450.4,3,0,Hexacopter,SkyMall,77.98,Motor
+DRN-048,2024-02-22,Asia,495,4,6,380.99,240.9,5,0,Hexacopter,SkyMall,137.34,Camera
+DRN-034,2020-05-20,Europe,425,4,4,110.27,143.8,3,0,Hexacopter,DroneHub,230.25,GPS
+DRN-011,2022-02-25,Asia,62,1,8,235.59,411.2,3,1,Quadcopter,AeroWorld,246.56,None
+DRN-009,2022-05-07,North America,488,5,4,362.85,297.3,4,0,Quadcopter,AeroTech,42.3,Motor
+DRN-024,2023-06-04,South America,3,3,4,385.2,330.8,4,0,Fixed-Wing,AeroWorld,23.43,Camera
+DRN-035,2022-10-22,Africa,144,1,6,185.69,46.1,5,1,Fixed-Wing,AeroWorld,189.24,Camera
+DRN-028,2022-10-29,Africa,85,5,7,310.76,358.1,4,1,Quadcopter,AeroTech,176.47,GPS
+DRN-034,2024-11-28,South America,372,2,4,198.71,125.2,4,1,Hexacopter,AeroWorld,114.64,Motor
+DRN-038,2021-02-07,South America,2,1,9,363.19,99.7,5,1,Hexacopter,AeroWorld,20.53,Motor
+DRN-007,2023-12-28,North America,130,4,1,229.68,107.3,2,1,Hexacopter,AeroWorld,127.32,Motor
+DRN-029,2023-06-29,Africa,181,1,7,397.69,81.7,3,1,Quadcopter,AeroWorld,83.82,Battery
+DRN-019,2024-10-18,South America,469,5,9,337.4,305.2,4,1,Quadcopter,SkyMall,219.7,Camera
+DRN-009,2020-08-18,North America,27,1,0,447.74,420.6,0,0,Quadcopter,FlyPro,199.79,GPS
+DRN-032,2022-11-07,South America,279,4,2,125.6,129.6,5,0,Hybrid,DroneHub,88.19,GPS
+DRN-022,2024-12-17,South America,495,1,7,265.67,67.5,3,0,Quadcopter,AeroWorld,261.33,GPS
+DRN-001,2022-12-04,Asia,292,4,0,492.1,215.6,3,0,Fixed-Wing,FlyPro,163.2,Motor
+DRN-034,2022-05-16,North America,159,1,7,311.18,303.8,0,1,Quadcopter,SkyMall,40.53,Software
+DRN-001,2022-08-28,South America,357,5,6,383.76,191.2,5,1,Hexacopter,SkyMall,60.72,Battery
+DRN-043,2022-04-11,Asia,54,5,7,233.41,413.6,0,0,Quadcopter,DroneHub,61.2,Battery
+DRN-005,2021-02-13,Africa,338,4,2,460.73,158.7,5,0,Fixed-Wing,AeroTech,134.36,GPS
+DRN-034,2024-09-20,South America,194,4,3,269.21,211.5,1,1,Fixed-Wing,DroneHub,71.31,None
+DRN-045,2022-04-10,Asia,88,3,10,301.4,316.1,5,0,Fixed-Wing,AeroWorld,124.95,GPS
+DRN-050,2023-07-24,Asia,7,1,1,290.52,257.1,3,1,Fixed-Wing,SkyMall,290.48,Camera
+DRN-004,2024-03-09,Asia,57,2,1,329.94,147.6,5,0,Hybrid,FlyPro,197.35,Battery
+DRN-028,2024-05-05,Europe,55,4,5,51.34,246.5,2,1,Hybrid,SkyMall,198.94,Software
+DRN-023,2023-12-11,Africa,328,1,10,59.66,155.9,1,1,Quadcopter,AeroTech,54.66,Motor
+DRN-048,2023-06-26,Europe,178,5,4,447.93,12.3,3,0,Fixed-Wing,AeroWorld,200.15,Camera
+DRN-019,2023-02-09,Africa,136,1,9,247.12,28.7,0,0,Hexacopter,DroneHub,25.97,Software
+DRN-038,2022-11-19,South America,98,5,1,197.63,35.2,1,0,Quadcopter,FlyPro,196.36,Software
+DRN-038,2021-08-02,Asia,482,3,4,200.9,123.6,4,1,Fixed-Wing,AeroTech,65.06,Motor
+DRN-030,2022-10-08,South America,422,4,7,323.54,436.6,4,1,Quadcopter,FlyPro,137.19,Software
+DRN-041,2024-03-21,South America,476,4,6,308.84,280.8,5,1,Hexacopter,AeroTech,61.53,Camera
+DRN-033,2021-07-10,North America,115,3,5,324.15,460.2,5,0,Hybrid,AeroWorld,127.15,Battery
+DRN-004,2022-05-24,Europe,355,1,2,120.63,286.4,2,1,Hybrid,DroneHub,94.04,Camera
+DRN-015,2024-05-07,Europe,431,2,0,200.78,455.5,1,1,Quadcopter,SkyMall,66.62,GPS
+DRN-034,2020-04-24,Africa,296,1,6,420.57,68.1,1,0,Hexacopter,AeroTech,172.71,Camera
+DRN-025,2022-04-16,South America,371,5,9,300.02,46.8,1,0,Hexacopter,FlyPro,155.76,Software
+DRN-027,2020-09-12,Asia,440,4,1,249.61,153.4,1,0,Quadcopter,AeroWorld,80.39,GPS
+DRN-007,2023-09-06,Europe,215,4,6,154.55,188.2,1,1,Quadcopter,SkyMall,21.51,Motor
+DRN-035,2020-11-26,Asia,244,4,6,463.2,394.5,0,1,Hybrid,AeroTech,273.93,GPS
+DRN-016,2021-10-30,Africa,378,4,8,205.05,214.4,4,1,Hybrid,AeroTech,60.35,Camera
+DRN-033,2021-09-12,Africa,307,2,4,291.65,119.8,0,0,Hexacopter,SkyMall,235.64,Software
+DRN-010,2020-04-08,South America,157,4,0,264.79,471.6,1,1,Hexacopter,FlyPro,177.33,None
+DRN-005,2021-11-07,Africa,393,1,2,420.63,444.8,0,1,Hybrid,AeroWorld,106.94,GPS
+DRN-009,2022-10-13,North America,444,4,10,383.41,460.8,0,0,Hybrid,DroneHub,73.16,GPS
+DRN-034,2021-10-20,Asia,74,3,7,237.54,214.3,1,0,Hexacopter,FlyPro,250.79,None
+DRN-038,2023-05-17,Europe,358,4,1,88.23,410.8,3,1,Hexacopter,FlyPro,102.28,None
+DRN-028,2020-04-20,Africa,178,1,4,329.29,444.6,1,0,Fixed-Wing,SkyMall,232.26,GPS
+DRN-008,2022-01-31,Asia,333,5,8,479.77,260.9,3,1,Hybrid,AeroWorld,39.07,None
+DRN-046,2023-04-19,North America,161,4,10,209.6,380.5,2,0,Hybrid,DroneHub,148.43,Motor
+DRN-026,2024-02-05,South America,223,3,9,312.31,331.4,2,1,Quadcopter,AeroTech,114.98,Software
+DRN-026,2023-10-19,Asia,62,5,3,236.52,141.2,1,0,Quadcopter,DroneHub,262.97,Camera
+DRN-047,2020-09-10,Asia,210,2,4,397.21,432.7,1,1,Fixed-Wing,DroneHub,264.75,Battery
+DRN-012,2021-09-07,North America,117,1,8,263.65,482.3,0,0,Quadcopter,AeroTech,183.62,Software
+DRN-045,2022-04-01,Africa,82,2,8,455.51,273.0,0,1,Fixed-Wing,FlyPro,171.12,Motor
+DRN-008,2022-01-04,South America,441,5,3,196.14,219.2,1,0,Hexacopter,AeroWorld,72.08,Camera
+DRN-035,2022-06-10,Asia,494,1,2,388.86,470.2,0,1,Hexacopter,AeroTech,180.82,Software
+DRN-003,2024-03-10,South America,44,1,8,202.16,124.1,1,0,Fixed-Wing,FlyPro,282.91,Battery
+DRN-032,2022-06-23,South America,171,4,10,322.02,294.6,2,0,Hybrid,SkyMall,221.22,Software
+DRN-029,2022-11-07,South America,132,5,4,420.77,194.6,3,1,Quadcopter,FlyPro,88.4,Camera
+DRN-027,2022-12-03,Africa,259,2,9,103.13,458.1,3,0,Fixed-Wing,DroneHub,237.45,Camera
+DRN-007,2023-09-29,Africa,470,1,7,400.8,287.3,2,0,Hexacopter,AeroWorld,104.21,Battery
+DRN-018,2021-07-24,Asia,298,5,2,448.23,205.6,2,0,Quadcopter,AeroTech,94.9,Battery
+DRN-011,2021-10-02,Africa,195,2,0,214.0,365.6,1,0,Hexacopter,FlyPro,107.68,Motor
+DRN-033,2023-02-08,Africa,395,5,2,277.38,406.5,1,1,Hexacopter,DroneHub,285.86,Camera
+DRN-027,2020-10-30,Asia,373,5,8,392.21,437.8,1,1,Quadcopter,AeroTech,274.45,Battery
+DRN-050,2022-09-13,Asia,345,4,9,446.8,291.5,0,0,Hexacopter,AeroTech,120.21,GPS
+DRN-022,2024-09-12,South America,84,5,6,284.97,353.6,0,0,Quadcopter,AeroTech,283.37,None
+DRN-037,2022-12-01,Asia,312,1,3,197.81,365.8,5,1,Hexacopter,AeroWorld,194.29,Software
+DRN-047,2022-12-08,North America,123,2,5,383.37,279.5,0,1,Hybrid,FlyPro,207.12,GPS
+DRN-006,2024-05-28,North America,131,3,4,78.35,256.8,4,1,Hybrid,SkyMall,134.96,GPS
+DRN-039,2024-12-06,Asia,15,3,10,314.84,468.7,5,0,Quadcopter,DroneHub,66.04,Battery
+DRN-015,2024-10-11,Africa,281,4,0,390.56,487.3,1,0,Hexacopter,SkyMall,235.18,None
+DRN-046,2022-05-30,South America,391,1,1,476.77,37.4,5,1,Hexacopter,DroneHub,283.35,Camera
+DRN-040,2022-07-21,South America,107,4,1,53.79,97.6,3,1,Hybrid,FlyPro,144.67,Motor
+DRN-046,2024-01-01,Africa,234,2,1,296.06,201.7,0,0,Hexacopter,SkyMall,185.56,Motor
+DRN-019,2024-08-01,Asia,393,2,10,151.35,148.1,4,1,Fixed-Wing,FlyPro,182.3,Battery
+DRN-009,2021-08-06,Africa,485,1,6,318.07,488.0,0,0,Hexacopter,AeroTech,95.26,None
+DRN-040,2021-02-13,South America,424,1,1,152.62,74.7,0,1,Hexacopter,AeroTech,67.3,Software
+DRN-030,2022-12-12,Asia,120,4,3,204.78,157.4,1,1,Quadcopter,AeroWorld,75.18,Motor
+DRN-041,2021-03-05,Africa,257,5,2,297.67,220.3,1,1,Fixed-Wing,AeroTech,261.92,Software
+DRN-003,2022-09-06,South America,475,2,3,234.49,128.5,4,1,Quadcopter,FlyPro,271.89,GPS
+DRN-025,2024-04-12,South America,244,3,7,236.39,415.2,3,0,Hybrid,AeroTech,105.57,None
+DRN-007,2020-03-02,Europe,373,3,2,291.27,435.1,3,0,Hybrid,SkyMall,263.81,Battery
+DRN-045,2024-12-10,North America,100,3,8,396.91,121.7,4,0,Quadcopter,AeroWorld,102.13,Software
+DRN-010,2020-05-19,South America,155,2,0,280.76,280.9,3,0,Hybrid,FlyPro,207.69,None
+DRN-016,2021-06-17,North America,21,3,1,113.17,382.2,2,1,Hexacopter,FlyPro,68.55,Software
+DRN-045,2022-08-05,Asia,16,5,10,87.06,51.2,0,1,Hybrid,SkyMall,253.22,Motor
+DRN-039,2021-12-10,Europe,220,4,2,274.62,41.3,1,0,Hybrid,DroneHub,238.59,Camera
+DRN-036,2020-11-07,South America,39,3,10,314.95,128.0,3,0,Fixed-Wing,SkyMall,146.28,Battery
+DRN-035,2023-12-01,Asia,127,4,5,423.08,215.2,3,1,Quadcopter,FlyPro,296.09,Software
+DRN-012,2021-07-26,South America,257,4,0,309.84,310.5,0,1,Hybrid,FlyPro,207.25,None
+DRN-015,2021-06-24,Asia,60,1,5,481.91,101.3,4,0,Quadcopter,AeroWorld,261.53,Software
+DRN-046,2021-06-15,North America,285,4,5,168.18,24.9,5,0,Fixed-Wing,FlyPro,131.19,Software
+DRN-050,2022-01-22,North America,48,3,8,306.53,202.7,0,0,Quadcopter,SkyMall,51.44,Motor
+DRN-008,2020-06-30,North America,179,5,10,134.98,147.6,5,1,Hexacopter,FlyPro,53.04,Software
+DRN-045,2024-09-26,North America,296,5,4,116.89,249.9,5,1,Hybrid,DroneHub,193.64,Software
+DRN-032,2021-03-23,North America,456,3,2,250.0,427.5,1,0,Quadcopter,DroneHub,121.27,None
+DRN-015,2024-12-15,North America,463,2,1,296.27,125.7,0,1,Hybrid,AeroWorld,289.86,None
+DRN-023,2022-08-24,Europe,207,1,10,471.43,139.5,1,0,Quadcopter,AeroTech,297.08,Motor
+DRN-011,2022-08-22,North America,474,3,10,499.87,218.3,0,0,Hybrid,DroneHub,189.6,None
+DRN-007,2021-02-14,South America,326,3,2,335.66,463.6,3,1,Fixed-Wing,AeroTech,229.93,Battery
+DRN-049,2020-07-30,Europe,471,1,10,167.54,103.1,5,0,Quadcopter,SkyMall,73.62,Camera
+DRN-012,2021-07-28,Asia,85,3,5,363.0,371.5,4,1,Hybrid,AeroWorld,216.48,None
+DRN-022,2021-03-01,Asia,229,3,6,299.59,446.1,4,1,Fixed-Wing,FlyPro,296.95,GPS
+DRN-007,2020-04-22,Europe,107,3,1,408.25,500.0,1,0,Quadcopter,FlyPro,75.26,GPS
+DRN-019,2024-04-02,South America,269,2,8,433.35,376.3,2,0,Hybrid,SkyMall,297.47,Motor
+DRN-012,2023-12-09,Africa,223,3,0,454.38,186.4,5,0,Hexacopter,AeroWorld,263.61,Camera
+DRN-020,2024-07-04,Africa,131,2,6,496.16,82.2,3,1,Hexacopter,FlyPro,81.76,GPS
+DRN-049,2022-06-26,Africa,493,4,10,203.8,139.0,3,0,Quadcopter,AeroWorld,281.41,Battery
+DRN-018,2020-09-16,Asia,19,2,8,406.35,53.4,5,0,Hybrid,AeroWorld,260.03,Camera
+DRN-003,2024-12-22,North America,176,4,2,96.2,299.1,5,0,Hexacopter,SkyMall,83.15,Battery
+DRN-046,2022-03-16,North America,410,5,8,218.74,488.1,0,0,Hexacopter,DroneHub,23.95,None
+DRN-047,2020-02-10,South America,282,2,6,423.17,255.4,0,0,Quadcopter,SkyMall,44.6,Software
+DRN-012,2021-12-01,Asia,139,2,6,483.48,357.7,0,1,Hybrid,AeroTech,121.23,Battery
+DRN-004,2021-07-01,Europe,325,1,1,108.19,16.0,1,1,Quadcopter,FlyPro,96.5,Motor
+DRN-002,2023-08-26,Asia,375,2,3,459.1,285.1,5,1,Hybrid,SkyMall,31.49,GPS
+DRN-036,2022-09-14,Europe,355,3,9,456.69,254.2,2,0,Hybrid,DroneHub,132.87,None
+DRN-014,2024-03-07,South America,468,5,6,286.62,478.0,5,1,Fixed-Wing,DroneHub,56.79,GPS
+DRN-030,2022-06-08,North America,125,2,3,174.08,88.6,3,1,Quadcopter,SkyMall,244.66,Motor
+DRN-010,2020-12-30,Africa,13,5,4,235.2,493.2,3,1,Quadcopter,AeroTech,130.61,Motor
+DRN-045,2022-03-09,Africa,434,5,9,234.52,433.8,5,0,Hexacopter,SkyMall,281.52,Camera
+DRN-020,2024-12-23,North America,236,5,3,146.67,453.4,2,1,Hybrid,FlyPro,294.93,Software
+DRN-002,2023-01-10,North America,245,3,4,211.95,236.1,0,1,Quadcopter,FlyPro,272.47,Software
+DRN-040,2021-09-15,South America,419,3,2,255.87,433.4,4,1,Hybrid,SkyMall,102.36,None
+DRN-021,2021-12-10,Africa,351,1,7,256.67,384.4,1,1,Hexacopter,AeroTech,207.37,Camera
+DRN-041,2023-07-20,Asia,115,4,1,126.12,287.8,2,0,Quadcopter,SkyMall,43.54,GPS
+DRN-049,2022-07-24,Africa,291,1,4,371.64,222.7,3,1,Quadcopter,DroneHub,81.87,Software
+DRN-019,2024-01-23,Africa,442,2,7,180.54,252.9,3,1,Fixed-Wing,AeroTech,287.87,Camera
+DRN-013,2023-09-13,Africa,268,1,0,129.99,238.8,0,1,Quadcopter,AeroTech,197.0,GPS
+DRN-025,2022-11-07,South America,348,1,10,176.06,482.0,4,0,Hybrid,AeroWorld,170.98,Motor
+DRN-037,2024-03-15,South America,457,1,8,366.88,361.5,2,0,Hybrid,AeroTech,85.66,Camera
+DRN-031,2023-11-14,North America,438,5,2,268.64,214.6,3,1,Fixed-Wing,AeroWorld,126.65,Motor
+DRN-043,2021-10-05,South America,487,5,2,303.63,275.2,2,1,Hybrid,FlyPro,246.38,Software
+DRN-035,2020-05-21,Africa,484,1,9,208.75,404.1,2,1,Hybrid,FlyPro,223.9,Battery
+DRN-008,2024-01-01,Europe,78,4,0,311.6,348.1,3,1,Fixed-Wing,AeroWorld,56.6,Motor
+DRN-032,2022-02-04,Europe,24,3,4,300.39,379.5,1,1,Quadcopter,AeroWorld,175.87,Battery
+DRN-001,2023-06-13,North America,218,5,0,448.27,398.5,0,1,Hexacopter,AeroTech,279.63,GPS
+DRN-031,2024-12-01,Europe,193,2,5,128.27,27.1,1,1,Fixed-Wing,AeroTech,121.74,None
+DRN-015,2022-07-21,North America,278,2,4,260.44,467.3,4,0,Hybrid,FlyPro,270.11,GPS
+DRN-003,2022-05-09,South America,463,1,9,88.25,339.0,3,1,Hybrid,AeroTech,201.87,Software
+DRN-031,2021-09-13,Africa,58,3,9,447.22,207.1,1,0,Quadcopter,AeroWorld,94.65,Battery
+DRN-033,2020-06-07,Africa,249,4,1,63.83,22.1,0,0,Fixed-Wing,AeroTech,262.63,None
+DRN-010,2022-08-31,Europe,53,5,0,138.39,299.9,2,0,Quadcopter,FlyPro,112.5,Camera
+DRN-035,2022-11-13,Asia,85,5,5,76.12,230.5,4,1,Hexacopter,AeroWorld,176.74,GPS
+DRN-004,2024-11-11,South America,41,1,1,391.97,499.3,2,1,Hexacopter,DroneHub,274.99,Motor
+DRN-032,2020-02-11,North America,45,1,9,69.42,375.7,3,0,Quadcopter,SkyMall,43.01,GPS
+DRN-034,2021-06-14,South America,247,1,3,332.35,488.2,4,0,Hexacopter,AeroWorld,118.99,Battery
+DRN-050,2023-03-27,Europe,340,3,2,186.95,135.7,5,0,Fixed-Wing,SkyMall,68.82,Battery
+DRN-013,2020-09-30,Asia,97,4,6,392.65,204.7,4,1,Hybrid,DroneHub,264.0,None
+DRN-048,2020-08-24,Europe,425,2,5,390.53,225.0,3,0,Hybrid,AeroTech,160.67,Software
+DRN-010,2020-06-09,South America,129,4,3,341.51,281.8,1,0,Quadcopter,DroneHub,56.05,Software
+DRN-033,2021-07-07,North America,188,4,4,118.58,25.1,5,0,Hexacopter,AeroTech,72.69,Camera
+DRN-023,2021-12-01,Europe,370,3,5,70.48,460.4,1,1,Hexacopter,FlyPro,243.95,Battery
+DRN-020,2020-02-18,North America,288,1,8,199.89,286.4,3,0,Hexacopter,SkyMall,120.31,Software
+DRN-039,2024-11-20,South America,423,5,0,464.14,309.3,3,1,Hexacopter,FlyPro,143.1,Software
+DRN-011,2022-03-07,North America,125,4,5,81.57,259.0,2,1,Hybrid,AeroTech,166.59,Software
+DRN-040,2024-12-25,North America,453,4,8,58.42,422.7,0,0,Quadcopter,FlyPro,89.88,Camera
+DRN-001,2020-04-03,North America,476,1,4,485.68,210.3,2,1,Hybrid,AeroWorld,243.25,None
+DRN-014,2020-10-25,Africa,207,1,4,213.54,93.8,0,1,Hybrid,FlyPro,130.41,Motor
+DRN-039,2020-01-29,South America,96,4,8,491.3,253.0,2,1,Fixed-Wing,FlyPro,34.27,Battery
+DRN-001,2023-06-22,Asia,199,5,9,419.81,179.2,0,1,Quadcopter,DroneHub,239.82,Motor
+DRN-002,2024-03-08,Africa,314,2,7,381.24,29.8,2,1,Hybrid,FlyPro,35.95,Software
+DRN-034,2023-06-16,Asia,229,3,0,138.21,192.7,1,0,Quadcopter,FlyPro,113.33,GPS
+DRN-011,2023-10-18,Africa,112,3,5,138.9,105.2,0,1,Hexacopter,FlyPro,173.55,Battery
+DRN-030,2024-10-06,South America,236,1,9,194.06,42.3,2,1,Fixed-Wing,FlyPro,147.71,Software
+DRN-025,2020-11-09,Europe,76,2,4,350.09,93.1,4,1,Hybrid,AeroTech,153.86,Camera
+DRN-046,2022-08-13,Africa,139,3,10,484.33,19.7,4,0,Quadcopter,DroneHub,225.62,GPS
+DRN-027,2021-05-31,Asia,328,4,3,169.17,39.3,1,1,Hybrid,AeroWorld,77.61,Camera
+DRN-018,2023-05-19,Asia,262,3,9,82.56,483.2,4,0,Hexacopter,AeroWorld,143.4,Camera
+DRN-015,2024-04-09,Asia,98,3,1,128.48,237.6,1,0,Quadcopter,AeroWorld,103.34,Motor
+DRN-006,2021-03-09,Europe,6,1,6,482.99,174.0,1,0,Hybrid,DroneHub,87.52,GPS
+DRN-011,2020-11-23,North America,184,4,4,266.99,497.8,4,1,Fixed-Wing,FlyPro,211.68,None
+DRN-011,2024-12-28,South America,67,2,10,318.33,266.7,3,1,Quadcopter,AeroWorld,81.99,None
+DRN-028,2021-07-24,North America,428,2,9,173.85,208.9,2,1,Hexacopter,SkyMall,200.35,Software
+DRN-029,2020-12-30,North America,135,4,4,203.79,56.1,5,1,Hybrid,FlyPro,269.65,None
+DRN-045,2020-04-19,Africa,181,3,10,211.35,479.3,2,0,Quadcopter,DroneHub,265.44,Software
+DRN-024,2020-03-23,North America,288,2,8,465.74,493.3,1,1,Hybrid,SkyMall,25.33,None
+DRN-044,2022-05-24,Asia,133,1,1,483.66,475.4,2,0,Hexacopter,SkyMall,139.63,None
+DRN-002,2020-10-14,Africa,327,5,3,489.54,373.1,1,1,Hexacopter,SkyMall,191.1,None
+DRN-046,2024-05-27,South America,152,5,6,455.06,390.1,3,1,Fixed-Wing,FlyPro,178.97,GPS
+DRN-005,2022-01-30,Europe,162,3,1,388.48,229.8,1,1,Quadcopter,FlyPro,175.81,Battery
+DRN-006,2024-12-18,South America,426,2,5,365.18,288.8,2,1,Hybrid,AeroTech,195.1,Software
+DRN-016,2021-10-21,Asia,69,4,7,220.64,250.9,0,0,Hexacopter,AeroTech,27.11,Battery
+DRN-042,2023-08-15,Africa,461,4,7,286.52,313.7,0,1,Fixed-Wing,SkyMall,209.62,Software
+DRN-016,2024-08-14,Europe,41,2,8,409.07,443.6,4,1,Hybrid,SkyMall,297.61,Software
+DRN-021,2023-09-03,Europe,114,1,3,392.14,161.0,1,0,Fixed-Wing,SkyMall,223.73,Battery
+DRN-047,2023-12-19,Africa,295,5,4,205.46,225.8,1,1,Quadcopter,DroneHub,198.57,Software
+DRN-020,2022-06-25,Asia,241,3,10,435.19,323.5,0,1,Hexacopter,AeroWorld,270.48,Camera
+DRN-040,2023-02-04,Asia,277,4,4,87.82,102.8,0,1,Quadcopter,AeroTech,37.07,Motor
+DRN-009,2021-07-22,North America,288,2,8,379.86,413.9,5,0,Hexacopter,DroneHub,184.75,Battery
+DRN-046,2020-12-28,Europe,448,4,8,217.08,259.2,5,0,Quadcopter,AeroTech,248.95,Motor
+DRN-046,2022-08-15,Asia,43,3,9,306.58,100.1,0,0,Hexacopter,FlyPro,297.92,Camera
+DRN-025,2024-01-28,North America,408,2,10,488.92,436.3,4,0,Hybrid,DroneHub,28.0,Battery
+DRN-027,2024-05-25,Europe,227,2,9,234.12,452.6,3,0,Hexacopter,SkyMall,126.88,Software
+DRN-008,2023-09-03,Asia,478,4,5,441.0,24.5,3,0,Hybrid,SkyMall,135.59,Battery
+DRN-035,2021-02-01,South America,374,1,9,392.57,343.1,5,0,Quadcopter,SkyMall,109.3,Software
+DRN-009,2020-03-07,Europe,342,1,6,107.22,347.9,1,0,Hybrid,SkyMall,59.09,Battery
+DRN-034,2020-08-05,North America,163,2,6,417.88,157.3,0,1,Hybrid,FlyPro,293.73,Software
+DRN-008,2021-06-28,South America,34,2,6,372.07,415.0,3,1,Hexacopter,AeroWorld,239.33,Motor
+DRN-011,2023-10-16,Asia,99,1,8,101.19,217.7,0,1,Hexacopter,FlyPro,252.93,Battery
+DRN-004,2020-03-06,South America,315,4,4,333.33,246.3,3,1,Hybrid,AeroTech,128.54,Motor
+DRN-020,2024-10-17,Europe,58,5,8,340.02,238.1,2,0,Hexacopter,DroneHub,110.23,Battery
+DRN-019,2024-03-11,South America,178,2,6,379.6,245.6,1,1,Hybrid,AeroWorld,138.51,Motor
+DRN-048,2024-08-18,Africa,136,2,6,175.29,358.7,0,0,Hexacopter,DroneHub,166.38,Battery
+DRN-040,2021-04-01,South America,22,2,5,478.64,243.0,0,0,Fixed-Wing,SkyMall,117.35,GPS
+DRN-031,2023-12-17,South America,249,2,1,198.76,153.5,5,0,Hybrid,AeroTech,107.19,Motor
+DRN-028,2022-03-19,North America,57,2,0,240.34,424.1,1,1,Quadcopter,FlyPro,255.25,Camera
+DRN-041,2020-04-03,Europe,204,4,4,411.17,242.6,0,0,Fixed-Wing,FlyPro,183.67,Motor
+DRN-031,2023-04-26,Africa,200,3,10,486.9,123.7,2,0,Quadcopter,SkyMall,99.27,Software
+DRN-046,2021-09-29,North America,328,3,4,363.31,316.7,1,1,Fixed-Wing,AeroTech,50.17,None
+DRN-006,2024-06-19,South America,122,3,9,265.14,18.4,3,0,Hybrid,AeroTech,160.22,Camera
+DRN-046,2024-05-30,Europe,320,4,9,469.68,373.2,0,0,Hexacopter,AeroTech,72.28,Camera
+DRN-030,2021-06-27,Asia,102,3,8,131.16,391.7,5,1,Hexacopter,AeroWorld,77.97,Motor
+DRN-041,2021-04-09,Europe,472,1,3,489.26,174.7,1,0,Fixed-Wing,AeroTech,48.84,Software
+DRN-041,2022-06-13,Africa,11,2,5,284.83,77.1,0,1,Hybrid,AeroWorld,275.35,None
+DRN-018,2022-10-05,North America,459,3,6,442.52,423.6,0,1,Fixed-Wing,DroneHub,112.11,Software
+DRN-011,2024-06-11,Africa,99,3,2,212.19,152.1,2,1,Hybrid,AeroTech,178.42,Camera
+DRN-003,2022-10-27,Africa,249,2,3,99.37,363.6,1,1,Fixed-Wing,SkyMall,294.02,Camera
+DRN-020,2020-11-19,North America,156,3,6,112.06,365.7,0,0,Fixed-Wing,DroneHub,170.52,Battery
+DRN-043,2020-04-13,Africa,328,3,2,320.35,96.6,2,0,Quadcopter,DroneHub,292.81,Software
+DRN-014,2024-11-30,Africa,357,5,10,473.97,387.5,5,0,Hexacopter,DroneHub,80.32,None
+DRN-019,2022-07-15,South America,327,1,4,139.75,156.5,4,0,Hybrid,AeroWorld,219.63,Battery
+DRN-047,2023-01-23,Europe,443,1,5,473.85,37.0,5,0,Quadcopter,FlyPro,160.68,Battery
+DRN-042,2020-01-13,Africa,31,5,10,457.82,436.2,2,0,Fixed-Wing,AeroTech,252.24,None
+DRN-025,2023-07-21,Africa,38,1,9,439.98,12.5,1,1,Fixed-Wing,SkyMall,264.68,Camera
+DRN-036,2024-11-09,Europe,342,5,0,215.97,117.4,3,0,Hybrid,AeroTech,210.75,Battery
+DRN-018,2024-12-26,North America,341,1,0,166.34,351.9,0,0,Hybrid,SkyMall,28.52,GPS
+DRN-016,2024-10-26,Europe,137,1,5,284.58,145.5,1,1,Quadcopter,AeroTech,96.32,None
+DRN-017,2021-03-09,Asia,368,1,10,121.56,125.7,4,0,Fixed-Wing,SkyMall,192.32,Battery
+DRN-040,2021-09-10,Asia,237,4,1,149.22,329.5,0,1,Hybrid,FlyPro,219.71,GPS
+DRN-002,2021-10-21,North America,87,3,3,59.72,207.7,4,0,Fixed-Wing,AeroWorld,295.18,Battery
+DRN-008,2023-02-20,Asia,213,4,8,108.69,369.8,2,1,Hybrid,SkyMall,237.68,Battery
+DRN-005,2021-05-06,North America,256,2,4,306.56,315.4,4,1,Hexacopter,AeroTech,103.96,GPS
+DRN-017,2022-07-10,North America,466,3,1,142.0,240.9,2,0,Hybrid,SkyMall,289.06,Software
+DRN-024,2023-12-31,Asia,98,2,5,159.73,462.7,4,0,Hexacopter,FlyPro,247.28,Software
+DRN-033,2021-03-01,Africa,229,2,2,289.68,259.4,4,0,Quadcopter,AeroWorld,118.52,Camera
+DRN-007,2021-03-21,South America,398,3,9,65.2,199.6,5,1,Hexacopter,FlyPro,116.77,None
+DRN-002,2024-08-08,South America,207,2,8,196.56,479.8,0,0,Hexacopter,DroneHub,298.19,GPS
+DRN-028,2021-05-30,Asia,255,5,9,222.01,123.4,2,0,Fixed-Wing,FlyPro,96.59,Camera
+DRN-041,2023-04-03,Europe,387,2,0,79.04,137.6,5,0,Hybrid,DroneHub,88.64,Software
+DRN-046,2020-09-28,Asia,329,3,7,95.24,390.5,2,1,Quadcopter,FlyPro,170.71,GPS
+DRN-040,2022-08-29,South America,222,4,10,271.52,341.3,5,0,Hybrid,FlyPro,144.31,GPS
+DRN-043,2020-01-08,Africa,154,4,8,365.74,459.5,5,1,Hybrid,SkyMall,250.17,GPS
+DRN-008,2022-05-25,Africa,264,1,8,109.36,93.3,0,0,Hybrid,SkyMall,41.81,Battery
+DRN-007,2024-02-09,South America,99,2,8,443.64,336.4,3,1,Hexacopter,AeroWorld,241.82,Motor
+DRN-050,2021-09-09,Asia,257,2,8,280.75,162.3,1,1,Quadcopter,AeroTech,200.06,GPS
+DRN-043,2023-09-08,North America,418,3,3,320.48,247.9,0,1,Quadcopter,FlyPro,270.6,Battery
+DRN-011,2024-07-12,Asia,162,2,7,54.72,43.1,2,0,Hybrid,SkyMall,151.27,GPS
+DRN-032,2021-05-15,Asia,226,3,2,233.35,324.7,5,0,Hybrid,AeroTech,211.24,Motor
+DRN-037,2021-04-30,North America,370,5,2,243.64,173.1,5,1,Hybrid,AeroWorld,174.39,Software
+DRN-037,2024-03-18,Europe,45,4,7,77.18,374.6,4,1,Hybrid,AeroWorld,86.68,Motor
+DRN-048,2020-04-26,Europe,413,3,5,320.79,80.2,1,1,Quadcopter,AeroWorld,136.14,Camera
+DRN-006,2024-08-04,Asia,482,5,6,88.58,28.5,2,0,Hybrid,FlyPro,121.88,Motor
+DRN-011,2024-08-25,Africa,488,2,0,142.82,38.6,1,1,Hexacopter,SkyMall,195.87,Software
+DRN-022,2024-09-30,Europe,422,1,8,278.23,152.3,0,1,Quadcopter,AeroTech,186.26,Motor
+DRN-029,2023-11-23,Africa,75,5,3,426.9,478.4,3,1,Hexacopter,DroneHub,113.87,Camera
+DRN-026,2024-04-06,South America,25,2,2,70.48,52.3,2,1,Fixed-Wing,FlyPro,139.05,Motor
+DRN-010,2020-12-28,North America,318,4,7,337.66,399.0,4,0,Hybrid,FlyPro,274.82,GPS
+DRN-030,2023-04-24,South America,214,2,5,251.95,346.0,4,0,Quadcopter,SkyMall,161.05,None
+DRN-001,2024-06-01,South America,461,2,7,352.24,351.9,4,0,Quadcopter,DroneHub,74.51,Camera
+DRN-049,2021-05-02,Europe,385,2,5,474.66,238.0,0,1,Hexacopter,AeroWorld,278.44,Camera
+DRN-036,2022-08-30,Europe,287,2,9,438.75,363.7,4,0,Hexacopter,SkyMall,89.19,None
+DRN-027,2021-03-25,Europe,307,1,1,95.34,36.5,3,0,Hybrid,DroneHub,22.55,Camera
+DRN-036,2021-06-13,South America,323,2,1,402.17,54.6,0,1,Fixed-Wing,FlyPro,235.27,Motor
+DRN-016,2022-10-13,North America,421,5,2,367.64,53.7,2,1,Hybrid,SkyMall,164.31,None
+DRN-047,2021-04-07,South America,128,4,9,112.39,97.8,4,1,Fixed-Wing,AeroWorld,222.86,GPS
+DRN-024,2021-09-18,North America,24,4,4,332.5,435.6,1,0,Hybrid,DroneHub,29.0,Motor
+DRN-018,2022-07-04,Europe,274,5,1,155.68,414.8,1,1,Hybrid,SkyMall,174.79,GPS
+DRN-045,2020-10-16,Asia,149,1,6,295.58,481.1,2,0,Quadcopter,AeroTech,287.49,Software
+DRN-016,2023-05-09,Africa,161,2,4,61.43,431.8,4,1,Hybrid,AeroTech,288.26,GPS
+DRN-021,2020-07-11,Asia,466,4,8,360.83,97.3,5,0,Quadcopter,FlyPro,50.84,None
+DRN-024,2024-06-18,South America,437,2,0,430.61,450.2,4,1,Fixed-Wing,AeroTech,25.4,Software
+DRN-030,2024-11-14,Asia,66,3,6,96.54,138.2,5,1,Fixed-Wing,FlyPro,208.47,None
+DRN-041,2020-04-07,Asia,3,3,0,291.52,374.2,1,1,Fixed-Wing,AeroWorld,88.19,None
+DRN-034,2022-05-17,Europe,327,2,0,123.76,299.0,2,1,Hexacopter,AeroTech,225.12,Battery
+DRN-024,2023-11-20,Africa,94,2,10,204.54,191.7,5,0,Fixed-Wing,AeroWorld,120.23,Battery
+DRN-021,2024-12-07,Europe,452,3,10,359.4,176.3,5,1,Quadcopter,AeroTech,189.35,Motor
+DRN-037,2023-11-30,Europe,11,3,7,76.54,11.9,0,0,Quadcopter,AeroTech,203.08,Software
+DRN-028,2023-05-25,Asia,443,2,9,346.89,52.4,2,1,Hybrid,SkyMall,178.89,Motor
+DRN-008,2024-05-09,Africa,450,3,2,283.23,108.0,2,0,Quadcopter,AeroWorld,162.54,Motor
+DRN-010,2020-08-01,Africa,193,5,0,155.12,61.7,1,1,Fixed-Wing,AeroTech,25.99,Camera
+DRN-007,2023-08-19,North America,185,2,0,299.37,64.9,1,1,Quadcopter,DroneHub,115.13,Camera
+DRN-007,2022-04-03,Africa,314,3,6,180.72,473.3,2,0,Hexacopter,FlyPro,121.25,Motor
+DRN-013,2021-09-15,Asia,54,3,6,422.41,364.2,0,1,Hexacopter,FlyPro,279.67,Software
+DRN-019,2022-09-10,South America,181,4,0,196.24,77.3,1,1,Quadcopter,AeroWorld,220.37,Battery
+DRN-025,2021-04-20,Africa,83,1,3,353.98,55.1,5,0,Hybrid,SkyMall,277.23,Motor
+DRN-002,2021-02-02,Africa,89,4,7,266.78,344.4,2,1,Fixed-Wing,AeroWorld,264.68,Battery
+DRN-007,2023-03-10,North America,236,4,9,345.38,407.1,2,0,Quadcopter,FlyPro,199.81,Camera
+DRN-027,2023-06-05,Africa,280,1,0,275.49,19.3,1,0,Fixed-Wing,DroneHub,104.26,Motor
+DRN-037,2024-01-27,Africa,408,2,3,497.21,66.5,0,1,Quadcopter,FlyPro,92.78,None
+DRN-047,2020-08-18,Asia,385,2,4,458.49,104.4,3,0,Fixed-Wing,SkyMall,137.1,GPS
+DRN-034,2020-06-21,South America,500,1,0,446.6,297.7,0,1,Fixed-Wing,SkyMall,246.52,Battery
+DRN-016,2024-08-07,North America,12,4,8,465.72,20.8,5,1,Fixed-Wing,SkyMall,182.29,Battery
+DRN-001,2020-06-06,North America,436,4,6,485.76,280.7,2,1,Quadcopter,DroneHub,89.82,Camera
+DRN-046,2024-12-04,Asia,132,1,4,158.66,225.7,4,1,Fixed-Wing,AeroWorld,172.35,Motor
+DRN-001,2021-02-12,Europe,55,4,7,331.01,359.2,2,1,Quadcopter,SkyMall,243.75,GPS
+DRN-031,2021-07-31,Europe,166,4,9,88.38,24.7,2,1,Quadcopter,AeroWorld,72.02,Camera
+DRN-005,2021-07-23,Europe,294,5,5,294.97,183.4,4,0,Hexacopter,FlyPro,65.04,GPS
+DRN-037,2023-06-19,North America,103,1,0,159.06,180.4,2,0,Hybrid,SkyMall,286.29,Motor
+DRN-021,2022-08-19,North America,377,2,9,337.7,355.3,2,0,Quadcopter,DroneHub,139.76,None
+DRN-001,2022-07-10,Asia,472,2,2,203.37,98.0,3,0,Quadcopter,FlyPro,192.45,GPS
+DRN-021,2020-06-13,Africa,163,5,4,362.04,129.5,4,1,Quadcopter,AeroTech,114.76,Motor
+DRN-004,2023-10-26,Europe,314,2,9,476.68,446.1,5,0,Hexacopter,AeroTech,210.91,Motor
+DRN-001,2024-06-21,Asia,26,1,1,204.64,347.3,4,1,Quadcopter,AeroWorld,133.83,Battery
+DRN-015,2021-03-31,South America,467,4,10,88.79,425.3,2,1,Hexacopter,AeroTech,264.87,Battery
+DRN-041,2024-06-17,Asia,400,4,10,275.92,329.4,4,0,Hybrid,DroneHub,122.99,Software
+DRN-011,2023-08-26,Africa,358,5,6,435.34,117.7,3,1,Hybrid,SkyMall,138.46,Motor
+DRN-021,2024-01-26,North America,393,5,1,113.89,269.6,5,0,Fixed-Wing,AeroWorld,103.29,Motor
+DRN-037,2024-10-28,Africa,494,3,2,358.57,353.1,0,0,Hybrid,AeroWorld,58.65,Battery
+DRN-024,2022-10-23,South America,76,1,9,477.48,307.4,1,0,Quadcopter,FlyPro,160.39,Motor
+DRN-031,2021-08-08,Europe,243,3,7,495.11,242.0,1,1,Hybrid,AeroWorld,113.72,None
+DRN-010,2021-11-12,South America,223,1,2,418.69,105.3,5,0,Hexacopter,DroneHub,299.32,Battery
+DRN-020,2024-10-11,South America,368,1,3,191.78,483.3,3,1,Hexacopter,AeroTech,191.22,Camera
+DRN-019,2021-08-27,Asia,444,2,6,263.72,341.6,4,1,Fixed-Wing,AeroWorld,294.22,Battery
+DRN-046,2021-11-15,South America,428,3,1,369.28,483.7,3,1,Quadcopter,DroneHub,174.72,Camera
+DRN-027,2024-09-28,South America,274,1,4,50.93,337.5,1,0,Quadcopter,DroneHub,292.85,Camera
+DRN-034,2021-05-14,North America,82,2,7,471.35,193.0,5,0,Hexacopter,FlyPro,94.65,Battery
+DRN-033,2024-06-28,Europe,497,4,0,426.82,34.1,4,1,Quadcopter,AeroWorld,151.56,Software
+DRN-031,2021-12-07,Europe,139,5,0,247.07,220.1,1,1,Hybrid,SkyMall,190.37,Software
+DRN-022,2020-03-16,North America,395,5,6,185.7,457.3,3,1,Quadcopter,SkyMall,144.09,Motor
+DRN-011,2022-12-10,Asia,258,4,10,387.75,471.4,4,1,Fixed-Wing,FlyPro,154.2,Camera
+DRN-012,2022-01-13,Asia,434,4,6,351.44,170.1,2,0,Hybrid,AeroTech,267.69,Motor
+DRN-006,2020-09-07,Africa,467,4,7,277.56,260.3,0,0,Fixed-Wing,SkyMall,133.1,Battery
+DRN-029,2023-02-28,Africa,19,4,9,234.4,261.7,1,0,Hexacopter,SkyMall,79.65,Software
+DRN-012,2020-12-28,Europe,317,1,3,177.5,447.6,1,0,Fixed-Wing,AeroWorld,246.77,Battery
+DRN-040,2021-02-02,Africa,389,4,10,69.02,43.9,4,1,Hexacopter,FlyPro,79.53,GPS
+DRN-026,2024-06-23,Africa,346,2,3,60.31,186.9,0,1,Quadcopter,AeroWorld,58.34,None
+DRN-023,2023-04-20,Asia,425,5,10,195.1,15.9,4,0,Quadcopter,AeroWorld,192.65,GPS
+DRN-016,2022-06-18,Europe,143,4,3,489.52,299.2,4,1,Hybrid,FlyPro,266.58,GPS
+DRN-010,2023-10-08,North America,89,4,9,234.19,90.5,5,1,Hybrid,AeroWorld,101.91,Motor
+DRN-005,2021-04-20,Africa,318,4,0,275.84,222.0,2,1,Fixed-Wing,AeroWorld,144.15,Camera
+DRN-008,2024-09-19,North America,224,5,0,114.84,295.6,3,1,Hexacopter,FlyPro,138.45,None
+DRN-013,2020-04-16,Europe,102,3,3,446.86,183.8,5,0,Fixed-Wing,FlyPro,245.29,Software
+DRN-029,2024-10-16,North America,422,4,2,93.74,472.1,0,1,Fixed-Wing,DroneHub,99.25,Software
+DRN-013,2024-02-22,North America,248,4,8,411.9,332.0,0,0,Fixed-Wing,AeroWorld,179.49,Software
+DRN-019,2024-10-24,Asia,12,5,5,491.1,181.6,3,1,Fixed-Wing,SkyMall,51.62,None
+DRN-004,2021-01-30,South America,356,4,5,234.78,114.9,1,0,Hexacopter,AeroTech,68.78,Camera
+DRN-003,2022-10-05,South America,370,2,3,188.98,283.7,4,0,Quadcopter,DroneHub,293.23,GPS
+DRN-002,2020-01-07,Europe,168,1,4,343.41,419.2,5,0,Hexacopter,AeroWorld,38.21,None
+DRN-046,2022-05-03,North America,86,1,9,488.75,427.6,5,1,Hybrid,AeroTech,171.59,GPS
+DRN-034,2023-01-30,South America,107,1,10,311.42,301.6,5,0,Fixed-Wing,FlyPro,62.76,Camera
+DRN-046,2021-02-18,Africa,56,4,0,456.34,60.5,2,0,Quadcopter,AeroWorld,150.53,None
+DRN-021,2021-01-07,Europe,65,3,4,144.27,66.3,3,0,Fixed-Wing,SkyMall,21.41,None
+DRN-013,2022-08-01,North America,247,3,5,219.69,164.5,5,0,Hexacopter,SkyMall,169.89,Motor
+DRN-033,2023-02-03,Africa,356,1,6,99.45,315.9,4,1,Quadcopter,AeroWorld,70.6,Battery
+DRN-033,2020-01-22,Europe,39,5,0,444.62,188.4,1,1,Quadcopter,FlyPro,40.03,Camera
+DRN-043,2024-05-08,South America,49,5,7,302.2,343.8,0,1,Hybrid,DroneHub,30.09,Motor
+DRN-016,2021-12-29,Europe,223,2,5,267.5,481.9,2,1,Hexacopter,FlyPro,275.1,None
+DRN-010,2024-10-13,Asia,106,5,2,267.94,349.0,1,1,Hybrid,AeroTech,266.84,Motor
+DRN-039,2024-05-09,Europe,348,3,9,438.35,167.6,5,1,Fixed-Wing,SkyMall,184.36,Software
+DRN-045,2020-09-14,South America,458,4,4,463.86,36.4,2,0,Hybrid,DroneHub,227.13,Camera
+DRN-039,2024-02-28,Europe,46,5,3,322.68,459.3,2,1,Quadcopter,AeroTech,29.35,Camera
+DRN-045,2024-06-06,South America,326,4,3,458.56,73.1,4,0,Quadcopter,FlyPro,112.97,None
+DRN-015,2020-03-16,Europe,88,3,6,194.64,92.0,2,1,Hexacopter,FlyPro,267.16,Camera
+DRN-043,2022-12-14,Asia,235,2,7,306.08,19.7,4,0,Hybrid,FlyPro,111.01,Software
+DRN-041,2023-08-07,Asia,315,1,3,238.11,302.5,3,1,Fixed-Wing,AeroTech,93.34,Camera
+DRN-044,2023-01-01,Europe,406,2,7,166.86,115.1,3,0,Fixed-Wing,DroneHub,35.63,GPS
+DRN-048,2024-08-09,Europe,410,4,10,252.49,255.1,2,0,Hexacopter,FlyPro,183.81,GPS
+DRN-012,2020-01-30,Asia,370,5,1,373.85,60.0,1,1,Fixed-Wing,SkyMall,299.02,Battery
+DRN-017,2020-05-30,Europe,95,2,9,410.25,136.4,1,0,Hexacopter,FlyPro,127.23,GPS
+DRN-047,2024-03-02,Europe,230,1,8,403.66,121.3,3,1,Fixed-Wing,AeroTech,292.31,GPS
+DRN-012,2022-02-13,South America,341,3,10,392.45,31.0,2,0,Quadcopter,AeroTech,271.76,Battery
+DRN-049,2022-02-26,Europe,26,1,5,199.45,349.5,0,0,Quadcopter,SkyMall,58.6,Battery
+DRN-038,2021-07-11,Europe,57,1,10,452.52,450.0,5,1,Hybrid,SkyMall,32.04,Motor
+DRN-017,2023-04-09,Europe,102,3,2,280.17,121.7,0,0,Hexacopter,FlyPro,240.58,Battery
+DRN-028,2021-10-16,North America,223,3,5,188.25,238.3,2,1,Quadcopter,AeroTech,240.63,Camera
+DRN-049,2022-07-19,Europe,61,5,7,198.5,256.7,4,0,Hexacopter,SkyMall,102.78,Motor
+DRN-047,2024-02-01,Europe,139,1,8,364.39,427.2,0,0,Hexacopter,SkyMall,189.21,None
+DRN-043,2022-02-14,Europe,122,3,0,56.94,108.0,2,0,Hybrid,SkyMall,90.76,Software
+DRN-016,2024-02-01,North America,266,2,3,339.8,155.1,3,1,Hexacopter,FlyPro,84.94,Camera
+DRN-045,2021-11-12,South America,377,1,3,89.44,150.2,0,0,Hybrid,FlyPro,104.24,None
+DRN-030,2022-12-31,South America,318,4,1,320.7,376.4,1,0,Fixed-Wing,AeroWorld,112.05,Camera
+DRN-039,2024-07-14,South America,380,4,10,474.16,132.2,2,1,Quadcopter,FlyPro,280.39,Camera
+DRN-020,2020-12-01,Asia,488,2,3,390.81,490.5,0,0,Hybrid,AeroWorld,260.07,Camera
+DRN-022,2021-08-10,Africa,101,5,7,473.38,295.3,4,0,Hexacopter,FlyPro,104.24,Software
+DRN-026,2023-08-26,Africa,370,1,1,202.59,107.4,4,0,Fixed-Wing,AeroTech,248.11,None
+DRN-025,2021-02-23,Asia,222,5,2,109.33,100.8,0,0,Hybrid,SkyMall,34.31,Motor
+DRN-022,2020-10-31,Africa,421,4,10,478.95,162.3,4,1,Hexacopter,AeroWorld,135.33,Motor
+DRN-027,2024-08-28,North America,186,3,10,90.62,364.1,4,1,Fixed-Wing,FlyPro,25.47,GPS
+DRN-027,2024-02-24,Europe,262,4,0,208.26,354.6,5,0,Quadcopter,SkyMall,195.6,Software
+DRN-011,2022-10-03,Europe,301,1,5,457.64,368.8,4,1,Hybrid,AeroWorld,187.43,None
+DRN-041,2022-06-03,Europe,169,4,4,144.42,490.4,0,1,Hexacopter,DroneHub,57.3,Software
+DRN-006,2024-01-04,South America,344,5,2,255.98,381.2,1,0,Hexacopter,FlyPro,83.28,Software
+DRN-025,2023-05-03,North America,431,4,4,94.3,432.7,3,0,Hybrid,DroneHub,225.11,None
+DRN-027,2021-06-25,North America,391,1,5,484.24,279.8,1,1,Hybrid,AeroTech,161.48,Battery
+DRN-013,2024-09-23,Africa,379,1,9,188.13,295.7,4,1,Hexacopter,FlyPro,105.59,Software
+DRN-030,2020-11-10,Africa,236,4,6,351.85,436.3,3,1,Fixed-Wing,AeroTech,182.52,Battery
+DRN-034,2022-01-12,Europe,444,1,5,495.29,126.3,0,0,Quadcopter,SkyMall,265.75,None
+DRN-008,2023-12-09,Asia,379,5,2,235.2,83.1,0,0,Hybrid,SkyMall,149.72,Software
+DRN-013,2022-01-04,Europe,392,3,3,332.37,272.3,5,1,Hexacopter,AeroTech,44.32,None
+DRN-015,2021-09-04,Africa,251,3,4,103.3,108.1,5,1,Hybrid,DroneHub,228.42,GPS
+DRN-019,2024-11-26,Africa,447,4,1,201.32,283.2,2,1,Fixed-Wing,DroneHub,33.69,Battery
+DRN-036,2024-03-17,Africa,267,5,1,58.19,247.0,4,1,Fixed-Wing,SkyMall,154.6,Motor
+DRN-042,2024-02-01,Africa,311,5,2,190.08,415.1,0,1,Quadcopter,AeroTech,266.4,Software
+DRN-027,2023-03-24,Africa,193,2,5,124.75,37.5,3,1,Hexacopter,SkyMall,43.32,GPS
+DRN-013,2020-10-15,North America,48,2,5,481.02,263.5,2,1,Quadcopter,DroneHub,257.8,Software
+DRN-026,2020-02-07,South America,383,3,1,332.2,263.9,5,0,Hybrid,DroneHub,53.76,Battery
+DRN-015,2021-01-04,North America,471,1,2,397.76,363.9,4,0,Fixed-Wing,DroneHub,286.13,Battery
+DRN-012,2024-10-31,Asia,172,3,10,395.99,392.1,4,1,Hybrid,AeroWorld,228.15,Software
+DRN-039,2023-08-30,North America,98,5,3,326.08,252.7,3,1,Quadcopter,AeroWorld,117.34,GPS
+DRN-031,2023-02-01,North America,39,2,0,280.04,414.4,1,0,Fixed-Wing,AeroWorld,176.52,Battery
+DRN-038,2021-01-01,South America,386,5,1,95.48,476.3,2,0,Hybrid,DroneHub,24.74,Camera
+DRN-024,2021-05-30,Africa,98,3,0,186.7,107.0,3,0,Quadcopter,DroneHub,146.55,Motor
+DRN-018,2022-05-22,Africa,47,2,3,163.17,426.3,2,0,Hybrid,DroneHub,159.05,Software
+DRN-009,2024-04-11,Africa,143,4,8,328.74,55.8,2,0,Quadcopter,DroneHub,134.43,GPS
+DRN-024,2022-10-26,South America,249,2,3,416.13,178.8,1,0,Hexacopter,SkyMall,230.7,Motor
+DRN-004,2022-05-13,Asia,343,1,7,363.34,264.9,0,1,Quadcopter,FlyPro,275.19,None
+DRN-039,2023-12-04,Africa,480,4,6,335.06,263.2,1,1,Hybrid,DroneHub,151.87,GPS
+DRN-034,2023-10-05,Africa,331,5,1,365.94,298.6,2,0,Hybrid,FlyPro,102.98,Software
+DRN-034,2022-08-19,South America,115,1,2,261.88,394.1,2,0,Hybrid,AeroWorld,76.14,GPS
+DRN-049,2024-10-24,South America,274,4,6,361.91,178.4,2,1,Fixed-Wing,AeroWorld,23.59,Battery
+DRN-017,2021-07-31,Asia,165,3,4,266.59,408.5,2,1,Hexacopter,AeroWorld,54.32,GPS
+DRN-017,2021-06-25,South America,293,3,0,373.03,251.0,2,0,Hexacopter,AeroWorld,40.08,Software
+DRN-035,2020-04-15,Europe,180,5,7,295.43,56.3,3,1,Hybrid,AeroTech,135.62,Battery
+DRN-013,2023-08-29,Europe,272,4,3,361.12,327.6,2,1,Hybrid,AeroWorld,59.2,Camera
+DRN-014,2022-09-08,Africa,430,3,9,171.46,383.8,5,1,Hybrid,AeroWorld,245.43,GPS
+DRN-029,2023-10-18,Asia,390,5,3,444.27,429.1,4,0,Hexacopter,DroneHub,231.45,GPS
+DRN-049,2020-07-28,South America,6,2,7,493.89,234.6,0,1,Hybrid,DroneHub,77.06,None
+DRN-035,2020-01-31,Asia,400,1,5,450.26,22.8,2,1,Hybrid,AeroTech,176.44,Software
+DRN-032,2020-05-01,North America,369,2,3,465.85,446.6,4,0,Fixed-Wing,SkyMall,277.07,Motor
+DRN-004,2023-01-13,Africa,372,1,9,350.52,211.0,1,1,Quadcopter,AeroTech,212.13,Camera
+DRN-043,2024-05-05,South America,255,5,10,60.78,141.8,0,0,Quadcopter,DroneHub,283.54,GPS
+DRN-047,2021-12-14,South America,261,1,10,170.03,87.9,2,1,Hybrid,SkyMall,141.88,Battery
+DRN-048,2023-06-26,South America,436,4,3,319.48,443.1,0,0,Quadcopter,SkyMall,101.76,Software
+DRN-036,2020-03-17,South America,409,1,0,223.87,337.6,0,1,Hexacopter,AeroTech,160.3,GPS
+DRN-045,2022-05-23,Africa,34,4,8,458.19,477.0,3,1,Hexacopter,SkyMall,28.98,Battery
+DRN-003,2024-03-18,Europe,39,5,7,101.75,416.3,5,1,Fixed-Wing,AeroTech,242.65,Battery
+DRN-030,2022-01-16,Europe,422,2,10,93.92,208.1,0,0,Fixed-Wing,DroneHub,65.61,None
+DRN-024,2022-10-13,Asia,409,2,2,221.23,288.0,2,1,Hybrid,AeroTech,193.51,Camera
+DRN-035,2021-09-19,Europe,296,3,4,444.24,92.8,2,1,Hybrid,FlyPro,174.88,GPS
+DRN-005,2023-01-25,Africa,108,4,0,356.63,159.3,2,0,Quadcopter,DroneHub,73.52,None
+DRN-004,2024-02-16,Asia,192,2,4,184.97,32.3,5,1,Hexacopter,AeroWorld,89.11,Camera
+DRN-019,2024-10-02,Asia,140,5,6,469.13,368.6,4,0,Hexacopter,SkyMall,290.2,GPS
+DRN-042,2021-07-23,South America,426,2,10,349.91,135.9,5,1,Hexacopter,AeroWorld,217.25,Camera
+DRN-049,2021-08-09,South America,252,4,3,112.25,357.2,1,0,Fixed-Wing,DroneHub,221.03,Battery
+DRN-036,2020-10-24,Europe,134,2,0,185.67,189.0,1,1,Hybrid,DroneHub,283.57,Motor
+DRN-017,2023-01-13,Asia,31,3,5,424.31,295.5,2,1,Fixed-Wing,DroneHub,165.68,Camera
+DRN-033,2023-04-11,Asia,60,4,2,65.64,50.1,3,1,Hexacopter,SkyMall,212.4,Battery
+DRN-043,2024-09-24,South America,474,4,5,253.71,242.3,3,0,Hexacopter,SkyMall,100.18,Camera
+DRN-030,2022-02-27,Asia,441,4,2,332.02,191.2,2,0,Fixed-Wing,DroneHub,150.44,Motor
+DRN-018,2021-10-23,Asia,154,2,8,495.56,186.1,5,0,Hybrid,AeroTech,277.11,GPS
+DRN-027,2022-07-05,North America,281,3,3,191.68,396.2,3,0,Hexacopter,SkyMall,67.42,Camera
+DRN-016,2022-09-12,Europe,395,5,1,385.28,96.5,1,0,Hexacopter,AeroWorld,220.21,GPS
+DRN-003,2021-02-01,South America,301,4,8,196.62,431.1,0,1,Hexacopter,SkyMall,61.46,Camera
+DRN-009,2022-07-31,Africa,297,1,7,63.24,409.8,1,1,Hybrid,DroneHub,152.57,Software
+DRN-035,2022-10-15,Europe,135,3,10,454.58,165.6,2,0,Hexacopter,DroneHub,21.41,Motor
+DRN-027,2021-12-23,North America,207,3,4,79.67,430.3,1,1,Fixed-Wing,FlyPro,274.63,Software
+DRN-022,2024-09-21,South America,18,2,5,442.65,299.4,3,1,Quadcopter,FlyPro,206.16,Camera
+DRN-017,2023-06-06,Europe,154,2,8,279.26,239.2,5,1,Hexacopter,FlyPro,234.34,Camera
+DRN-030,2020-12-28,North America,437,3,2,119.49,264.6,3,1,Quadcopter,AeroTech,47.42,Camera
+DRN-048,2023-10-09,Europe,63,5,8,324.7,141.1,4,1,Fixed-Wing,DroneHub,191.25,None
+DRN-025,2024-11-18,Africa,8,1,6,441.73,259.1,3,1,Hybrid,DroneHub,49.63,Camera
+DRN-047,2021-10-29,South America,237,2,2,84.31,394.0,2,0,Hybrid,FlyPro,204.61,Battery
+DRN-021,2020-02-26,Europe,407,5,7,474.71,116.5,2,1,Hybrid,SkyMall,108.96,Camera
+DRN-046,2022-09-14,Africa,425,1,1,325.64,346.8,0,0,Hexacopter,DroneHub,226.38,Camera
+DRN-047,2021-01-16,Africa,481,2,10,388.19,427.9,0,1,Fixed-Wing,AeroTech,56.07,Motor
+DRN-007,2020-12-03,South America,222,4,8,305.31,222.8,4,0,Hexacopter,FlyPro,229.13,Software
+DRN-009,2024-04-03,North America,16,5,5,200.73,346.5,1,1,Hybrid,SkyMall,173.28,Software
+DRN-041,2024-08-09,South America,196,3,6,448.24,99.8,4,1,Fixed-Wing,DroneHub,31.96,Camera
+DRN-048,2021-08-20,North America,61,5,7,70.01,12.9,3,0,Quadcopter,SkyMall,117.61,Battery
+DRN-027,2024-05-27,North America,450,5,0,363.74,55.8,1,1,Quadcopter,FlyPro,110.76,Motor
+DRN-030,2023-03-29,Africa,198,5,10,96.7,401.2,1,1,Hybrid,DroneHub,43.94,Battery
+DRN-003,2020-07-14,Asia,228,3,4,56.62,189.5,2,1,Hybrid,AeroWorld,215.53,Motor
+DRN-045,2020-01-05,North America,207,2,1,197.36,204.6,2,0,Fixed-Wing,AeroWorld,218.57,GPS
+DRN-026,2023-10-24,Europe,333,2,8,356.47,53.3,0,0,Hybrid,FlyPro,284.35,None
+DRN-037,2024-04-16,Africa,487,5,10,280.94,442.6,0,1,Quadcopter,DroneHub,268.56,Camera
+DRN-036,2023-09-24,Europe,76,3,8,112.1,297.7,4,0,Hybrid,AeroWorld,43.06,GPS
+DRN-001,2022-02-05,North America,236,3,4,103.78,466.1,0,1,Hybrid,SkyMall,217.01,Battery
+DRN-019,2022-09-10,Africa,246,5,0,392.37,166.6,5,1,Quadcopter,FlyPro,282.88,Software
+DRN-030,2021-08-03,Europe,13,2,10,476.02,50.1,2,1,Hexacopter,AeroWorld,244.27,Software
+DRN-019,2023-01-02,South America,448,2,4,465.24,99.1,3,1,Fixed-Wing,DroneHub,259.07,GPS
+DRN-004,2023-01-18,Africa,267,4,0,463.54,260.3,1,0,Fixed-Wing,AeroTech,41.51,Software
+DRN-017,2023-09-04,Asia,127,2,1,428.4,227.0,0,0,Quadcopter,AeroWorld,266.25,GPS
+DRN-021,2023-03-24,Europe,363,2,8,193.76,309.7,4,0,Hybrid,FlyPro,129.51,GPS
+DRN-050,2023-02-11,Europe,213,2,9,110.76,418.7,1,0,Fixed-Wing,DroneHub,120.75,GPS
+DRN-015,2024-08-21,Africa,285,3,2,243.72,360.7,5,0,Hexacopter,AeroWorld,124.11,GPS
+DRN-022,2020-09-04,North America,328,4,4,276.87,85.9,1,1,Fixed-Wing,DroneHub,235.94,Camera
+DRN-029,2021-06-09,South America,242,5,3,305.48,113.1,3,1,Quadcopter,FlyPro,48.44,GPS
+DRN-009,2021-10-20,North America,260,1,4,183.43,242.1,4,1,Fixed-Wing,SkyMall,53.95,None
+DRN-029,2024-03-26,North America,153,1,5,71.95,307.7,0,0,Hexacopter,AeroTech,242.9,Camera
+DRN-032,2023-06-24,Asia,113,2,4,258.56,405.0,5,1,Hexacopter,AeroTech,108.24,Software
+DRN-041,2020-11-07,North America,209,4,3,196.03,243.0,1,1,Hexacopter,AeroWorld,75.91,Battery
+DRN-022,2023-10-12,Asia,42,3,3,329.85,130.4,0,0,Fixed-Wing,DroneHub,218.44,Motor
+DRN-020,2021-04-23,Europe,264,2,10,251.02,350.4,4,1,Hexacopter,DroneHub,261.4,Camera
+DRN-027,2023-07-24,Asia,147,3,3,429.8,244.9,0,0,Hexacopter,DroneHub,131.79,Camera
+DRN-018,2020-07-13,Europe,103,3,4,490.39,143.3,5,0,Fixed-Wing,AeroWorld,49.91,Motor
+DRN-017,2023-07-31,Asia,488,1,3,182.45,496.0,1,1,Hexacopter,FlyPro,92.37,None
+DRN-024,2021-01-10,South America,444,2,2,138.34,202.4,4,1,Hexacopter,AeroWorld,23.77,None
+DRN-037,2023-04-13,Africa,485,5,8,253.36,377.5,0,1,Hybrid,SkyMall,169.87,None
+DRN-012,2022-01-25,South America,401,5,6,499.82,174.7,5,1,Quadcopter,SkyMall,279.16,None
+DRN-032,2023-02-02,Africa,361,5,4,101.12,224.7,4,0,Hexacopter,AeroTech,126.34,None
+DRN-028,2023-03-23,Europe,235,3,6,239.54,101.0,4,0,Fixed-Wing,AeroWorld,75.47,Motor
+DRN-043,2020-10-23,North America,171,2,9,375.39,274.8,4,1,Hexacopter,AeroTech,244.65,GPS
+DRN-026,2020-03-17,Europe,75,2,2,288.4,81.3,1,0,Hybrid,FlyPro,185.18,Motor
+DRN-024,2023-12-06,South America,3,4,6,469.22,162.0,1,1,Hexacopter,FlyPro,222.99,GPS
+DRN-035,2022-09-09,North America,140,1,9,468.69,81.7,1,1,Fixed-Wing,DroneHub,164.13,None
+DRN-013,2023-07-30,Africa,270,1,5,149.13,44.5,3,0,Hexacopter,DroneHub,70.48,Motor
+DRN-002,2021-11-18,Europe,442,1,5,87.3,336.8,3,0,Hybrid,DroneHub,170.18,Motor
+DRN-033,2022-05-29,North America,490,4,6,242.46,429.7,5,1,Quadcopter,DroneHub,24.19,Software
+DRN-045,2022-04-19,North America,223,2,5,428.13,170.9,4,0,Hexacopter,FlyPro,241.27,Motor
+DRN-035,2024-11-22,North America,22,3,0,308.51,349.1,4,1,Quadcopter,AeroTech,135.19,GPS
+DRN-044,2023-02-03,North America,311,5,3,153.13,320.1,2,0,Fixed-Wing,AeroWorld,120.47,GPS
+DRN-031,2023-10-03,North America,250,5,4,285.1,99.3,1,0,Fixed-Wing,SkyMall,48.76,Motor
+DRN-043,2020-07-09,Africa,377,2,6,457.28,380.9,5,0,Hexacopter,FlyPro,279.35,Software
+DRN-022,2020-10-11,South America,195,2,10,299.34,39.7,0,0,Hexacopter,SkyMall,219.32,Motor
+DRN-005,2023-06-19,South America,354,3,10,98.81,414.6,1,1,Hexacopter,AeroWorld,97.43,Motor
+DRN-032,2024-08-14,Europe,219,4,3,472.2,27.9,5,0,Fixed-Wing,SkyMall,207.45,Software
+DRN-044,2020-12-03,North America,288,1,8,402.63,194.5,3,0,Hybrid,AeroTech,161.55,Battery
+DRN-032,2022-02-15,Asia,36,5,7,178.46,291.5,3,1,Fixed-Wing,SkyMall,222.38,Motor
+DRN-015,2023-07-08,Europe,285,5,1,368.2,319.4,4,0,Fixed-Wing,SkyMall,156.63,None
+DRN-030,2020-09-07,Asia,24,3,1,253.07,239.5,3,1,Hybrid,FlyPro,33.24,Motor
+DRN-049,2024-04-30,Europe,221,1,4,65.36,109.6,5,1,Hexacopter,FlyPro,186.49,Motor
+DRN-004,2020-08-01,Europe,468,3,4,362.01,125.4,0,0,Hexacopter,SkyMall,112.98,None
+DRN-009,2020-01-05,Africa,239,5,3,237.49,91.8,0,0,Hexacopter,FlyPro,82.28,None
+DRN-010,2020-11-03,Africa,116,3,4,189.35,188.0,1,0,Hybrid,DroneHub,215.93,Camera
+DRN-023,2020-04-16,Africa,479,5,6,336.45,170.7,1,0,Quadcopter,SkyMall,171.72,Motor
+DRN-043,2022-05-07,North America,467,5,7,451.28,327.9,3,0,Fixed-Wing,FlyPro,72.1,Battery
+DRN-033,2024-11-03,Africa,223,3,1,159.17,94.0,1,1,Quadcopter,DroneHub,183.54,None
+DRN-033,2023-10-26,Europe,40,4,9,448.34,276.6,3,1,Quadcopter,AeroTech,128.72,GPS
+DRN-002,2024-01-31,Europe,302,3,9,221.41,319.8,3,0,Hybrid,FlyPro,36.12,Camera
+DRN-025,2020-08-21,North America,479,4,3,110.56,353.2,3,1,Hexacopter,AeroTech,97.69,None
+DRN-039,2022-08-29,Asia,307,1,4,242.42,279.7,0,1,Hexacopter,FlyPro,97.47,None
+DRN-037,2022-06-18,South America,485,4,7,379.37,196.9,0,0,Quadcopter,AeroTech,196.37,None
+DRN-006,2020-08-07,Africa,244,3,1,421.64,298.9,3,1,Quadcopter,FlyPro,140.2,Battery
+DRN-046,2020-01-12,Asia,28,5,1,149.51,51.9,5,0,Quadcopter,FlyPro,136.41,Software
+DRN-025,2020-11-28,Asia,473,3,4,220.52,402.3,1,1,Fixed-Wing,AeroWorld,107.31,Battery
+DRN-002,2021-06-20,Africa,301,2,8,120.19,198.8,4,1,Hybrid,AeroTech,178.06,Camera
+DRN-006,2022-10-02,South America,318,4,5,158.97,94.2,4,0,Hybrid,AeroWorld,213.74,Software
+DRN-044,2021-01-11,Europe,300,4,2,308.77,188.8,1,1,Quadcopter,DroneHub,236.2,GPS
+DRN-043,2023-08-13,Africa,204,1,6,497.11,42.3,4,1,Hexacopter,FlyPro,194.15,Camera
+DRN-034,2024-02-08,Africa,442,5,10,423.37,148.2,4,1,Hybrid,SkyMall,212.1,GPS
+DRN-020,2022-04-25,Asia,191,3,1,265.05,246.0,2,0,Quadcopter,FlyPro,253.85,Battery
+DRN-016,2022-04-28,Africa,192,3,9,424.82,311.8,4,0,Hybrid,DroneHub,255.75,Software
+DRN-035,2022-08-27,Europe,490,3,5,81.05,107.7,5,0,Hybrid,DroneHub,49.84,Camera
+DRN-028,2024-10-07,Asia,387,4,10,124.8,100.5,4,1,Hexacopter,FlyPro,26.94,Motor
+DRN-045,2022-12-26,North America,85,4,9,60.77,283.2,0,0,Quadcopter,FlyPro,167.63,Battery
+DRN-036,2022-12-10,South America,113,4,5,329.74,381.0,1,0,Fixed-Wing,AeroWorld,52.23,GPS
+DRN-030,2023-07-30,South America,243,3,1,166.52,453.1,4,1,Hexacopter,AeroWorld,53.59,GPS
+DRN-046,2023-03-25,South America,424,5,9,448.05,423.2,2,1,Quadcopter,FlyPro,298.84,None
+DRN-029,2024-06-30,Africa,27,2,5,443.87,61.0,3,0,Fixed-Wing,FlyPro,261.95,Battery
+DRN-006,2022-06-17,Europe,279,3,1,291.91,422.0,3,1,Hybrid,AeroWorld,55.5,Motor
+DRN-044,2020-01-15,Asia,291,2,0,209.34,61.3,5,0,Hybrid,FlyPro,197.5,Battery
+DRN-036,2021-04-25,Europe,11,5,6,181.84,441.1,2,1,Hexacopter,AeroTech,146.94,Motor
+DRN-005,2021-10-29,North America,157,5,5,186.32,284.8,1,0,Quadcopter,SkyMall,67.61,GPS
+DRN-028,2024-03-21,Africa,269,2,9,72.63,176.9,5,0,Hybrid,DroneHub,127.49,Battery
+DRN-032,2024-04-12,Africa,333,2,2,266.55,52.1,4,1,Hexacopter,DroneHub,224.78,Battery
+DRN-044,2022-06-15,Asia,449,5,5,279.56,282.2,4,1,Hexacopter,FlyPro,191.95,Camera
+DRN-028,2024-06-04,North America,355,3,0,140.14,402.0,3,1,Hybrid,AeroTech,252.76,GPS
+DRN-010,2023-09-02,Europe,20,3,2,443.37,210.9,2,1,Hexacopter,AeroTech,235.28,Software
+DRN-049,2024-09-28,Africa,345,5,8,80.26,232.9,2,1,Fixed-Wing,AeroWorld,113.77,Motor
+DRN-021,2023-07-29,Europe,209,3,4,64.19,339.4,1,0,Fixed-Wing,AeroTech,107.9,Software
+DRN-034,2021-06-07,Europe,212,1,6,328.51,460.7,2,1,Fixed-Wing,AeroTech,99.65,Software
+DRN-006,2020-07-31,Europe,344,2,9,236.08,433.4,3,0,Hybrid,FlyPro,23.1,Motor
+DRN-028,2024-03-30,Africa,119,2,7,114.82,393.9,2,0,Hexacopter,AeroWorld,97.43,GPS
+DRN-033,2024-01-20,North America,374,4,2,282.36,319.3,5,1,Fixed-Wing,DroneHub,37.43,GPS
+DRN-020,2024-08-31,Africa,356,2,0,118.61,285.7,3,1,Fixed-Wing,FlyPro,92.48,Battery
+DRN-004,2021-04-16,Asia,80,4,9,496.67,484.7,2,0,Fixed-Wing,SkyMall,35.35,Software
+DRN-049,2021-07-25,Europe,28,1,10,199.5,219.1,4,0,Fixed-Wing,AeroTech,100.73,Motor
+DRN-042,2022-10-09,North America,26,5,5,245.48,340.9,0,0,Fixed-Wing,AeroWorld,42.69,Battery
+DRN-001,2023-02-16,North America,256,3,10,209.5,273.6,5,0,Fixed-Wing,DroneHub,90.62,Software
+DRN-009,2020-09-25,Asia,143,5,5,268.61,105.1,2,0,Hybrid,SkyMall,228.27,Camera
+DRN-048,2023-02-23,Africa,82,2,7,165.38,141.5,3,1,Hybrid,SkyMall,181.35,None
+DRN-011,2021-06-23,Africa,318,4,6,341.29,32.4,4,1,Hybrid,DroneHub,215.65,GPS
+DRN-040,2020-02-24,Asia,418,3,7,120.88,82.1,1,0,Quadcopter,AeroWorld,267.45,Motor
+DRN-038,2021-12-28,Asia,418,3,5,181.24,198.6,1,0,Fixed-Wing,SkyMall,47.53,Software
+DRN-013,2024-09-30,North America,61,4,3,134.05,143.2,5,1,Hybrid,AeroWorld,125.25,Battery
+DRN-033,2024-03-15,Africa,106,2,6,338.78,324.3,1,1,Quadcopter,AeroTech,169.5,Camera
+DRN-042,2020-02-11,Africa,137,4,6,156.6,477.0,5,0,Quadcopter,AeroWorld,223.07,Battery
+DRN-001,2024-11-18,Europe,25,3,2,111.23,34.2,1,0,Hexacopter,SkyMall,193.42,Camera
+DRN-014,2020-08-15,Asia,330,4,2,58.6,166.9,5,1,Hybrid,SkyMall,295.15,Motor
+DRN-009,2022-12-04,North America,16,2,2,478.87,231.4,5,0,Hexacopter,AeroTech,189.77,GPS
+DRN-021,2022-07-20,North America,447,2,8,67.08,297.3,4,1,Quadcopter,DroneHub,33.71,Battery
+DRN-007,2023-09-06,South America,89,3,0,337.91,246.1,5,0,Fixed-Wing,SkyMall,95.26,Camera
+DRN-025,2021-09-16,Europe,367,5,4,455.85,99.6,1,1,Hybrid,SkyMall,34.13,Motor
+DRN-019,2022-11-24,Africa,322,4,10,420.41,464.6,2,1,Fixed-Wing,DroneHub,43.68,Camera
+DRN-036,2020-01-04,South America,83,2,1,216.1,322.5,2,1,Hexacopter,DroneHub,281.82,None
+DRN-006,2020-04-05,Africa,17,2,3,484.74,468.8,1,1,Hexacopter,AeroTech,263.82,None
+DRN-007,2022-08-07,Asia,348,2,5,315.11,273.9,0,1,Hybrid,AeroTech,245.58,GPS
+DRN-033,2021-02-10,Europe,143,1,0,389.97,191.1,0,1,Fixed-Wing,DroneHub,164.67,Motor
+DRN-032,2023-07-19,Europe,277,2,4,369.88,237.5,4,0,Fixed-Wing,DroneHub,55.1,Camera
+DRN-031,2022-02-16,South America,215,5,1,58.71,15.4,1,1,Hybrid,FlyPro,182.43,Motor
+DRN-008,2021-01-11,Asia,140,5,1,324.75,398.6,5,0,Hybrid,FlyPro,61.85,Motor
+DRN-047,2022-11-25,Asia,238,2,7,51.5,500.0,0,0,Fixed-Wing,FlyPro,267.26,Motor
+DRN-047,2023-10-29,North America,310,3,7,284.78,419.0,4,1,Fixed-Wing,AeroTech,173.24,Motor
+DRN-029,2021-08-11,South America,11,4,2,344.25,15.6,3,0,Fixed-Wing,SkyMall,177.82,Software
+DRN-024,2021-01-02,Asia,348,3,10,246.53,175.8,5,1,Quadcopter,SkyMall,232.76,Motor
+DRN-015,2023-12-21,Africa,433,4,10,140.97,166.0,0,1,Hybrid,AeroTech,158.0,Camera
+DRN-031,2020-08-24,Asia,289,1,9,482.25,450.8,0,1,Fixed-Wing,AeroTech,169.55,Software
+DRN-025,2022-09-08,North America,244,5,5,136.12,230.9,4,0,Fixed-Wing,SkyMall,229.32,Software
+DRN-015,2022-04-03,Europe,383,1,3,251.16,64.6,1,0,Quadcopter,DroneHub,287.84,Battery
+DRN-049,2024-10-12,Africa,111,1,3,304.37,106.4,1,1,Fixed-Wing,AeroTech,298.03,Battery
+DRN-004,2022-09-23,South America,40,3,8,417.91,312.4,4,0,Quadcopter,SkyMall,185.3,Motor
+DRN-026,2022-11-15,Asia,120,4,4,201.7,94.7,2,0,Quadcopter,SkyMall,108.5,Camera
+DRN-004,2021-02-27,North America,429,4,8,158.85,308.5,4,1,Hexacopter,AeroTech,214.15,None
+DRN-037,2020-08-30,Africa,326,5,9,91.58,101.9,3,1,Quadcopter,DroneHub,209.53,Motor
+DRN-005,2024-09-11,North America,395,5,1,388.56,35.4,2,0,Quadcopter,DroneHub,117.82,None
+DRN-013,2024-11-24,Europe,486,5,9,132.44,316.6,3,1,Quadcopter,SkyMall,187.12,Battery
+DRN-023,2022-11-15,Europe,36,4,8,103.93,74.9,2,0,Fixed-Wing,SkyMall,233.06,GPS
+DRN-043,2024-06-26,North America,258,3,9,232.68,439.1,2,1,Quadcopter,FlyPro,270.27,GPS
+DRN-004,2024-04-14,Europe,476,5,5,68.04,103.6,4,0,Hybrid,DroneHub,112.17,None
+DRN-048,2021-06-01,North America,149,1,4,445.87,161.7,3,0,Quadcopter,AeroTech,178.86,Motor
+DRN-025,2023-11-10,South America,99,4,1,97.22,43.1,4,1,Quadcopter,DroneHub,49.06,Battery
+DRN-037,2024-03-27,North America,336,1,7,178.56,335.3,5,1,Fixed-Wing,AeroTech,139.93,Camera
+DRN-029,2024-06-21,South America,244,4,5,392.86,11.6,2,0,Hexacopter,FlyPro,28.45,None
+DRN-037,2023-11-01,Africa,123,2,9,96.68,106.3,1,1,Hybrid,DroneHub,166.66,GPS
+DRN-030,2024-01-24,Asia,62,5,5,83.01,96.2,5,0,Hexacopter,FlyPro,132.12,GPS
+DRN-019,2020-09-02,South America,112,5,8,284.23,378.7,4,1,Hexacopter,DroneHub,39.89,Software
+DRN-038,2024-02-20,Asia,154,2,6,137.05,191.2,4,1,Fixed-Wing,DroneHub,104.67,Software
+DRN-030,2020-01-31,Asia,107,2,0,388.5,162.7,0,1,Quadcopter,DroneHub,32.66,Software
+DRN-003,2024-02-27,Europe,313,5,5,200.8,61.7,3,0,Quadcopter,AeroTech,87.4,Battery
+DRN-021,2023-12-16,North America,61,2,1,320.32,455.7,3,1,Quadcopter,DroneHub,198.44,Battery
+DRN-007,2023-12-24,Europe,119,2,2,55.67,416.9,5,0,Hexacopter,AeroTech,22.18,None
+DRN-008,2021-06-26,Asia,229,4,4,285.29,260.0,0,0,Quadcopter,AeroTech,56.41,None
+DRN-006,2020-06-25,South America,253,4,3,124.06,354.5,5,0,Fixed-Wing,AeroTech,80.12,Camera
+DRN-007,2023-05-30,Europe,139,4,6,57.17,473.4,5,1,Hybrid,AeroWorld,138.93,Motor
+DRN-022,2021-06-23,North America,64,1,10,126.33,67.6,3,0,Hexacopter,AeroTech,214.17,Software
+DRN-034,2021-02-13,Europe,356,4,7,486.94,420.9,4,0,Fixed-Wing,SkyMall,293.67,Motor
+DRN-024,2021-03-22,Africa,289,3,3,141.08,43.5,1,0,Hexacopter,FlyPro,258.15,Software
+DRN-046,2022-10-25,South America,429,1,9,213.55,176.3,1,1,Hexacopter,SkyMall,147.25,None
+DRN-029,2023-02-19,Africa,77,4,5,239.15,245.3,1,1,Hexacopter,AeroWorld,167.05,None
+DRN-029,2023-03-01,South America,462,4,0,374.11,42.1,4,1,Hybrid,FlyPro,238.03,None
+DRN-050,2023-03-26,Asia,19,2,5,430.5,173.7,5,0,Fixed-Wing,AeroTech,196.57,None
+DRN-014,2022-10-31,South America,242,5,10,192.66,456.9,5,0,Fixed-Wing,DroneHub,268.46,Software
+DRN-044,2023-06-05,South America,14,1,1,269.99,453.6,0,0,Hexacopter,AeroWorld,185.85,Software
+DRN-021,2023-01-30,Europe,430,1,3,257.74,326.1,4,1,Hybrid,DroneHub,26.67,GPS
+DRN-024,2022-11-14,Europe,164,5,10,133.83,475.9,2,0,Fixed-Wing,SkyMall,54.09,Motor
+DRN-029,2020-09-28,Asia,454,5,8,231.3,126.9,1,1,Hexacopter,SkyMall,98.08,Software
+DRN-049,2020-01-02,Asia,398,3,8,350.62,104.6,5,1,Hexacopter,DroneHub,42.3,GPS
+DRN-008,2023-06-06,Asia,139,4,8,241.33,402.2,0,0,Quadcopter,DroneHub,23.49,GPS
+DRN-010,2021-12-14,South America,455,2,2,147.68,25.4,0,1,Fixed-Wing,AeroTech,82.9,None
+DRN-026,2023-04-09,South America,291,1,5,108.4,199.7,0,1,Fixed-Wing,DroneHub,28.16,Software
+DRN-003,2024-05-12,Europe,209,2,10,381.82,304.0,0,1,Quadcopter,FlyPro,151.41,Battery
+DRN-014,2024-12-02,Asia,379,4,9,434.45,361.9,0,1,Hybrid,AeroTech,188.45,Motor
+DRN-025,2020-11-12,Europe,116,1,10,499.22,27.0,0,1,Hexacopter,SkyMall,205.67,None
+DRN-001,2024-03-05,Europe,434,4,7,159.43,109.3,0,0,Hybrid,SkyMall,240.57,GPS
+DRN-022,2023-08-23,Africa,438,5,9,418.74,49.9,1,1,Hexacopter,FlyPro,235.27,Camera
+DRN-043,2020-10-10,Africa,13,2,5,170.92,64.5,4,1,Hexacopter,SkyMall,294.87,None
+DRN-010,2022-06-23,Europe,394,1,2,140.36,389.2,0,0,Hexacopter,SkyMall,157.08,Software
+DRN-041,2020-01-28,South America,377,5,6,490.53,103.7,3,1,Hexacopter,AeroWorld,170.97,Battery
+DRN-020,2021-09-28,South America,369,3,2,486.84,77.0,2,0,Hybrid,AeroTech,161.12,Software
+DRN-037,2024-02-04,Asia,237,4,9,73.76,207.7,1,1,Hybrid,FlyPro,70.46,Motor
+DRN-027,2024-03-10,Asia,44,4,2,485.52,285.2,4,1,Hybrid,DroneHub,104.45,Software
+DRN-046,2020-02-16,Europe,291,2,0,453.28,350.4,0,0,Fixed-Wing,AeroWorld,23.38,GPS
+DRN-003,2020-09-14,Africa,277,4,8,285.55,466.9,4,1,Hybrid,DroneHub,198.53,Software
+DRN-049,2021-08-26,South America,178,1,2,386.88,18.1,0,0,Quadcopter,FlyPro,22.29,GPS
+DRN-019,2023-11-15,Europe,177,4,8,348.67,316.5,5,0,Hexacopter,SkyMall,270.07,Battery
+DRN-012,2022-12-26,South America,138,4,10,354.67,405.7,2,1,Hexacopter,FlyPro,71.75,None
+DRN-039,2020-09-13,Africa,493,2,7,84.82,354.3,4,1,Quadcopter,SkyMall,93.67,Software
+DRN-004,2022-06-07,Europe,142,4,6,71.98,360.7,4,1,Hybrid,AeroTech,297.09,None
+DRN-020,2023-03-02,Asia,481,1,3,275.14,408.2,5,0,Hybrid,AeroTech,180.21,Camera
+DRN-025,2023-01-18,Europe,239,4,6,460.72,10.0,3,0,Hybrid,AeroWorld,256.37,None
+DRN-005,2022-04-29,Europe,194,5,1,427.29,315.4,5,1,Quadcopter,DroneHub,188.59,Battery
+DRN-013,2022-10-30,Europe,418,1,6,429.31,360.8,2,1,Hexacopter,SkyMall,266.63,Motor
+DRN-011,2020-06-07,Asia,213,4,3,471.11,276.9,2,1,Hybrid,DroneHub,91.49,Battery
+DRN-048,2022-10-02,Africa,478,4,2,462.84,237.1,2,1,Fixed-Wing,AeroTech,83.89,None
+DRN-003,2024-04-12,South America,227,5,6,334.67,167.6,2,1,Hybrid,FlyPro,288.48,GPS
+DRN-042,2020-07-21,South America,238,1,4,314.77,313.6,5,1,Quadcopter,DroneHub,91.17,GPS
+DRN-020,2024-11-28,Europe,388,2,5,301.5,334.6,4,0,Hybrid,AeroWorld,109.47,None
+DRN-038,2022-04-02,Europe,482,5,8,204.22,459.9,0,0,Hybrid,FlyPro,146.23,Camera
+DRN-022,2023-10-07,South America,117,5,9,496.08,417.0,0,1,Hexacopter,AeroWorld,209.13,None
+DRN-027,2022-05-02,Europe,257,4,10,413.23,270.4,3,1,Hybrid,DroneHub,25.86,Battery
+DRN-017,2020-08-20,Europe,287,1,3,111.44,396.1,2,0,Quadcopter,DroneHub,81.22,Battery
+DRN-019,2020-09-19,Africa,348,1,1,367.22,315.5,3,0,Hexacopter,AeroWorld,112.84,None
+DRN-028,2022-11-16,North America,119,3,1,363.69,164.7,5,0,Hexacopter,DroneHub,57.85,GPS
+DRN-023,2021-08-28,Asia,209,4,10,193.08,124.1,1,1,Hexacopter,SkyMall,174.1,Motor
+DRN-036,2020-08-19,Africa,472,1,5,448.19,325.1,1,1,Quadcopter,AeroTech,141.14,Camera
+DRN-006,2022-10-04,South America,44,5,2,232.13,479.0,4,1,Hybrid,AeroTech,130.84,Battery
+DRN-042,2020-04-22,Asia,460,5,7,455.54,122.9,1,0,Quadcopter,SkyMall,101.84,GPS
+DRN-023,2024-04-07,North America,353,2,7,127.0,170.5,4,1,Fixed-Wing,AeroTech,83.14,Camera
+DRN-005,2020-02-19,Africa,310,4,10,60.4,348.4,0,0,Fixed-Wing,SkyMall,194.98,None
+DRN-048,2022-04-21,Asia,367,1,8,496.29,129.3,5,0,Hybrid,AeroTech,254.38,Battery
+DRN-027,2021-09-30,North America,438,1,0,393.46,152.0,2,1,Fixed-Wing,SkyMall,73.96,Motor
+DRN-020,2023-10-15,Africa,473,5,6,238.47,335.3,4,1,Quadcopter,SkyMall,95.38,Battery
+DRN-010,2022-09-09,North America,438,4,6,323.85,424.1,5,0,Fixed-Wing,DroneHub,81.99,Motor
+DRN-046,2022-10-22,Africa,334,1,1,474.36,223.8,2,0,Fixed-Wing,DroneHub,22.36,Motor
+DRN-024,2021-01-05,Africa,67,5,7,366.4,97.6,4,0,Hybrid,FlyPro,35.49,None
+DRN-013,2021-07-08,South America,436,4,1,170.09,106.3,1,0,Hexacopter,DroneHub,290.29,Motor
+DRN-037,2020-08-11,Africa,249,4,10,260.62,413.0,4,1,Hybrid,AeroWorld,108.13,Camera
+DRN-023,2021-02-28,Asia,58,2,1,408.77,489.8,1,1,Fixed-Wing,AeroTech,262.51,None
+DRN-013,2020-05-23,North America,464,4,9,58.66,259.8,0,0,Quadcopter,AeroTech,232.36,Camera
